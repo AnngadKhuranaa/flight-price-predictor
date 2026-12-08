@@ -56,7 +56,7 @@ All values arrive as text and need parsing:
 | date | `11-02-2022` (DD-MM-YYYY) | 49 distinct dates, 11 Feb to 31 Mar 2022, in both files. This is the travel date (see "Date and days_left"). |
 | price | `"5,953"` | Comma thousands separator, quoted. All parse to integers after removing the comma. Economy ₹1,105 to ₹42,349 (median ₹5,772). Business ₹12,000 to ₹123,071 (median ₹53,164). |
 | dep_time, arr_time | `18:55` | Clean `HH:MM` everywhere. No arrival day offset ("+1 day") is recorded, so overnight arrival has to be inferred. |
-| time_taken | `02h 10m` | Always `HHh MMm`, except 45 economy rows written `7h 20m` (hour not zero padded). Parse to minutes; do not sort as text. |
+| time_taken | `02h 10m` | Always `HHh MMm`, except 45 economy rows written `7h 20m` (hour not zero padded) and 4 Go First economy rows written `1.03h m` (days.hours; see reconciliation.md). Parse to minutes; do not sort as text. |
 | stop | see below | Dirty. |
 | num_code | `8709` | Text of an integer. `ch_code` + `num_code` makes the flight code in the clean file (`SG-8709`). |
 
@@ -97,7 +97,7 @@ Sample rows (business):
 ## 3. Reconciliation: raw vs clean
 
 - Business: 93,487 raw rows = 93,487 clean rows. Min, max and median price match. Airline split matches.
-- Economy: 206,774 raw vs 206,666 clean, a gap of 108. Explained: StarAir (61) + Trujet (41) = 102 airlines that Kaggle's cleaned file dropped, plus 2 Air India rows (47,996 vs 47,994) and 4 GO FIRST rows (23,177 vs 23,173). The Air India and GO FIRST gaps (6 rows) are still unexplained and will be traced in the reconciliation step. The two exact duplicate economy rows (below) are a candidate for the Air India part.
+- Economy: 206,774 raw vs 206,666 clean, a gap of 108. Explained: StarAir (61) + Trujet (41) = 102 airlines that Kaggle's cleaned file dropped, plus 2 Air India rows (47,996 vs 47,994) and 4 GO FIRST rows (23,177 vs 23,173). The Air India and GO FIRST gaps (6 rows) are now explained: the 2 exact duplicates (Air India) and 4 rows with a malformed duration (Go First). See `reconciliation.md`.
 - Clean has no date; it has `days_left` instead. Raw has the date but no `days_left`.
 
 ## 4. Obvious problems and things to decide later
