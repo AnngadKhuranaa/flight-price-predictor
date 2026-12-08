@@ -1,0 +1,23 @@
+# Data (never commit raw data or the database)
+analysis/data/raw/
+*.duckdb
+*.duckdb.wal
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+web/out/
+
+# OS
+.DS_Store
+
+# Local AI-assistant files (never commit)
+CLAUDE.md
+PROMPTS.md
+.claude/

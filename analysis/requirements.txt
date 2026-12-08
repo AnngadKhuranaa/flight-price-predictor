@@ -1,0 +1,7 @@
+duckdb
+pandas
+statsmodels
+matplotlib
+seaborn
+jupyter
+pytest
