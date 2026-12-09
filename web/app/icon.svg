@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- When2Fly logo (components/Logo.tsx) on a brand-blue tile, radius 6. -->
+  <rect width="32" height="32" rx="6" fill="#0B4F8A"/>
+  <g transform="translate(4 4)">
+    <g fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5.5 4.5h13a2.5 2.5 0 0 1 2.5 2.5v11.5a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5V7a2.5 2.5 0 0 1 2.5-2.5Z"/>
+      <path d="M3 9h18"/>
+      <path d="M8 2.75v3.5M16 2.75v3.5"/>
+    </g>
+    <path fill="#FFFFFF" transform="translate(12 15.1) rotate(45) scale(0.86) translate(-12 -15.2)" d="M12 10.2 12.8 11.4V13.6L17 16.2V17.2L12.8 15.9V18.4L14.4 19.4V20.1L12 19.5 9.6 20.1V19.4L11.2 18.4V15.9L7 17.2V16.2L11.2 13.6V11.4Z"/>
+  </g>
+</svg>

@@ -1,26 +1,76 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+ * When2Fly design tokens (SPEC section 12: everyday utility).
+ *
+ * Tailwind's default colour palette and radius scale are removed on purpose,
+ * so only these tokens exist: a class like bg-purple-500 or rounded-2xl simply
+ * does not compile. Rules this enforces:
+ *   - solid colours only (no gradients, glassmorphism or shadows as decoration);
+ *   - status colours are for meaning and always ship with a text label;
+ *   - corner radius is 8px at most.
+ */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-transparent: transparent;
+
+  /* Brand + surfaces */
+  --color-brand: #0b4f8a; /* header bar, primary button, chart line */
+  --color-brand-pressed: #083c69; /* hover / active state of brand surfaces */
+  --color-row: #f4f6f8; /* list rows on the white body */
+  --color-divider: #dadce0; /* 1px row dividers, borders, axes */
+  --color-grid: #e8eaed; /* chart gridlines (one step off the surface) */
+
+  /* Text */
+  --color-ink: #202124; /* primary text: 16:1 on white */
+  --color-muted: #5f6368; /* secondary text: 6:1 on white, 5.6:1 on row grey */
+
+  /* Status: always paired with text. Green and amber are below 4.5:1 on
+     white, so as small text they appear only as a dot or tint beside dark
+     text (StatusTag); as large bold text (>= 19px) they pass AA. */
+  --color-good: #1e8e3e; /* savings, cheapest */
+  --color-rise: #e37400; /* rising prices, premium */
+  --color-bad: #d93025; /* most expensive */
+  --color-neutral: #5f6368; /* no signal / not enough data */
+
+  --radius-*: initial;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Inter via next/font (app/layout.tsx); Noto Sans can be appended for Hindi. */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
   }
-}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+
+  /* Visible keyboard focus everywhere; brand blue reads on white and grey. */
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+
+  /* On the blue header the focus ring must be white to be seen. */
+  .on-brand :focus-visible {
+    outline-color: var(--color-white);
+  }
+
+  /* Native <details> marker replaced by our own chevron (see Disclosure). */
+  summary {
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
 }
