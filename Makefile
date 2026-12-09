@@ -1,6 +1,6 @@
 PY := analysis/.venv/bin/python
 
-.PHONY: setup load analysis export test
+.PHONY: setup load analysis model export test
 
 setup:
 	python3 -m venv analysis/.venv
@@ -12,6 +12,9 @@ load:
 
 analysis:
 	$(PY) analysis/src/run_sql.py analysis
+
+model:
+	$(PY) analysis/src/model.py
 
 export:
 	$(PY) analysis/src/export_json.py

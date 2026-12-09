@@ -1,0 +1,7 @@
+model,check,main_value,alt_value,unit,note
+economy,Last-minute effect with a smooth days-left curve and weekday held constant,175.77,165.46,% (days 1-3 vs 31-49),"Days 1-3 are Fri-Sun, so part of the bucket effect is a weekend effect."
+economy,Last-minute effect after dropping IQR price outliers,175.77,120.67,% (days 1-3 vs 31-49),"The IQR rule flags most last-minute fares, so dropping them removes the effect itself."
+economy,Largest change in an airline / time / stops effect after dropping outliers,0.0,2.13,percentage points,Largest mover: Non-stop.
+business,Last-minute effect with a smooth days-left curve and weekday held constant,19.51,18.94,% (days 1-3 vs 31-49),"Days 1-3 are Fri-Sun, so part of the bucket effect is a weekend effect."
+business,Last-minute effect after dropping IQR price outliers,19.51,15.91,% (days 1-3 vs 31-49),"The IQR rule flags most last-minute fares, so dropping them removes the effect itself."
+business,Largest change in an airline / time / stops effect after dropping outliers,0.0,6.89,percentage points,Largest mover: Non-stop.

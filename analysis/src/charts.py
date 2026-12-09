@@ -1,6 +1,8 @@
-"""Finding-titled charts for analysis questions 1-7.
+"""Finding-titled charts for analysis questions 1-8.
 
-Every chart reads the q*_ tables built by sql/30-36, states its finding in the
+Q1-Q7 charts read the q*_ tables built by sql/30-36 (make_all, run by
+`make analysis`); the Q8 regression charts take the model results from
+src/model.py (`make model`). Every chart states its finding in the
 title (numbers computed from the data, never typed in), labels axes with units
 and carries a source note. PNGs are written to analysis/charts/.
 
@@ -16,6 +18,8 @@ from pathlib import Path
 
 import duckdb
 import matplotlib
+import numpy as np
+import pandas as pd
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
@@ -35,6 +39,10 @@ GRID = "#e8eaed"
 SOURCE = (
     "Source: EaseMyTrip one-way fares (Kaggle, Bathwal), travel dates 11 Feb–31 Mar 2022, "
     "scraped 10 Feb 2022. Medians within route and class; cells under 30 fares excluded."
+)
+MODEL_SOURCE = (
+    "Source: EaseMyTrip one-way fares (Kaggle, Bathwal), travel dates 11 Feb–31 Mar 2022, "
+    "scraped 10 Feb 2022. OLS on log fare; 95% CIs clustered by flight and travel date."
 )
 
 plt.rcParams.update(
@@ -71,7 +79,7 @@ def arrow(route: str) -> str:
     return route.replace("-", "→")
 
 
-def finish(fig: plt.Figure, title: str, subtitle: str, name: str) -> Path:
+def finish(fig: plt.Figure, title: str, subtitle: str, name: str, source: str = SOURCE) -> Path:
     """Finding title + subtitle at the top, source note at the bottom, save.
 
     Title, subtitle and source are placed in fixed inch offsets so they never
@@ -92,7 +100,7 @@ def finish(fig: plt.Figure, title: str, subtitle: str, name: str) -> Path:
     fig.text(0.02, y_from_top(sub_top), subtitle, ha="left", va="top",
              fontsize=10, color=TEXT_2, linespacing=1.3)
     header = sub_top + 0.2 * sub_lines + 0.2
-    fig.text(0.02, 0.1 / height_in, SOURCE, ha="left", va="bottom", fontsize=7.5, color=TEXT_2)
+    fig.text(0.02, 0.1 / height_in, source, ha="left", va="bottom", fontsize=7.5, color=TEXT_2)
     fig.tight_layout(rect=(0, 0.35 / height_in, 1, y_from_top(header)))
     path = CHART_DIR / f"{name}.png"
     fig.savefig(path, facecolor="white")
@@ -478,7 +486,7 @@ def fare_per_hour(con: duckdb.DuckDBPyConnection) -> Path:
     df = con.execute(
         "SELECT route, median_flight_hours, median_fare, median_fare_per_hour, rank_by_fare "
         "FROM q6_fare_per_hour WHERE cabin_class = 'Economy' AND is_sufficient "
-        "ORDER BY median_fare_per_hour"
+        "ORDER BY median_fare_per_hour, route"
     ).df()
     r = df.median_flight_hours.corr(df.median_fare_per_hour)
     top6_delhi = int(df.head(6).route.str.contains("DEL").sum())
@@ -614,6 +622,194 @@ def confounding_demo(con: duckdb.DuckDBPyConnection) -> Path:
         "which lifts its pooled median. Class mix, not time of day, made early morning look cheap."
     )
     return finish(fig, title, subtitle, "q7_confounding_demo")
+
+
+# --- Q8 regression (called from src/model.py, not from make_all) ------------------
+
+EFFECT_GROUPS = {
+    "days_left": "Days before departure",
+    "airline": "Airline",
+    "stops": "Stops",
+    "departure_time": "Departure time",
+}
+
+
+def _short(label: str, factor: str) -> str:
+    if factor == "days_left":
+        return label.replace("Booking ", "").replace(" ahead", "")
+    if factor == "departure_time":
+        return label.split(" (")[0]
+    return label
+
+
+def model_effects(effects) -> Path:
+    """Main economy and business models: % effect of each level vs its baseline."""
+    fig, axes = plt.subplots(1, 2, figsize=(13, 9.5))
+    medians = {}
+    for ax, model, cls in zip(axes, ["economy", "business"], ["Economy", "Business"]):
+        part = effects[effects.model == model]
+        medians[cls] = part.median_fare.iloc[0]
+        labels, bold, y = [], [], 0
+        for factor, title in EFFECT_GROUPS.items():
+            grp = part[part.factor == factor]
+            base = _short(grp[grp.is_baseline].label.iloc[0], factor)
+            labels.append(f"{title} (vs {base})")
+            bold.append(True)
+            y += 1
+            for r in grp[~grp.is_baseline].itertuples():
+                colour = GREY if not r.ci_excludes_zero else (ORANGE if r.pct_effect > 0 else BLUE)
+                ax.barh(y, r.pct_effect, color=colour, height=0.62)
+                ax.hlines(y, r.pct_ci_low, r.pct_ci_high, color=TEXT_2, linewidth=1)
+                sign = "+" if r.rupees_at_median >= 0 else "−"
+                pct_text = f"{r.pct_effect:+.0f}%" if abs(r.pct_effect) >= 0.5 else "0%"
+                ax.text(max(r.pct_ci_high, 0), y,
+                        f"  {pct_text}  (≈ {sign}₹{abs(r.rupees_at_median):,.0f})",
+                        va="center", fontsize=8, color=TEXT)
+                labels.append(_short(r.label, factor))
+                bold.append(False)
+                y += 1
+        ax.set_yticks(range(len(labels)), labels, fontsize=8.5)
+        for tick, is_bold in zip(ax.get_yticklabels(), bold):
+            if is_bold:
+                tick.set_fontweight("bold")
+                tick.set_color(TEXT)
+        ax.invert_yaxis()
+        effects_only = part[part.factor.isin(EFFECT_GROUPS) & ~part.is_baseline]
+        lo, hi = min(effects_only.pct_ci_low.min(), 0), max(effects_only.pct_ci_high.max(), 0)
+        span = hi - lo
+        ax.set_xlim(lo - 0.05 * span, hi + 0.62 * span)
+        ax.axvline(0, color=TEXT_2, linewidth=0.8)
+        ax.xaxis.set_major_formatter(percent)
+        ax.set_xlabel("Effect on the fare, all else equal (% vs baseline)")
+        ax.set_title(f"{cls} (median fare {inr(medians[cls])})", loc="left", fontsize=11)
+        ax.grid(axis="y", visible=False)
+
+    last = effects[(effects.factor == "days_left") & (effects.level == "01-03")].set_index("model").pct_effect
+    title = (
+        f"All else equal, booking in the last 3 days adds {last['economy']:.0f}% to an economy fare "
+        f"but only {last['business']:.0f}% to business; AirAsia and non-stop flights are the big savers"
+    )
+    subtitle = (
+        "OLS on log fare with route, airline, departure time, stops and days left together. "
+        "Whiskers: 95% CI clustered by flight and travel date. Grey = CI includes 0 "
+        "(orange dearer, blue cheaper). ₹ at each class's median fare. Route effects: exports/q8_model_effects.csv."
+    )
+    return finish(fig, title, subtitle, "q8_model_effects", MODEL_SOURCE)
+
+
+WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+
+
+def model_weekday(effects, q5) -> Path:
+    """Weekday effects: regression (smooth days-left curve) vs the Q5 detrended index."""
+    fig, axes = plt.subplots(1, 2, figsize=(11, 5.2), sharey=True)
+    reg_all, q5_all = {}, {}
+    for ax, model, cls in zip(axes, ["economy_weekday", "business_weekday"], ["Economy", "Business"]):
+        reg = effects[effects.model == model].set_index("level").loc[WEEKDAYS]
+        q = q5[q5.cabin_class == cls].set_index("travel_weekday").median_vs_week_avg_pct.loc[WEEKDAYS]
+        q_vs_mon = ((1 + q / 100) / (1 + q["Monday"] / 100) - 1) * 100
+        reg_all[cls], q5_all[cls] = reg, q_vs_mon
+        ys = np.arange(len(WEEKDAYS))
+        ax.barh(ys - 0.19, reg.pct_effect, height=0.36, color=BLUE, label="Regression (all else equal)")
+        ax.hlines(ys - 0.19, reg.pct_ci_low, reg.pct_ci_high, color=TEXT_2, linewidth=1)
+        ax.barh(ys + 0.19, q_vs_mon, height=0.36, color=ORANGE, label="Detrended index (Q5)")
+        for y, (r, qv) in enumerate(zip(reg.itertuples(), q_vs_mon)):
+            if r.is_baseline:
+                ax.text(0.3, y, "baseline", va="center", fontsize=8, color=TEXT_2)
+                continue
+            ax.text(max(r.pct_ci_high, r.pct_effect, qv, 0) + 0.3, y,
+                    f"{r.pct_effect:+.1f}% / {qv:+.1f}%", va="center", fontsize=8, color=TEXT)
+        ax.set_yticks(ys, WEEKDAYS)
+        ax.axvline(0, color=TEXT_2, linewidth=0.8)
+        ax.set_xlim(-3, 17)
+        ax.xaxis.set_major_formatter(percent)
+        ax.set_xlabel("Fare vs Monday, same route and class (%)")
+        ax.set_title(cls, loc="left", fontsize=11)
+        ax.grid(axis="y", visible=False)
+    axes[0].invert_yaxis()
+    axes[1].legend(loc="lower right", fontsize=8.5)
+
+    eco, eq5 = reg_all["Economy"].pct_effect, q5_all["Economy"]
+    weekend = eco.loc[["Friday", "Saturday", "Sunday"]]
+    cheapest_reg = set(eco.nsmallest(2).index)
+    cheapest_q5 = set(eq5.nsmallest(2).index)
+    both = " and ".join(d for d in WEEKDAYS if d in cheapest_reg)
+    agree = "by both methods" if cheapest_reg == cheapest_q5 else "in the regression"
+    spread = (reg_all["Economy"].spec_max_pct - reg_all["Economy"].spec_min_pct).max()
+    title = (
+        f"{both} are the cheapest economy days {agree}; Friday–Sunday flights cost "
+        f"{weekend.min():.0f}–{weekend.max():.0f}% more than Monday"
+    )
+    subtitle = (
+        "Regression: days left as a smooth curve so weekday is not tangled with the booking curve; "
+        f"95% CI clustered; estimates move up to {spread:.0f} points across spline settings. "
+        f"Business: every day within {reg_all['Business'].pct_effect.abs().max():.0f}% of Monday."
+    )
+    return finish(fig, title, subtitle, "q8_model_weekday", MODEL_SOURCE)
+
+
+def model_diagnostics(fits, fit_table) -> Path:
+    """Residual checks for the two main models."""
+    from scipy import stats
+
+    fig, axes = plt.subplots(2, 3, figsize=(12, 8.2))
+    for row, cls in zip(axes, ["economy", "business"]):
+        f = fits[cls]
+        resid = np.asarray(f.ols.resid)
+        fitted = np.asarray(f.ols.fittedvalues)
+        days = f.data.days_left.to_numpy()
+
+        ax = row[0]
+        ax.hexbin(np.exp(fitted), resid, gridsize=55, bins="log", cmap="Blues", mincnt=1, xscale="log")
+        ax.axhline(0, color=TEXT_2, linewidth=0.8)
+        ticks = [2_000, 5_000, 10_000, 20_000] if cls == "economy" else [20_000, 40_000, 80_000]
+        ax.set_xticks(ticks)
+        ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
+        ax.xaxis.set_major_formatter(rupees)
+        ax.set_xlabel("Fitted fare (₹, log scale)")
+        ax.set_ylabel(f"{cls.title()}\nresidual (log points)")
+        ax.set_title("Residual vs fitted" if cls == "economy" else "", loc="left", fontsize=10)
+
+        ax = row[1]
+        rng = np.random.default_rng(0)
+        sample = np.sort(rng.choice(resid, size=min(5000, len(resid)), replace=False))
+        z = (sample - sample.mean()) / sample.std()
+        theory = stats.norm.ppf((np.arange(1, len(z) + 1) - 0.5) / len(z))
+        ax.scatter(theory, z, s=4, color=BLUE, alpha=0.5, linewidth=0)
+        ax.plot([-4, 4], [-4, 4], color=TEXT_2, linewidth=0.8)
+        ax.set_xlim(-4.2, 4.2)
+        ax.set_ylim(-5, 7)
+        ax.set_xlabel("Normal quantile (SD)")
+        ax.set_ylabel("Residual quantile (SD)")
+        ax.set_title("Normal Q-Q (5,000-fare sample)" if cls == "economy" else "", loc="left", fontsize=10)
+
+        ax = row[2]
+        by_day = (
+            pd.DataFrame({"days": days, "resid": resid}).groupby("days").resid.agg(["mean", "std"])
+        )
+        ax.fill_between(by_day.index, by_day["mean"] - by_day["std"], by_day["mean"] + by_day["std"],
+                        color=BAND, linewidth=0, label="±1 SD")
+        ax.plot(by_day.index, by_day["mean"], color=BLUE, linewidth=2, label="Mean residual")
+        ax.axhline(0, color=TEXT_2, linewidth=0.8)
+        ax.set_xlim(49.5, 0.5)
+        ax.set_xlabel("Days before departure (days)")
+        ax.set_ylabel("Residual (log points)")
+        ax.set_title("Residual by days left" if cls == "economy" else "", loc="left", fontsize=10)
+        if cls == "economy":
+            ax.legend(loc="upper left", fontsize=8)
+
+    fit = fit_table.set_index("model")
+    e = fit.loc["economy"]
+    title = (
+        f"Model checks: the economy model explains {e.r2 * 100:.0f}% of log-fare variation (same on held-out fares); "
+        f"residuals are heavy-tailed and wider near departure, so errors are robust and clustered"
+    )
+    subtitle = (
+        f"Economy kurtosis {e.resid_kurtosis:.1f} (normal = 3); residual SD {e.resid_sd_days_1_3:.2f} in the last 3 days "
+        f"vs {e.resid_sd_days_31_49:.2f} at 31–49 days. Right: what the days-left buckets miss, the weekly ripple "
+        "(weekday, left to its own model) and the slope inside each bucket."
+    )
+    return finish(fig, title, subtitle, "q8_model_diagnostics", MODEL_SOURCE)
 
 
 def make_all(con: duckdb.DuckDBPyConnection) -> list[Path]:

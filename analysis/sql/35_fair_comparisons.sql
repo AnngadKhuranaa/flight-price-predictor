@@ -77,7 +77,7 @@ SELECT
         rank() OVER (PARTITION BY cabin_class, is_sufficient ORDER BY median_fare_per_hour)
     END AS rank_by_fare_per_hour
 FROM flagged
-ORDER BY cabin_class, median_fare_per_hour;
+ORDER BY cabin_class, median_fare_per_hour, route;  -- route breaks ties
 
 
 -- b) Business vs economy premium by airline ------------------------------------
