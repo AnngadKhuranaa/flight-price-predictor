@@ -2,11 +2,13 @@
 
 Usage:
     python analysis/src/run_sql.py load       # 00_load, 10_staging, 20_clean, 21_reconcile
-    python analysis/src/run_sql.py analysis   # every 30_*.sql analysis file
+    python analysis/src/run_sql.py analysis   # every 3*_*.sql analysis file,
+                                              # then CSV exports + charts
 
-All logic lives in the SQL files; this script only runs them in order and
-prints a short summary. SQL paths are relative to analysis/, so the working
-directory is switched there before anything runs.
+All logic lives in the SQL files; this script only runs them in order,
+exports the result tables to analysis/exports/*.csv, draws the charts
+(src/charts.py) and prints a short summary. SQL paths are relative to
+analysis/, so the working directory is switched there before anything runs.
 """
 
 from __future__ import annotations
@@ -21,12 +23,28 @@ import duckdb
 ANALYSIS_DIR = Path(__file__).resolve().parents[1]
 SQL_DIR = ANALYSIS_DIR / "sql"
 DB_PATH = ANALYSIS_DIR / "data" / "when2fly.duckdb"
+EXPORT_DIR = ANALYSIS_DIR / "exports"
 
 STAGES = {
     # Pipeline: raw -> staged -> clean (flags) -> reconciliation vs Kaggle.
     "load": ["00_*.sql", "10_*.sql", "20_*.sql", "21_*.sql"],
-    "analysis": ["30_*.sql"],
+    # Analyses 30-39 (questions 1-8 in SPEC section 6).
+    "analysis": ["3[0-9]_*.sql"],
 }
+
+# Result tables written to exports/<name>.csv after the analysis stage.
+EXPORT_TABLES = [
+    "q1_booking_curve",          # daily curve with best window flagged (view)
+    "q1_best_window",
+    "q1_window_sensitivity",
+    "q1_steepest_jump",
+    "q2_airline_by_route",
+    "q2_airline_by_window",
+    "q2_airline_spread",
+    "q3_departure_time",
+    "q4_stops",
+    "q4_stops_within_airline",
+]
 
 
 def sql_files(stage: str) -> list[Path]:
@@ -51,9 +69,30 @@ def run(stage: str) -> None:
             print(f"  ran {path.name:<22} {time.perf_counter() - start:5.1f}s")
         if stage == "load":
             print_load_summary(con)
+        if stage == "analysis":
+            export_csvs(con)
+            make_charts(con)
     finally:
         con.close()
     print(f"Database: {DB_PATH.relative_to(ANALYSIS_DIR.parent)}")
+
+
+def export_csvs(con: duckdb.DuckDBPyConnection) -> None:
+    EXPORT_DIR.mkdir(exist_ok=True)
+    print("\nCSV exports")
+    for table in EXPORT_TABLES:
+        path = EXPORT_DIR / f"{table}.csv"
+        con.execute(f"COPY (SELECT * FROM {table}) TO '{path}' (HEADER, DELIMITER ',')")
+        rows = con.execute(f"SELECT count(*) FROM {table}").fetchone()[0]
+        print(f"  {path.relative_to(ANALYSIS_DIR)!s:<42} {rows:>6,} rows")
+
+
+def make_charts(con: duckdb.DuckDBPyConnection) -> None:
+    import charts  # local module in src/; imported late so `load` needs no matplotlib
+
+    print("\nCharts")
+    for path in charts.make_all(con):
+        print(f"  {path.relative_to(ANALYSIS_DIR)}")
 
 
 def print_load_summary(con: duckdb.DuckDBPyConnection) -> None:

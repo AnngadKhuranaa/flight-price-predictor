@@ -1,0 +1,939 @@
+cabin_class,route,booking_window,airline,n,median_fare,is_sufficient,window_rank
+Business,BLR-BOM,01-03,Air India,58,59265.0,true,1
+Business,BLR-BOM,01-03,Vistara,110,73948.0,true,2
+Business,BLR-BOM,04-14,Air India,332,54684.0,true,1
+Business,BLR-BOM,04-14,Vistara,624,67004.0,true,2
+Business,BLR-BOM,15-30,Air India,512,54684.0,true,1
+Business,BLR-BOM,15-30,Vistara,912,67004.0,true,2
+Business,BLR-BOM,31-49,Air India,565,54684.0,true,1
+Business,BLR-BOM,31-49,Vistara,1083,67004.0,true,2
+Business,BLR-CCU,01-03,Air India,55,62748.0,true,1
+Business,BLR-CCU,01-03,Vistara,43,69625.0,true,2
+Business,BLR-CCU,04-14,Air India,207,60508.0,true,1
+Business,BLR-CCU,04-14,Vistara,519,60508.0,true,1
+Business,BLR-CCU,15-30,Vistara,776,60508.0,true,1
+Business,BLR-CCU,15-30,Air India,289,60508.0,true,1
+Business,BLR-CCU,31-49,Air India,327,60508.0,true,1
+Business,BLR-CCU,31-49,Vistara,925,60508.0,true,1
+Business,BLR-DEL,01-03,Air India,37,44318.0,true,1
+Business,BLR-DEL,01-03,Vistara,76,65313.0,true,2
+Business,BLR-DEL,04-14,Air India,262,42521.0,true,1
+Business,BLR-DEL,04-14,Vistara,618,54841.0,true,2
+Business,BLR-DEL,15-30,Air India,363,42521.0,true,1
+Business,BLR-DEL,15-30,Vistara,925,54841.0,true,2
+Business,BLR-DEL,31-49,Air India,421,42521.0,true,1
+Business,BLR-DEL,31-49,Vistara,1095,54841.0,true,2
+Business,BLR-HYD,01-03,Air India,37,59253.0,true,1
+Business,BLR-HYD,01-03,Vistara,55,59948.0,true,2
+Business,BLR-HYD,04-14,Air India,181,56476.0,true,1
+Business,BLR-HYD,04-14,Vistara,508,56588.0,true,2
+Business,BLR-HYD,15-30,Air India,265,56476.0,true,1
+Business,BLR-HYD,15-30,Vistara,761,56588.0,true,2
+Business,BLR-HYD,31-49,Air India,308,56476.0,true,1
+Business,BLR-HYD,31-49,Vistara,899,56588.0,true,2
+Business,BLR-MAA,01-03,Air India,36,65445.0,true,1
+Business,BLR-MAA,01-03,Vistara,35,65548.0,true,2
+Business,BLR-MAA,04-14,Vistara,298,44280.0,true,1
+Business,BLR-MAA,04-14,Air India,90,60396.0,true,2
+Business,BLR-MAA,15-30,Vistara,615,44280.0,true,1
+Business,BLR-MAA,15-30,Air India,221,60396.0,true,2
+Business,BLR-MAA,31-49,Vistara,724,44280.0,true,1
+Business,BLR-MAA,31-49,Air India,274,60396.0,true,2
+Business,BOM-BLR,01-03,Air India,70,59189.0,true,1
+Business,BOM-BLR,01-03,Vistara,102,79214.5,true,2
+Business,BOM-BLR,04-14,Air India,324,54608.0,true,1
+Business,BOM-BLR,04-14,Vistara,624,66928.0,true,2
+Business,BOM-BLR,15-30,Air India,506,54608.0,true,1
+Business,BOM-BLR,15-30,Vistara,912,66928.0,true,2
+Business,BOM-BLR,31-49,Air India,558,54608.0,true,1
+Business,BOM-BLR,31-49,Vistara,1083,66928.0,true,2
+Business,BOM-CCU,01-03,Air India,73,54306.0,true,1
+Business,BOM-CCU,01-03,Vistara,49,80077.0,true,2
+Business,BOM-CCU,04-14,Air India,322,49725.0,true,1
+Business,BOM-CCU,04-14,Vistara,543,64285.0,true,2
+Business,BOM-CCU,15-30,Air India,496,49725.0,true,1
+Business,BOM-CCU,15-30,Vistara,849,62045.0,true,2
+Business,BOM-CCU,31-49,Air India,528,49725.0,true,1
+Business,BOM-CCU,31-49,Vistara,968,62045.0,true,2
+Business,BOM-DEL,01-03,Air India,85,51047.0,true,1
+Business,BOM-DEL,01-03,Vistara,98,57822.5,true,2
+Business,BOM-DEL,04-14,Air India,460,41101.0,true,1
+Business,BOM-DEL,04-14,Vistara,660,45144.0,true,2
+Business,BOM-DEL,15-30,Air India,715,41101.0,true,1
+Business,BOM-DEL,15-30,Vistara,976,44652.0,true,2
+Business,BOM-DEL,31-49,Air India,856,41101.0,true,1
+Business,BOM-DEL,31-49,Vistara,1158,44069.0,true,2
+Business,BOM-HYD,01-03,Air India,59,50810.0,true,1
+Business,BOM-HYD,01-03,Vistara,72,68351.0,true,2
+Business,BOM-HYD,04-14,Air India,257,45693.0,true,1
+Business,BOM-HYD,04-14,Vistara,524,58125.0,true,2
+Business,BOM-HYD,15-30,Air India,398,45693.0,true,1
+Business,BOM-HYD,15-30,Vistara,791,58125.0,true,2
+Business,BOM-HYD,31-49,Air India,445,45693.0,true,1
+Business,BOM-HYD,31-49,Vistara,934,58125.0,true,2
+Business,BOM-MAA,01-03,Air India,60,57003.0,true,1
+Business,BOM-MAA,01-03,Vistara,63,76829.0,true,2
+Business,BOM-MAA,04-14,Air India,280,49613.0,true,1
+Business,BOM-MAA,04-14,Vistara,519,61933.0,true,2
+Business,BOM-MAA,15-30,Air India,404,49613.0,true,1
+Business,BOM-MAA,15-30,Vistara,764,61933.0,true,2
+Business,BOM-MAA,31-49,Air India,441,49613.0,true,1
+Business,BOM-MAA,31-49,Vistara,832,61933.0,true,2
+Business,CCU-BLR,01-03,Air India,46,63218.0,true,1
+Business,CCU-BLR,01-03,Vistara,29,80018.0,false,
+Business,CCU-BLR,04-14,Air India,199,60978.0,true,1
+Business,CCU-BLR,04-14,Vistara,485,60978.0,true,1
+Business,CCU-BLR,15-30,Vistara,737,60978.0,true,1
+Business,CCU-BLR,15-30,Air India,261,60978.0,true,1
+Business,CCU-BLR,31-49,Air India,308,60978.0,true,1
+Business,CCU-BLR,31-49,Vistara,865,60978.0,true,1
+Business,CCU-BOM,01-03,Air India,58,54852.0,true,1
+Business,CCU-BOM,01-03,Vistara,24,83479.0,false,
+Business,CCU-BOM,04-14,Air India,294,50271.0,true,1
+Business,CCU-BOM,04-14,Vistara,532,64831.0,true,2
+Business,CCU-BOM,15-30,Air India,436,50271.0,true,1
+Business,CCU-BOM,15-30,Vistara,703,62591.0,true,2
+Business,CCU-BOM,31-49,Air India,491,50271.0,true,1
+Business,CCU-BOM,31-49,Vistara,826,62591.0,true,2
+Business,CCU-DEL,01-03,Air India,55,55092.0,true,1
+Business,CCU-DEL,01-03,Vistara,42,83087.0,true,2
+Business,CCU-DEL,04-14,Air India,291,48079.0,true,1
+Business,CCU-DEL,04-14,Vistara,359,66063.0,true,2
+Business,CCU-DEL,15-30,Air India,407,48079.0,true,1
+Business,CCU-DEL,15-30,Vistara,488,66063.0,true,2
+Business,CCU-DEL,31-49,Air India,474,48079.0,true,1
+Business,CCU-DEL,31-49,Vistara,574,66063.0,true,2
+Business,CCU-HYD,01-03,Air India,34,54840.0,true,1
+Business,CCU-HYD,01-03,Vistara,22,70106.0,false,
+Business,CCU-HYD,04-14,Air India,176,52063.0,true,1
+Business,CCU-HYD,04-14,Vistara,360,52175.0,true,2
+Business,CCU-HYD,15-30,Air India,255,52063.0,true,1
+Business,CCU-HYD,15-30,Vistara,524,52175.0,true,2
+Business,CCU-HYD,31-49,Air India,293,52063.0,true,1
+Business,CCU-HYD,31-49,Vistara,678,52175.0,true,2
+Business,CCU-MAA,01-03,Air India,39,61032.0,true,1
+Business,CCU-MAA,01-03,Vistara,18,77935.0,false,
+Business,CCU-MAA,04-14,Air India,216,55983.0,true,1
+Business,CCU-MAA,04-14,Vistara,292,55983.0,true,1
+Business,CCU-MAA,15-30,Vistara,428,55983.0,true,1
+Business,CCU-MAA,15-30,Air India,304,55983.0,true,1
+Business,CCU-MAA,31-49,Air India,353,55983.0,true,1
+Business,CCU-MAA,31-49,Vistara,497,55983.0,true,1
+Business,DEL-BLR,01-03,Air India,61,45918.0,true,1
+Business,DEL-BLR,01-03,Vistara,66,64185.0,true,2
+Business,DEL-BLR,04-14,Air India,278,42457.0,true,1
+Business,DEL-BLR,04-14,Vistara,619,54777.0,true,2
+Business,DEL-BLR,15-30,Air India,407,42457.0,true,1
+Business,DEL-BLR,15-30,Vistara,928,54777.0,true,2
+Business,DEL-BLR,31-49,Air India,466,42457.0,true,1
+Business,DEL-BLR,31-49,Vistara,1043,54777.0,true,2
+Business,DEL-BOM,01-03,Air India,102,50992.0,true,1
+Business,DEL-BOM,01-03,Vistara,111,57868.0,true,2
+Business,DEL-BOM,04-14,Air India,522,41113.0,true,1
+Business,DEL-BOM,04-14,Vistara,669,44664.0,true,2
+Business,DEL-BOM,15-30,Air India,804,41113.0,true,1
+Business,DEL-BOM,15-30,Vistara,974,42312.0,true,2
+Business,DEL-BOM,31-49,Air India,967,41113.0,true,1
+Business,DEL-BOM,31-49,Vistara,1158,42312.0,true,2
+Business,DEL-CCU,01-03,Air India,73,57074.0,true,1
+Business,DEL-CCU,01-03,Vistara,56,72697.0,true,2
+Business,DEL-CCU,04-14,Air India,316,47545.0,true,1
+Business,DEL-CCU,04-14,Vistara,444,67769.0,true,2
+Business,DEL-CCU,15-30,Air India,434,47545.0,true,1
+Business,DEL-CCU,15-30,Vistara,654,65529.0,true,2
+Business,DEL-CCU,31-49,Air India,514,47545.0,true,1
+Business,DEL-CCU,31-49,Vistara,789,65529.0,true,2
+Business,DEL-HYD,01-03,Air India,50,45525.0,true,1
+Business,DEL-HYD,01-03,Vistara,62,59145.0,true,2
+Business,DEL-HYD,04-14,Air India,213,39321.0,true,1
+Business,DEL-HYD,04-14,Vistara,388,51697.0,true,2
+Business,DEL-HYD,15-30,Air India,369,39321.0,true,1
+Business,DEL-HYD,15-30,Vistara,553,51697.0,true,2
+Business,DEL-HYD,31-49,Air India,455,39321.0,true,1
+Business,DEL-HYD,31-49,Vistara,657,51697.0,true,2
+Business,DEL-MAA,01-03,Air India,50,50894.0,true,1
+Business,DEL-MAA,01-03,Vistara,55,66873.0,true,2
+Business,DEL-MAA,04-14,Air India,272,45257.0,true,1
+Business,DEL-MAA,04-14,Vistara,451,60232.0,true,2
+Business,DEL-MAA,15-30,Air India,383,45257.0,true,1
+Business,DEL-MAA,15-30,Vistara,649,57992.0,true,2
+Business,DEL-MAA,31-49,Air India,466,45257.0,true,1
+Business,DEL-MAA,31-49,Vistara,788,57992.0,true,2
+Business,HYD-BLR,01-03,Air India,30,59367.0,true,1
+Business,HYD-BLR,01-03,Vistara,48,64397.0,true,2
+Business,HYD-BLR,04-14,Air India,153,56590.0,true,1
+Business,HYD-BLR,04-14,Vistara,420,56702.0,true,2
+Business,HYD-BLR,15-30,Air India,252,56590.0,true,1
+Business,HYD-BLR,15-30,Vistara,680,56702.0,true,2
+Business,HYD-BLR,31-49,Air India,283,56590.0,true,1
+Business,HYD-BLR,31-49,Vistara,824,56702.0,true,2
+Business,HYD-BOM,01-03,Air India,41,51000.0,true,1
+Business,HYD-BOM,01-03,Vistara,62,70714.0,true,2
+Business,HYD-BOM,04-14,Air India,241,45883.0,true,1
+Business,HYD-BOM,04-14,Vistara,456,58315.0,true,2
+Business,HYD-BOM,15-30,Air India,379,45883.0,true,1
+Business,HYD-BOM,15-30,Vistara,666,58315.0,true,2
+Business,HYD-BOM,31-49,Air India,425,45883.0,true,1
+Business,HYD-BOM,31-49,Vistara,803,58315.0,true,2
+Business,HYD-CCU,01-03,Air India,36,54484.0,true,1
+Business,HYD-CCU,01-03,Vistara,37,67914.0,true,2
+Business,HYD-CCU,04-14,Air India,192,51707.0,true,1
+Business,HYD-CCU,04-14,Vistara,305,51819.0,true,2
+Business,HYD-CCU,15-30,Air India,302,51707.0,true,1
+Business,HYD-CCU,15-30,Vistara,507,51819.0,true,2
+Business,HYD-CCU,31-49,Air India,328,51707.0,true,1
+Business,HYD-CCU,31-49,Vistara,670,51819.0,true,2
+Business,HYD-DEL,01-03,Air India,35,47943.0,true,1
+Business,HYD-DEL,01-03,Vistara,20,53566.0,false,
+Business,HYD-DEL,04-14,Air India,223,39499.0,true,1
+Business,HYD-DEL,04-14,Vistara,382,51875.0,true,2
+Business,HYD-DEL,15-30,Air India,315,39499.0,true,1
+Business,HYD-DEL,15-30,Vistara,519,51875.0,true,2
+Business,HYD-DEL,31-49,Air India,384,39499.0,true,1
+Business,HYD-DEL,31-49,Vistara,611,51875.0,true,2
+Business,HYD-MAA,01-03,Air India,29,57181.0,false,
+Business,HYD-MAA,01-03,Vistara,33,62314.0,true,1
+Business,HYD-MAA,04-14,Air India,172,51595.0,true,1
+Business,HYD-MAA,04-14,Vistara,298,51707.0,true,2
+Business,HYD-MAA,15-30,Air India,266,51595.0,true,1
+Business,HYD-MAA,15-30,Vistara,512,51707.0,true,2
+Business,HYD-MAA,31-49,Air India,306,51595.0,true,1
+Business,HYD-MAA,31-49,Vistara,625,51707.0,true,2
+Business,MAA-BLR,01-03,Air India,41,65309.0,true,1
+Business,MAA-BLR,01-03,Vistara,36,72692.0,true,2
+Business,MAA-BLR,04-14,Vistara,420,44144.0,true,1
+Business,MAA-BLR,04-14,Air India,174,60260.0,true,2
+Business,MAA-BLR,15-30,Vistara,631,44144.0,true,1
+Business,MAA-BLR,15-30,Air India,231,60260.0,true,2
+Business,MAA-BLR,31-49,Vistara,728,44144.0,true,1
+Business,MAA-BLR,31-49,Air India,270,60260.0,true,2
+Business,MAA-BOM,01-03,Air India,48,56943.0,true,1
+Business,MAA-BOM,01-03,Vistara,51,80129.0,true,2
+Business,MAA-BOM,04-14,Air India,273,49553.0,true,1
+Business,MAA-BOM,04-14,Vistara,432,64113.0,true,2
+Business,MAA-BOM,15-30,Air India,426,49553.0,true,1
+Business,MAA-BOM,15-30,Vistara,634,61873.0,true,2
+Business,MAA-BOM,31-49,Air India,462,49553.0,true,1
+Business,MAA-BOM,31-49,Vistara,725,61873.0,true,2
+Business,MAA-CCU,01-03,Air India,39,60426.0,true,1
+Business,MAA-CCU,01-03,Vistara,34,69937.0,true,2
+Business,MAA-CCU,04-14,Air India,200,55377.0,true,1
+Business,MAA-CCU,04-14,Vistara,299,55377.0,true,1
+Business,MAA-CCU,15-30,Vistara,441,55377.0,true,1
+Business,MAA-CCU,15-30,Air India,286,55377.0,true,1
+Business,MAA-CCU,31-49,Air India,321,55377.0,true,1
+Business,MAA-CCU,31-49,Vistara,512,55377.0,true,1
+Business,MAA-DEL,01-03,Air India,40,50822.0,true,1
+Business,MAA-DEL,01-03,Vistara,41,71169.0,true,2
+Business,MAA-DEL,04-14,Air India,180,45185.0,true,1
+Business,MAA-DEL,04-14,Vistara,459,57920.0,true,2
+Business,MAA-DEL,15-30,Air India,228,45185.0,true,1
+Business,MAA-DEL,15-30,Vistara,690,57920.0,true,2
+Business,MAA-DEL,31-49,Air India,273,45185.0,true,1
+Business,MAA-DEL,31-49,Vistara,812,57920.0,true,2
+Business,MAA-HYD,01-03,Air India,33,56931.0,true,1
+Business,MAA-HYD,01-03,Vistara,36,66129.0,true,2
+Business,MAA-HYD,04-14,Air India,143,51345.0,true,1
+Business,MAA-HYD,04-14,Vistara,274,51457.0,true,2
+Business,MAA-HYD,15-30,Air India,218,51345.0,true,1
+Business,MAA-HYD,15-30,Vistara,497,51457.0,true,2
+Business,MAA-HYD,31-49,Air India,251,51345.0,true,1
+Business,MAA-HYD,31-49,Vistara,640,51457.0,true,2
+Economy,BLR-BOM,01-03,AirAsia,15,5179.0,false,
+Economy,BLR-BOM,01-03,Go First,18,8353.0,false,
+Economy,BLR-BOM,01-03,SpiceJet,5,9064.0,false,
+Economy,BLR-BOM,01-03,Air India,93,9277.0,true,1
+Economy,BLR-BOM,01-03,IndiGo,95,12029.0,true,2
+Economy,BLR-BOM,01-03,Vistara,137,14150.0,true,3
+Economy,BLR-BOM,04-14,Go First,241,5177.0,true,1
+Economy,BLR-BOM,04-14,AirAsia,94,5179.0,true,2
+Economy,BLR-BOM,04-14,IndiGo,412,5669.0,true,3
+Economy,BLR-BOM,04-14,SpiceJet,43,8434.0,true,4
+Economy,BLR-BOM,04-14,Air India,501,9277.0,true,5
+Economy,BLR-BOM,04-14,Vistara,543,11205.0,true,6
+Economy,BLR-BOM,15-30,AirAsia,237,2203.0,true,1
+Economy,BLR-BOM,15-30,SpiceJet,43,3712.0,true,2
+Economy,BLR-BOM,15-30,IndiGo,624,4554.0,true,3
+Economy,BLR-BOM,15-30,Go First,542,5177.0,true,4
+Economy,BLR-BOM,15-30,Vistara,910,6568.0,true,5
+Economy,BLR-BOM,15-30,Air India,698,6578.0,true,6
+Economy,BLR-BOM,31-49,AirAsia,282,2203.0,true,1
+Economy,BLR-BOM,31-49,IndiGo,751,3153.0,true,2
+Economy,BLR-BOM,31-49,SpiceJet,66,4298.0,true,3
+Economy,BLR-BOM,31-49,Air India,796,6158.0,true,4
+Economy,BLR-BOM,31-49,Go First,537,6389.0,true,5
+Economy,BLR-BOM,31-49,Vistara,1061,6568.0,true,6
+Economy,BLR-CCU,01-03,AirAsia,31,7803.0,true,1
+Economy,BLR-CCU,01-03,SpiceJet,13,7907.0,false,
+Economy,BLR-CCU,01-03,Go First,12,13273.0,false,
+Economy,BLR-CCU,01-03,Air India,62,14278.5,true,2
+Economy,BLR-CCU,01-03,IndiGo,69,14313.0,true,3
+Economy,BLR-CCU,01-03,Vistara,73,17569.0,true,4
+Economy,BLR-CCU,04-14,AirAsia,152,5176.0,true,1
+Economy,BLR-CCU,04-14,SpiceJet,76,5177.0,true,2
+Economy,BLR-CCU,04-14,Go First,147,5177.0,true,2
+Economy,BLR-CCU,04-14,IndiGo,311,9641.0,true,4
+Economy,BLR-CCU,04-14,Vistara,498,12544.0,true,5
+Economy,BLR-CCU,04-14,Air India,279,13054.0,true,6
+Economy,BLR-CCU,15-30,AirAsia,305,3393.0,true,1
+Economy,BLR-CCU,15-30,SpiceJet,95,4814.0,true,2
+Economy,BLR-CCU,15-30,Go First,354,5177.0,true,3
+Economy,BLR-CCU,15-30,IndiGo,561,5178.0,true,4
+Economy,BLR-CCU,15-30,Air India,376,6584.0,true,5
+Economy,BLR-CCU,15-30,Vistara,687,8112.0,true,6
+Economy,BLR-CCU,31-49,AirAsia,360,3393.0,true,1
+Economy,BLR-CCU,31-49,IndiGo,696,3489.0,true,2
+Economy,BLR-CCU,31-49,SpiceJet,90,3859.0,true,3
+Economy,BLR-CCU,31-49,Go First,361,6186.0,true,4
+Economy,BLR-CCU,31-49,Air India,431,6583.0,true,5
+Economy,BLR-CCU,31-49,Vistara,849,8112.0,true,6
+Economy,BLR-DEL,01-03,AirAsia,34,10424.0,true,1
+Economy,BLR-DEL,01-03,Air India,59,10744.0,true,2
+Economy,BLR-DEL,01-03,Go First,29,12108.0,false,
+Economy,BLR-DEL,01-03,SpiceJet,31,12392.0,true,3
+Economy,BLR-DEL,01-03,IndiGo,106,13788.0,true,4
+Economy,BLR-DEL,01-03,Vistara,120,13947.0,true,5
+Economy,BLR-DEL,04-14,AirAsia,301,7484.0,true,1
+Economy,BLR-DEL,04-14,Go First,231,7487.0,true,2
+Economy,BLR-DEL,04-14,SpiceJet,190,7488.0,true,3
+Economy,BLR-DEL,04-14,IndiGo,424,10087.0,true,4
+Economy,BLR-DEL,04-14,Vistara,597,10744.0,true,5
+Economy,BLR-DEL,04-14,Air India,367,10744.0,true,5
+Economy,BLR-DEL,15-30,AirAsia,559,2723.0,true,1
+Economy,BLR-DEL,15-30,Go First,543,4028.0,true,2
+Economy,BLR-DEL,15-30,Vistara,911,4111.0,true,3
+Economy,BLR-DEL,15-30,Air India,524,4491.0,true,4
+Economy,BLR-DEL,15-30,IndiGo,648,4500.0,true,5
+Economy,BLR-DEL,15-30,SpiceJet,237,4862.0,true,6
+Economy,BLR-DEL,31-49,AirAsia,664,2723.0,true,1
+Economy,BLR-DEL,31-49,Go First,643,4028.0,true,2
+Economy,BLR-DEL,31-49,IndiGo,783,4071.0,true,3
+Economy,BLR-DEL,31-49,Vistara,1081,4111.0,true,4
+Economy,BLR-DEL,31-49,Air India,600,4294.0,true,5
+Economy,BLR-DEL,31-49,SpiceJet,277,4500.0,true,6
+Economy,BLR-HYD,01-03,Go First,3,4337.0,false,
+Economy,BLR-HYD,01-03,SpiceJet,4,4338.0,false,
+Economy,BLR-HYD,01-03,AirAsia,8,5335.0,false,
+Economy,BLR-HYD,01-03,IndiGo,42,8554.0,true,1
+Economy,BLR-HYD,01-03,Air India,70,13054.0,true,2
+Economy,BLR-HYD,01-03,Vistara,100,14150.0,true,3
+Economy,BLR-HYD,04-14,Go First,77,4337.0,true,1
+Economy,BLR-HYD,04-14,SpiceJet,21,4338.0,false,
+Economy,BLR-HYD,04-14,AirAsia,41,4339.0,true,2
+Economy,BLR-HYD,04-14,IndiGo,229,4548.0,true,3
+Economy,BLR-HYD,04-14,Vistara,565,11205.0,true,4
+Economy,BLR-HYD,04-14,Air India,310,13054.0,true,5
+Economy,BLR-HYD,15-30,AirAsia,65,1714.0,true,1
+Economy,BLR-HYD,15-30,IndiGo,438,3105.0,true,2
+Economy,BLR-HYD,15-30,Go First,191,4337.0,true,3
+Economy,BLR-HYD,15-30,SpiceJet,6,4338.0,false,
+Economy,BLR-HYD,15-30,Vistara,825,6133.0,true,4
+Economy,BLR-HYD,15-30,Air India,494,6515.0,true,5
+Economy,BLR-HYD,31-49,AirAsia,78,1714.0,true,1
+Economy,BLR-HYD,31-49,IndiGo,609,1714.0,true,1
+Economy,BLR-HYD,31-49,Go First,203,5402.0,true,3
+Economy,BLR-HYD,31-49,Vistara,973,6133.0,true,4
+Economy,BLR-HYD,31-49,Air India,563,6200.0,true,5
+Economy,BLR-MAA,01-03,SpiceJet,2,3497.0,false,
+Economy,BLR-MAA,01-03,AirAsia,3,3499.0,false,
+Economy,BLR-MAA,01-03,IndiGo,10,4469.5,false,
+Economy,BLR-MAA,01-03,Air India,58,14524.0,true,1
+Economy,BLR-MAA,01-03,Vistara,81,15667.0,true,2
+Economy,BLR-MAA,04-14,SpiceJet,22,3497.0,false,
+Economy,BLR-MAA,04-14,IndiGo,57,3498.0,true,1
+Economy,BLR-MAA,04-14,AirAsia,22,3499.0,false,
+Economy,BLR-MAA,04-14,Go First,41,10605.0,true,2
+Economy,BLR-MAA,04-14,Vistara,507,12412.0,true,3
+Economy,BLR-MAA,04-14,Air India,204,14524.0,true,4
+Economy,BLR-MAA,15-30,AirAsia,51,1822.0,true,1
+Economy,BLR-MAA,15-30,IndiGo,87,1924.0,true,2
+Economy,BLR-MAA,15-30,SpiceJet,20,2132.0,false,
+Economy,BLR-MAA,15-30,Go First,155,4687.0,true,3
+Economy,BLR-MAA,15-30,Vistara,780,6161.0,true,4
+Economy,BLR-MAA,15-30,Air India,323,6444.0,true,5
+Economy,BLR-MAA,31-49,AirAsia,62,1603.0,true,1
+Economy,BLR-MAA,31-49,IndiGo,128,1604.0,true,2
+Economy,BLR-MAA,31-49,SpiceJet,14,1606.0,false,
+Economy,BLR-MAA,31-49,Go First,173,4687.0,true,3
+Economy,BLR-MAA,31-49,Vistara,913,5505.0,true,4
+Economy,BLR-MAA,31-49,Air India,404,6024.0,true,5
+Economy,BOM-BLR,01-03,Go First,41,6258.0,true,1
+Economy,BOM-BLR,01-03,AirAsia,7,6651.0,false,
+Economy,BOM-BLR,01-03,Air India,91,9201.0,true,2
+Economy,BOM-BLR,01-03,IndiGo,70,12072.5,true,3
+Economy,BOM-BLR,01-03,Vistara,137,13182.0,true,4
+Economy,BOM-BLR,01-03,SpiceJet,5,15709.0,false,
+Economy,BOM-BLR,04-14,Go First,267,5102.0,true,1
+Economy,BOM-BLR,04-14,AirAsia,83,5104.0,true,2
+Economy,BOM-BLR,04-14,IndiGo,396,5927.5,true,3
+Economy,BOM-BLR,04-14,SpiceJet,31,9199.0,true,4
+Economy,BOM-BLR,04-14,Air India,509,9201.0,true,5
+Economy,BOM-BLR,04-14,Vistara,569,11129.0,true,6
+Economy,BOM-BLR,15-30,AirAsia,198,2124.0,true,1
+Economy,BOM-BLR,15-30,SpiceJet,39,3944.0,true,2
+Economy,BOM-BLR,15-30,IndiGo,633,4056.0,true,3
+Economy,BOM-BLR,15-30,Go First,547,5102.0,true,4
+Economy,BOM-BLR,15-30,Vistara,887,6450.0,true,5
+Economy,BOM-BLR,15-30,Air India,720,6502.0,true,6
+Economy,BOM-BLR,31-49,AirAsia,242,2074.0,true,1
+Economy,BOM-BLR,31-49,IndiGo,760,2124.0,true,2
+Economy,BOM-BLR,31-49,SpiceJet,67,4097.0,true,3
+Economy,BOM-BLR,31-49,Go First,528,6319.0,true,4
+Economy,BOM-BLR,31-49,Vistara,1025,6450.0,true,5
+Economy,BOM-BLR,31-49,Air India,854,6502.0,true,6
+Economy,BOM-CCU,01-03,Go First,21,7412.0,false,
+Economy,BOM-CCU,01-03,SpiceJet,45,7728.0,true,1
+Economy,BOM-CCU,01-03,AirAsia,7,10354.0,false,
+Economy,BOM-CCU,01-03,Air India,103,12348.0,true,2
+Economy,BOM-CCU,01-03,Vistara,66,14815.5,true,3
+Economy,BOM-CCU,01-03,IndiGo,88,16428.0,true,4
+Economy,BOM-CCU,04-14,AirAsia,66,7411.0,true,1
+Economy,BOM-CCU,04-14,Go First,201,7412.0,true,2
+Economy,BOM-CCU,04-14,SpiceJet,234,7412.0,true,2
+Economy,BOM-CCU,04-14,Vistara,555,11129.0,true,4
+Economy,BOM-CCU,04-14,IndiGo,360,11182.5,true,5
+Economy,BOM-CCU,04-14,Air India,466,11508.0,true,6
+Economy,BOM-CCU,15-30,AirAsia,174,2836.0,true,1
+Economy,BOM-CCU,15-30,SpiceJet,321,5289.0,true,2
+Economy,BOM-CCU,15-30,Air India,692,5502.0,true,3
+Economy,BOM-CCU,15-30,Go First,446,5817.0,true,4
+Economy,BOM-CCU,15-30,Vistara,830,5949.0,true,5
+Economy,BOM-CCU,15-30,IndiGo,564,6514.0,true,6
+Economy,BOM-CCU,31-49,AirAsia,216,2836.0,true,1
+Economy,BOM-CCU,31-49,IndiGo,678,4090.0,true,2
+Economy,BOM-CCU,31-49,Air India,798,4977.0,true,3
+Economy,BOM-CCU,31-49,Go First,482,5817.0,true,4
+Economy,BOM-CCU,31-49,SpiceJet,373,5818.0,true,5
+Economy,BOM-CCU,31-49,Vistara,988,5949.0,true,6
+Economy,BOM-DEL,01-03,SpiceJet,20,6153.0,false,
+Economy,BOM-DEL,01-03,AirAsia,9,7251.0,false,
+Economy,BOM-DEL,01-03,IndiGo,46,7903.0,true,1
+Economy,BOM-DEL,01-03,Go First,42,9171.0,true,2
+Economy,BOM-DEL,01-03,Air India,99,13083.0,true,3
+Economy,BOM-DEL,01-03,Vistara,127,14028.0,true,4
+Economy,BOM-DEL,04-14,AirAsia,125,5939.0,true,1
+Economy,BOM-DEL,04-14,Go First,326,5942.0,true,2
+Economy,BOM-DEL,04-14,SpiceJet,129,5943.0,true,3
+Economy,BOM-DEL,04-14,IndiGo,263,6153.0,true,4
+Economy,BOM-DEL,04-14,Vistara,661,11403.0,true,5
+Economy,BOM-DEL,04-14,Air India,535,12138.0,true,6
+Economy,BOM-DEL,15-30,AirAsia,266,2336.0,true,1
+Economy,BOM-DEL,15-30,IndiGo,503,2738.0,true,2
+Economy,BOM-DEL,15-30,SpiceJet,155,3014.0,true,3
+Economy,BOM-DEL,15-30,Vistara,976,5232.0,true,4
+Economy,BOM-DEL,15-30,Air India,872,5269.0,true,5
+Economy,BOM-DEL,15-30,Go First,634,5569.0,true,6
+Economy,BOM-DEL,31-49,AirAsia,345,2336.0,true,1
+Economy,BOM-DEL,31-49,SpiceJet,149,2614.0,true,2
+Economy,BOM-DEL,31-49,IndiGo,653,2738.0,true,3
+Economy,BOM-DEL,31-49,Air India,1028,4569.0,true,4
+Economy,BOM-DEL,31-49,Vistara,1156,5232.0,true,5
+Economy,BOM-DEL,31-49,Go First,682,5618.0,true,6
+Economy,BOM-HYD,01-03,Air India,116,7676.0,true,1
+Economy,BOM-HYD,01-03,IndiGo,33,8043.0,true,2
+Economy,BOM-HYD,01-03,Go First,15,11403.0,false,
+Economy,BOM-HYD,01-03,Vistara,133,12557.0,true,3
+Economy,BOM-HYD,04-14,AirAsia,36,4259.0,true,1
+Economy,BOM-HYD,04-14,Go First,182,4262.0,true,2
+Economy,BOM-HYD,04-14,IndiGo,151,4736.0,true,3
+Economy,BOM-HYD,04-14,Air India,523,7584.0,true,4
+Economy,BOM-HYD,04-14,Vistara,590,9879.0,true,5
+Economy,BOM-HYD,15-30,AirAsia,80,2105.0,true,1
+Economy,BOM-HYD,15-30,IndiGo,245,3627.0,true,2
+Economy,BOM-HYD,15-30,Go First,480,3916.0,true,3
+Economy,BOM-HYD,15-30,Vistara,856,4099.0,true,4
+Economy,BOM-HYD,15-30,Air India,751,4593.0,true,5
+Economy,BOM-HYD,31-49,AirAsia,100,2105.0,true,1
+Economy,BOM-HYD,31-49,IndiGo,276,2901.0,true,2
+Economy,BOM-HYD,31-49,Go First,525,3916.0,true,3
+Economy,BOM-HYD,31-49,Vistara,1022,4099.0,true,4
+Economy,BOM-HYD,31-49,Air India,876,4173.0,true,5
+Economy,BOM-MAA,01-03,Air India,85,9201.0,true,1
+Economy,BOM-MAA,01-03,AirAsia,2,12473.5,false,
+Economy,BOM-MAA,01-03,IndiGo,87,12872.0,true,2
+Economy,BOM-MAA,01-03,SpiceJet,7,13713.0,false,
+Economy,BOM-MAA,01-03,Vistara,121,14074.0,true,3
+Economy,BOM-MAA,04-14,AirAsia,29,5939.0,false,
+Economy,BOM-MAA,04-14,SpiceJet,52,5942.0,true,1
+Economy,BOM-MAA,04-14,Go First,16,5942.0,false,
+Economy,BOM-MAA,04-14,IndiGo,394,8201.0,true,2
+Economy,BOM-MAA,04-14,Air India,442,9201.0,true,3
+Economy,BOM-MAA,04-14,Vistara,528,11129.0,true,4
+Economy,BOM-MAA,15-30,AirAsia,84,1890.0,true,1
+Economy,BOM-MAA,15-30,SpiceJet,59,3140.0,true,2
+Economy,BOM-MAA,15-30,IndiGo,604,4069.0,true,3
+Economy,BOM-MAA,15-30,Vistara,822,4348.0,true,4
+Economy,BOM-MAA,15-30,Go First,60,4471.0,true,5
+Economy,BOM-MAA,15-30,Air India,681,5152.0,true,6
+Economy,BOM-MAA,31-49,IndiGo,702,1890.0,true,1
+Economy,BOM-MAA,31-49,AirAsia,107,1890.0,true,1
+Economy,BOM-MAA,31-49,Go First,73,3000.0,true,3
+Economy,BOM-MAA,31-49,SpiceJet,48,3000.0,true,3
+Economy,BOM-MAA,31-49,Vistara,965,4348.0,true,5
+Economy,BOM-MAA,31-49,Air India,799,4417.0,true,6
+Economy,CCU-BLR,01-03,AirAsia,28,9269.0,false,
+Economy,CCU-BLR,01-03,SpiceJet,11,12158.0,false,
+Economy,CCU-BLR,01-03,IndiGo,45,12348.0,true,1
+Economy,CCU-BLR,01-03,Go First,12,13835.5,false,
+Economy,CCU-BLR,01-03,Air India,57,16782.0,true,2
+Economy,CCU-BLR,01-03,Vistara,62,17094.0,true,3
+Economy,CCU-BLR,04-14,AirAsia,149,4555.0,true,1
+Economy,CCU-BLR,04-14,SpiceJet,78,6488.0,true,2
+Economy,CCU-BLR,04-14,Go First,135,6488.0,true,2
+Economy,CCU-BLR,04-14,IndiGo,282,6977.0,true,4
+Economy,CCU-BLR,04-14,Vistara,520,12166.0,true,5
+Economy,CCU-BLR,04-14,Air India,276,13524.0,true,6
+Economy,CCU-BLR,15-30,AirAsia,326,3862.0,true,1
+Economy,CCU-BLR,15-30,SpiceJet,97,5330.0,true,2
+Economy,CCU-BLR,15-30,Go First,323,6109.0,true,3
+Economy,CCU-BLR,15-30,IndiGo,518,6489.0,true,4
+Economy,CCU-BLR,15-30,Air India,365,7053.0,true,5
+Economy,CCU-BLR,15-30,Vistara,778,8111.0,true,6
+Economy,CCU-BLR,31-49,AirAsia,395,3862.0,true,1
+Economy,CCU-BLR,31-49,IndiGo,642,3862.0,true,1
+Economy,CCU-BLR,31-49,SpiceJet,89,4145.0,true,3
+Economy,CCU-BLR,31-49,Go First,331,6109.0,true,4
+Economy,CCU-BLR,31-49,Air India,447,7053.0,true,5
+Economy,CCU-BLR,31-49,Vistara,928,8111.0,true,6
+Economy,CCU-BOM,01-03,Go First,21,7958.0,false,
+Economy,CCU-BOM,01-03,SpiceJet,43,8064.0,true,1
+Economy,CCU-BOM,01-03,AirAsia,8,9328.0,false,
+Economy,CCU-BOM,01-03,IndiGo,35,12789.0,true,2
+Economy,CCU-BOM,01-03,Air India,83,13734.0,true,3
+Economy,CCU-BOM,01-03,Vistara,73,16464.0,true,4
+Economy,CCU-BOM,04-14,AirAsia,74,3987.0,true,1
+Economy,CCU-BOM,04-14,Go First,197,7958.0,true,2
+Economy,CCU-BOM,04-14,SpiceJet,219,7958.0,true,2
+Economy,CCU-BOM,04-14,IndiGo,186,7959.0,true,4
+Economy,CCU-BOM,04-14,Vistara,546,11675.0,true,5
+Economy,CCU-BOM,04-14,Air India,433,12054.0,true,6
+Economy,CCU-BOM,15-30,AirAsia,192,3727.0,true,1
+Economy,CCU-BOM,15-30,IndiGo,384,5605.0,true,2
+Economy,CCU-BOM,15-30,SpiceJet,296,5709.0,true,3
+Economy,CCU-BOM,15-30,Go First,443,5888.0,true,4
+Economy,CCU-BOM,15-30,Air India,676,6048.0,true,5
+Economy,CCU-BOM,15-30,Vistara,844,6067.0,true,6
+Economy,CCU-BOM,31-49,AirAsia,228,3379.0,true,1
+Economy,CCU-BOM,31-49,IndiGo,500,4499.0,true,2
+Economy,CCU-BOM,31-49,Air India,783,5523.0,true,3
+Economy,CCU-BOM,31-49,Go First,485,5853.0,true,4
+Economy,CCU-BOM,31-49,SpiceJet,349,5934.0,true,5
+Economy,CCU-BOM,31-49,Vistara,1005,6067.0,true,6
+Economy,CCU-DEL,01-03,Go First,7,6488.0,false,
+Economy,CCU-DEL,01-03,AirAsia,17,7934.0,false,
+Economy,CCU-DEL,01-03,IndiGo,58,11372.0,true,1
+Economy,CCU-DEL,01-03,SpiceJet,15,11633.0,false,
+Economy,CCU-DEL,01-03,Air India,44,14889.0,true,2
+Economy,CCU-DEL,01-03,Vistara,68,19201.0,true,3
+Economy,CCU-DEL,04-14,AirAsia,136,6353.0,true,1
+Economy,CCU-DEL,04-14,Go First,178,6488.0,true,2
+Economy,CCU-DEL,04-14,SpiceJet,112,6488.0,true,2
+Economy,CCU-DEL,04-14,IndiGo,422,7119.0,true,4
+Economy,CCU-DEL,04-14,Air India,392,13524.0,true,5
+Economy,CCU-DEL,04-14,Vistara,420,14364.0,true,6
+Economy,CCU-DEL,15-30,AirAsia,304,3014.0,true,1
+Economy,CCU-DEL,15-30,SpiceJet,148,5120.0,true,2
+Economy,CCU-DEL,15-30,Air India,607,5828.0,true,3
+Economy,CCU-DEL,15-30,Go First,491,6324.0,true,4
+Economy,CCU-DEL,15-30,IndiGo,629,6356.0,true,5
+Economy,CCU-DEL,15-30,Vistara,571,6723.0,true,6
+Economy,CCU-DEL,31-49,AirAsia,370,3014.0,true,1
+Economy,CCU-DEL,31-49,IndiGo,756,4439.0,true,2
+Economy,CCU-DEL,31-49,Air India,767,5467.0,true,3
+Economy,CCU-DEL,31-49,SpiceJet,166,6294.0,true,4
+Economy,CCU-DEL,31-49,Go First,478,6324.0,true,5
+Economy,CCU-DEL,31-49,Vistara,660,6461.0,true,6
+Economy,CCU-HYD,01-03,AirAsia,5,8564.0,false,
+Economy,CCU-HYD,01-03,SpiceJet,4,10375.0,false,
+Economy,CCU-HYD,01-03,Go First,5,11790.0,false,
+Economy,CCU-HYD,01-03,Air India,66,14154.0,true,1
+Economy,CCU-HYD,01-03,IndiGo,81,15309.0,true,2
+Economy,CCU-HYD,01-03,Vistara,49,16674.0,true,3
+Economy,CCU-HYD,04-14,AirAsia,53,6487.0,true,1
+Economy,CCU-HYD,04-14,Go First,64,6488.0,true,2
+Economy,CCU-HYD,04-14,SpiceJet,36,6488.0,true,2
+Economy,CCU-HYD,04-14,IndiGo,373,11372.0,true,4
+Economy,CCU-HYD,04-14,Vistara,361,11675.0,true,5
+Economy,CCU-HYD,04-14,Air India,298,12054.0,true,6
+Economy,CCU-HYD,15-30,AirAsia,112,4589.0,true,1
+Economy,CCU-HYD,15-30,Go First,145,5303.0,true,2
+Economy,CCU-HYD,15-30,Air India,438,6064.0,true,3
+Economy,CCU-HYD,15-30,IndiGo,563,6489.0,true,4
+Economy,CCU-HYD,15-30,Vistara,622,7020.0,true,5
+Economy,CCU-HYD,15-30,SpiceJet,53,7126.0,true,6
+Economy,CCU-HYD,31-49,IndiGo,667,4148.0,true,1
+Economy,CCU-HYD,31-49,AirAsia,128,4589.0,true,2
+Economy,CCU-HYD,31-49,Air India,494,5145.0,true,3
+Economy,CCU-HYD,31-49,Go First,152,5303.0,true,4
+Economy,CCU-HYD,31-49,Vistara,730,6075.0,true,5
+Economy,CCU-HYD,31-49,SpiceJet,56,6080.0,true,6
+Economy,CCU-MAA,01-03,AirAsia,8,8235.0,false,
+Economy,CCU-MAA,01-03,IndiGo,38,10636.5,true,1
+Economy,CCU-MAA,01-03,SpiceJet,8,13997.5,false,
+Economy,CCU-MAA,01-03,Air India,57,16464.0,true,2
+Economy,CCU-MAA,01-03,Vistara,41,19089.0,true,3
+Economy,CCU-MAA,04-14,SpiceJet,52,6488.0,true,1
+Economy,CCU-MAA,04-14,AirAsia,49,6490.0,true,2
+Economy,CCU-MAA,04-14,IndiGo,219,6977.0,true,3
+Economy,CCU-MAA,04-14,Vistara,380,13014.0,true,4
+Economy,CCU-MAA,04-14,Go First,13,13386.0,false,
+Economy,CCU-MAA,04-14,Air India,259,13944.0,true,5
+Economy,CCU-MAA,15-30,AirAsia,118,5176.0,true,1
+Economy,CCU-MAA,15-30,SpiceJet,64,5227.0,true,2
+Economy,CCU-MAA,15-30,IndiGo,412,5465.0,true,3
+Economy,CCU-MAA,15-30,Air India,406,6027.0,true,4
+Economy,CCU-MAA,15-30,Vistara,553,7269.0,true,5
+Economy,CCU-MAA,15-30,Go First,57,8119.0,true,6
+Economy,CCU-MAA,31-49,IndiGo,486,3067.0,true,1
+Economy,CCU-MAA,31-49,AirAsia,129,3961.0,true,2
+Economy,CCU-MAA,31-49,SpiceJet,51,4913.0,true,3
+Economy,CCU-MAA,31-49,Air India,462,5390.0,true,4
+Economy,CCU-MAA,31-49,Go First,53,6985.0,true,5
+Economy,CCU-MAA,31-49,Vistara,591,7021.0,true,6
+Economy,DEL-BLR,01-03,AirAsia,43,9736.0,true,1
+Economy,DEL-BLR,01-03,Air India,90,11861.5,true,2
+Economy,DEL-BLR,01-03,Go First,42,12318.5,true,3
+Economy,DEL-BLR,01-03,Vistara,116,12623.0,true,4
+Economy,DEL-BLR,01-03,SpiceJet,23,13831.0,false,
+Economy,DEL-BLR,01-03,IndiGo,91,14548.0,true,5
+Economy,DEL-BLR,04-14,Go First,262,7424.0,true,1
+Economy,DEL-BLR,04-14,SpiceJet,143,7425.0,true,2
+Economy,DEL-BLR,04-14,AirAsia,281,7426.0,true,3
+Economy,DEL-BLR,04-14,IndiGo,402,9945.0,true,4
+Economy,DEL-BLR,04-14,Air India,422,10680.0,true,5
+Economy,DEL-BLR,04-14,Vistara,594,10680.0,true,5
+Economy,DEL-BLR,15-30,AirAsia,560,3569.0,true,1
+Economy,DEL-BLR,15-30,Go First,539,4020.0,true,2
+Economy,DEL-BLR,15-30,Air India,619,4427.0,true,3
+Economy,DEL-BLR,15-30,Vistara,923,4496.0,true,4
+Economy,DEL-BLR,15-30,IndiGo,644,4500.0,true,5
+Economy,DEL-BLR,15-30,SpiceJet,200,5389.0,true,6
+Economy,DEL-BLR,31-49,AirAsia,665,3090.0,true,1
+Economy,DEL-BLR,31-49,IndiGo,782,4007.0,true,2
+Economy,DEL-BLR,31-49,Go First,646,4166.5,true,3
+Economy,DEL-BLR,31-49,Air India,717,4230.0,true,4
+Economy,DEL-BLR,31-49,Vistara,1090,4496.0,true,5
+Economy,DEL-BLR,31-49,SpiceJet,250,5610.0,true,6
+Economy,DEL-BOM,01-03,AirAsia,12,5956.0,false,
+Economy,DEL-BOM,01-03,SpiceJet,23,9183.0,false,
+Economy,DEL-BOM,01-03,IndiGo,65,10838.0,true,1
+Economy,DEL-BOM,01-03,Go First,51,10863.0,true,2
+Economy,DEL-BOM,01-03,Air India,103,13086.0,true,3
+Economy,DEL-BOM,01-03,Vistara,144,14460.5,true,4
+Economy,DEL-BOM,04-14,Go First,319,5954.0,true,1
+Economy,DEL-BOM,04-14,SpiceJet,140,5955.0,true,2
+Economy,DEL-BOM,04-14,AirAsia,88,5956.0,true,3
+Economy,DEL-BOM,04-14,IndiGo,320,6585.0,true,4
+Economy,DEL-BOM,04-14,Vistara,666,10575.0,true,5
+Economy,DEL-BOM,04-14,Air India,573,12150.0,true,6
+Economy,DEL-BOM,15-30,AirAsia,244,2409.0,true,1
+Economy,DEL-BOM,15-30,SpiceJet,173,2621.0,true,2
+Economy,DEL-BOM,15-30,IndiGo,575,3546.0,true,3
+Economy,DEL-BOM,15-30,Go First,606,5087.0,true,4
+Economy,DEL-BOM,15-30,Vistara,972,5227.0,true,5
+Economy,DEL-BOM,15-30,Air India,887,5241.0,true,6
+Economy,DEL-BOM,31-49,AirAsia,288,2409.0,true,1
+Economy,DEL-BOM,31-49,IndiGo,696,2791.0,true,2
+Economy,DEL-BOM,31-49,SpiceJet,168,3371.0,true,3
+Economy,DEL-BOM,31-49,Air India,1049,4780.0,true,4
+Economy,DEL-BOM,31-49,Go First,674,5087.0,true,5
+Economy,DEL-BOM,31-49,Vistara,1146,5227.0,true,6
+Economy,DEL-CCU,01-03,Go First,41,5954.0,true,1
+Economy,DEL-CCU,01-03,AirAsia,23,6443.0,false,
+Economy,DEL-CCU,01-03,SpiceJet,28,8370.0,false,
+Economy,DEL-CCU,01-03,IndiGo,96,11651.5,true,2
+Economy,DEL-CCU,01-03,Air India,99,12990.0,true,3
+Economy,DEL-CCU,01-03,Vistara,80,16035.0,true,4
+Economy,DEL-CCU,04-14,AirAsia,130,5953.0,true,1
+Economy,DEL-CCU,04-14,Go First,246,5954.0,true,2
+Economy,DEL-CCU,04-14,SpiceJet,118,5954.0,true,2
+Economy,DEL-CCU,04-14,IndiGo,415,6932.0,true,4
+Economy,DEL-CCU,04-14,Air India,487,12465.0,true,5
+Economy,DEL-CCU,04-14,Vistara,475,14355.0,true,6
+Economy,DEL-CCU,15-30,AirAsia,288,3175.0,true,1
+Economy,DEL-CCU,15-30,SpiceJet,167,4898.0,true,2
+Economy,DEL-CCU,15-30,Air India,709,5805.0,true,3
+Economy,DEL-CCU,15-30,IndiGo,618,5881.5,true,4
+Economy,DEL-CCU,15-30,Go First,483,5954.0,true,5
+Economy,DEL-CCU,15-30,Vistara,650,7280.0,true,6
+Economy,DEL-CCU,31-49,AirAsia,333,3175.0,true,1
+Economy,DEL-CCU,31-49,IndiGo,748,3999.0,true,2
+Economy,DEL-CCU,31-49,Air India,905,4933.0,true,3
+Economy,DEL-CCU,31-49,SpiceJet,181,6129.0,true,4
+Economy,DEL-CCU,31-49,Go First,509,6395.0,true,5
+Economy,DEL-CCU,31-49,Vistara,825,6598.0,true,6
+Economy,DEL-HYD,01-03,Go First,8,6243.0,false,
+Economy,DEL-HYD,01-03,SpiceJet,6,8698.5,false,
+Economy,DEL-HYD,01-03,IndiGo,34,10050.0,true,1
+Economy,DEL-HYD,01-03,Vistara,78,10680.0,true,2
+Economy,DEL-HYD,01-03,AirAsia,18,10756.5,false,
+Economy,DEL-HYD,01-03,Air India,78,11310.0,true,3
+Economy,DEL-HYD,04-14,AirAsia,145,5953.0,true,1
+Economy,DEL-HYD,04-14,Go First,69,5954.0,true,2
+Economy,DEL-HYD,04-14,SpiceJet,42,5955.0,true,3
+Economy,DEL-HYD,04-14,IndiGo,183,8895.0,true,4
+Economy,DEL-HYD,04-14,Vistara,546,9840.0,true,5
+Economy,DEL-HYD,04-14,Air India,344,10891.5,true,6
+Economy,DEL-HYD,15-30,AirAsia,256,2050.0,true,1
+Economy,DEL-HYD,15-30,SpiceJet,51,3625.0,true,2
+Economy,DEL-HYD,15-30,IndiGo,359,4393.0,true,3
+Economy,DEL-HYD,15-30,Air India,626,5232.0,true,4
+Economy,DEL-HYD,15-30,Go First,185,5657.0,true,5
+Economy,DEL-HYD,15-30,Vistara,797,5772.0,true,6
+Economy,DEL-HYD,31-49,AirAsia,309,2050.0,true,1
+Economy,DEL-HYD,31-49,IndiGo,460,3445.0,true,2
+Economy,DEL-HYD,31-49,Air India,748,4415.0,true,3
+Economy,DEL-HYD,31-49,Go First,235,5657.0,true,4
+Economy,DEL-HYD,31-49,Vistara,951,5761.0,true,5
+Economy,DEL-HYD,31-49,SpiceJet,53,8100.0,true,6
+Economy,DEL-MAA,01-03,AirAsia,7,7426.0,false,
+Economy,DEL-MAA,01-03,SpiceJet,31,7530.0,true,1
+Economy,DEL-MAA,01-03,IndiGo,78,9242.0,true,2
+Economy,DEL-MAA,01-03,Air India,50,12780.0,true,3
+Economy,DEL-MAA,01-03,Vistara,77,17610.0,true,4
+Economy,DEL-MAA,04-14,SpiceJet,194,7425.0,true,1
+Economy,DEL-MAA,04-14,Go First,93,7426.0,true,2
+Economy,DEL-MAA,04-14,AirAsia,88,7426.0,true,2
+Economy,DEL-MAA,04-14,IndiGo,391,7950.0,true,4
+Economy,DEL-MAA,04-14,Air India,272,11520.0,true,5
+Economy,DEL-MAA,04-14,Vistara,471,11625.0,true,6
+Economy,DEL-MAA,15-30,AirAsia,283,1998.0,true,1
+Economy,DEL-MAA,15-30,Air India,477,3988.0,true,2
+Economy,DEL-MAA,15-30,SpiceJet,276,4149.0,true,3
+Economy,DEL-MAA,15-30,IndiGo,602,4181.0,true,4
+Economy,DEL-MAA,15-30,Go First,352,4896.0,true,5
+Economy,DEL-MAA,15-30,Vistara,747,5552.0,true,6
+Economy,DEL-MAA,31-49,AirAsia,326,1998.0,true,1
+Economy,DEL-MAA,31-49,IndiGo,718,3389.0,true,2
+Economy,DEL-MAA,31-49,Air India,606,3988.0,true,3
+Economy,DEL-MAA,31-49,Go First,364,4896.0,true,4
+Economy,DEL-MAA,31-49,Vistara,906,5098.0,true,5
+Economy,DEL-MAA,31-49,SpiceJet,257,5107.0,true,6
+Economy,HYD-BLR,01-03,Go First,3,4452.0,false,
+Economy,HYD-BLR,01-03,AirAsia,11,6554.0,false,
+Economy,HYD-BLR,01-03,IndiGo,28,9052.0,false,
+Economy,HYD-BLR,01-03,Air India,35,15368.0,true,1
+Economy,HYD-BLR,01-03,Vistara,48,17683.0,true,2
+Economy,HYD-BLR,04-14,Go First,44,4452.0,true,1
+Economy,HYD-BLR,04-14,IndiGo,201,4453.0,true,2
+Economy,HYD-BLR,04-14,AirAsia,63,4454.0,true,3
+Economy,HYD-BLR,04-14,Vistara,544,11319.0,true,4
+Economy,HYD-BLR,04-14,Air India,227,13168.0,true,5
+Economy,HYD-BLR,15-30,AirAsia,112,2728.0,true,1
+Economy,HYD-BLR,15-30,IndiGo,377,3072.0,true,2
+Economy,HYD-BLR,15-30,Go First,146,4452.0,true,3
+Economy,HYD-BLR,15-30,Air India,310,6314.0,true,4
+Economy,HYD-BLR,15-30,Vistara,826,6461.0,true,5
+Economy,HYD-BLR,31-49,IndiGo,553,1776.0,true,1
+Economy,HYD-BLR,31-49,AirAsia,136,2623.0,true,2
+Economy,HYD-BLR,31-49,Air India,380,5894.0,true,3
+Economy,HYD-BLR,31-49,Go First,138,6256.0,true,4
+Economy,HYD-BLR,31-49,Vistara,982,6461.0,true,5
+Economy,HYD-BOM,01-03,AirAsia,3,7775.0,false,
+Economy,HYD-BOM,01-03,IndiGo,29,12013.0,false,
+Economy,HYD-BOM,01-03,Go First,8,13589.0,false,
+Economy,HYD-BOM,01-03,Air India,57,15252.0,true,1
+Economy,HYD-BOM,01-03,Vistara,63,16213.0,true,2
+Economy,HYD-BOM,04-14,AirAsia,63,4449.0,true,1
+Economy,HYD-BOM,04-14,Go First,173,4452.0,true,2
+Economy,HYD-BOM,04-14,IndiGo,189,7656.0,true,3
+Economy,HYD-BOM,04-14,Air India,481,8236.0,true,4
+Economy,HYD-BOM,04-14,Vistara,572,10158.5,true,5
+Economy,HYD-BOM,15-30,AirAsia,144,2250.0,true,1
+Economy,HYD-BOM,15-30,IndiGo,306,4036.0,true,2
+Economy,HYD-BOM,15-30,Go First,463,4165.0,true,3
+Economy,HYD-BOM,15-30,Vistara,841,4660.0,true,4
+Economy,HYD-BOM,15-30,Air India,743,4879.0,true,5
+Economy,HYD-BOM,31-49,AirAsia,171,2250.0,true,1
+Economy,HYD-BOM,31-49,IndiGo,309,3096.0,true,2
+Economy,HYD-BOM,31-49,Go First,522,4165.0,true,3
+Economy,HYD-BOM,31-49,Air India,866,4363.0,true,4
+Economy,HYD-BOM,31-49,Vistara,988,4436.0,true,5
+Economy,HYD-CCU,01-03,AirAsia,7,7120.0,false,
+Economy,HYD-CCU,01-03,SpiceJet,10,11225.0,false,
+Economy,HYD-CCU,01-03,IndiGo,76,11231.0,true,1
+Economy,HYD-CCU,01-03,Go First,4,12550.5,false,
+Economy,HYD-CCU,01-03,Air India,40,16487.5,true,2
+Economy,HYD-CCU,01-03,Vistara,31,18103.0,true,3
+Economy,HYD-CCU,04-14,AirAsia,70,5291.0,true,1
+Economy,HYD-CCU,04-14,SpiceJet,51,5292.0,true,2
+Economy,HYD-CCU,04-14,Go First,51,5292.0,true,2
+Economy,HYD-CCU,04-14,IndiGo,373,5923.0,true,4
+Economy,HYD-CCU,04-14,Vistara,380,11854.0,true,5
+Economy,HYD-CCU,04-14,Air India,264,12118.0,true,6
+Economy,HYD-CCU,15-30,AirAsia,144,2056.0,true,1
+Economy,HYD-CCU,15-30,Go First,128,5292.0,true,2
+Economy,HYD-CCU,15-30,IndiGo,571,5293.0,true,3
+Economy,HYD-CCU,15-30,Air India,444,5706.0,true,4
+Economy,HYD-CCU,15-30,SpiceJet,61,6799.0,true,5
+Economy,HYD-CCU,15-30,Vistara,627,7767.0,true,6
+Economy,HYD-CCU,31-49,AirAsia,176,2056.0,true,1
+Economy,HYD-CCU,31-49,IndiGo,672,4390.0,true,2
+Economy,HYD-CCU,31-49,Air India,527,4789.0,true,3
+Economy,HYD-CCU,31-49,Go First,137,5699.0,true,4
+Economy,HYD-CCU,31-49,Vistara,720,6275.0,true,5
+Economy,HYD-CCU,31-49,SpiceJet,46,6595.0,true,6
+Economy,HYD-DEL,01-03,AirAsia,15,8393.0,false,
+Economy,HYD-DEL,01-03,SpiceJet,4,8783.0,false,
+Economy,HYD-DEL,01-03,IndiGo,31,12013.0,true,1
+Economy,HYD-DEL,01-03,Vistara,25,12276.0,false,
+Economy,HYD-DEL,01-03,Air India,55,14166.0,true,2
+Economy,HYD-DEL,01-03,Go First,3,19573.0,false,
+Economy,HYD-DEL,04-14,AirAsia,109,6131.0,true,1
+Economy,HYD-DEL,04-14,Go First,91,6132.0,true,2
+Economy,HYD-DEL,04-14,SpiceJet,41,6133.0,true,3
+Economy,HYD-DEL,04-14,IndiGo,205,9073.0,true,4
+Economy,HYD-DEL,04-14,Vistara,517,10018.0,true,5
+Economy,HYD-DEL,04-14,Air India,275,11488.0,true,6
+Economy,HYD-DEL,15-30,AirAsia,212,2228.0,true,1
+Economy,HYD-DEL,15-30,SpiceJet,52,3775.0,true,2
+Economy,HYD-DEL,15-30,IndiGo,373,4746.0,true,3
+Economy,HYD-DEL,15-30,Air India,485,5437.0,true,4
+Economy,HYD-DEL,15-30,Vistara,692,5823.0,true,5
+Economy,HYD-DEL,15-30,Go First,287,6132.0,true,6
+Economy,HYD-DEL,31-49,AirAsia,260,2228.0,true,1
+Economy,HYD-DEL,31-49,IndiGo,486,3397.0,true,2
+Economy,HYD-DEL,31-49,Air India,613,4387.0,true,3
+Economy,HYD-DEL,31-49,Go First,269,5720.0,true,4
+Economy,HYD-DEL,31-49,Vistara,866,5823.0,true,5
+Economy,HYD-DEL,31-49,SpiceJet,52,8394.0,true,6
+Economy,HYD-MAA,01-03,AirAsia,6,7011.0,false,
+Economy,HYD-MAA,01-03,IndiGo,49,10585.0,true,1
+Economy,HYD-MAA,01-03,SpiceJet,1,10962.0,false,
+Economy,HYD-MAA,01-03,Air India,32,17473.0,true,2
+Economy,HYD-MAA,01-03,Vistara,46,18175.0,true,3
+Economy,HYD-MAA,04-14,AirAsia,31,4451.0,true,1
+Economy,HYD-MAA,04-14,Go First,3,4452.0,false,
+Economy,HYD-MAA,04-14,SpiceJet,5,4453.0,false,
+Economy,HYD-MAA,04-14,IndiGo,283,4453.0,true,2
+Economy,HYD-MAA,04-14,Vistara,354,11497.0,true,3
+Economy,HYD-MAA,04-14,Air India,159,13339.0,true,4
+Economy,HYD-MAA,15-30,Go First,16,1543.0,false,
+Economy,HYD-MAA,15-30,AirAsia,52,1776.0,true,1
+Economy,HYD-MAA,15-30,SpiceJet,5,2247.0,false,
+Economy,HYD-MAA,15-30,IndiGo,518,4453.0,true,2
+Economy,HYD-MAA,15-30,Air India,320,4964.0,true,3
+Economy,HYD-MAA,15-30,Vistara,570,6287.0,true,4
+Economy,HYD-MAA,31-49,Go First,19,1543.0,false,
+Economy,HYD-MAA,31-49,SpiceJet,4,1566.0,false,
+Economy,HYD-MAA,31-49,AirAsia,59,1776.0,true,1
+Economy,HYD-MAA,31-49,IndiGo,586,1788.0,true,2
+Economy,HYD-MAA,31-49,Air India,383,4229.0,true,3
+Economy,HYD-MAA,31-49,Vistara,653,6287.0,true,4
+Economy,MAA-BLR,01-03,SpiceJet,2,3361.0,false,
+Economy,MAA-BLR,01-03,AirAsia,3,3573.0,false,
+Economy,MAA-BLR,01-03,IndiGo,11,7352.0,false,
+Economy,MAA-BLR,01-03,Go First,1,12078.0,false,
+Economy,MAA-BLR,01-03,Vistara,48,20058.0,true,1
+Economy,MAA-BLR,01-03,Air India,48,22630.5,true,2
+Economy,MAA-BLR,04-14,SpiceJet,19,3361.0,false,
+Economy,MAA-BLR,04-14,IndiGo,69,3362.0,true,1
+Economy,MAA-BLR,04-14,AirAsia,22,3363.0,false,
+Economy,MAA-BLR,04-14,Go First,46,10469.0,true,2
+Economy,MAA-BLR,04-14,Vistara,450,11650.0,true,3
+Economy,MAA-BLR,04-14,Air India,187,14388.0,true,4
+Economy,MAA-BLR,15-30,AirAsia,51,1548.0,true,1
+Economy,MAA-BLR,15-30,IndiGo,110,1654.0,true,2
+Economy,MAA-BLR,15-30,SpiceJet,20,1996.0,false,
+Economy,MAA-BLR,15-30,Go First,156,4612.0,true,3
+Economy,MAA-BLR,15-30,Vistara,730,6432.0,true,4
+Economy,MAA-BLR,15-30,Air India,313,6450.0,true,5
+Economy,MAA-BLR,31-49,AirAsia,62,1443.0,true,1
+Economy,MAA-BLR,31-49,IndiGo,158,1443.0,true,1
+Economy,MAA-BLR,31-49,SpiceJet,14,1444.0,false,
+Economy,MAA-BLR,31-49,Go First,179,4612.0,true,3
+Economy,MAA-BLR,31-49,Vistara,889,4755.0,true,4
+Economy,MAA-BLR,31-49,Air India,374,5888.0,true,5
+Economy,MAA-BOM,01-03,SpiceJet,7,6407.0,false,
+Economy,MAA-BOM,01-03,AirAsia,2,8034.0,false,
+Economy,MAA-BOM,01-03,IndiGo,48,15647.0,true,1
+Economy,MAA-BOM,01-03,Air India,54,17833.0,true,2
+Economy,MAA-BOM,01-03,Vistara,69,18378.0,true,3
+Economy,MAA-BOM,04-14,AirAsia,33,5880.0,true,1
+Economy,MAA-BOM,04-14,Go First,12,5881.0,false,
+Economy,MAA-BOM,04-14,SpiceJet,67,5881.0,true,2
+Economy,MAA-BOM,04-14,IndiGo,373,8245.0,true,3
+Economy,MAA-BOM,04-14,Air India,402,10643.0,true,4
+Economy,MAA-BOM,04-14,Vistara,485,11069.0,true,5
+Economy,MAA-BOM,15-30,AirAsia,85,1830.0,true,1
+Economy,MAA-BOM,15-30,Go First,46,3000.0,true,2
+Economy,MAA-BOM,15-30,IndiGo,603,3917.0,true,3
+Economy,MAA-BOM,15-30,SpiceJet,69,4048.0,true,4
+Economy,MAA-BOM,15-30,Vistara,736,5037.0,true,5
+Economy,MAA-BOM,15-30,Air India,700,5617.0,true,6
+Economy,MAA-BOM,31-49,AirAsia,100,1830.0,true,1
+Economy,MAA-BOM,31-49,IndiGo,682,2792.0,true,2
+Economy,MAA-BOM,31-49,Go First,63,3000.0,true,3
+Economy,MAA-BOM,31-49,SpiceJet,62,3000.0,true,3
+Economy,MAA-BOM,31-49,Air India,763,4357.0,true,5
+Economy,MAA-BOM,31-49,Vistara,826,4637.0,true,6
+Economy,MAA-CCU,01-03,SpiceJet,5,5147.0,false,
+Economy,MAA-CCU,01-03,AirAsia,5,6406.0,false,
+Economy,MAA-CCU,01-03,Go First,1,10608.0,false,
+Economy,MAA-CCU,01-03,IndiGo,52,11208.5,true,1
+Economy,MAA-CCU,01-03,Vistara,34,19670.0,true,2
+Economy,MAA-CCU,01-03,Air India,42,20185.5,true,3
+Economy,MAA-CCU,04-14,SpiceJet,41,5041.0,true,1
+Economy,MAA-CCU,04-14,AirAsia,47,5043.0,true,2
+Economy,MAA-CCU,04-14,IndiGo,352,6869.0,true,3
+Economy,MAA-CCU,04-14,Go First,26,10896.0,false,
+Economy,MAA-CCU,04-14,Vistara,390,14014.0,true,4
+Economy,MAA-CCU,04-14,Air India,223,14077.0,true,5
+Economy,MAA-CCU,15-30,AirAsia,114,4087.0,true,1
+Economy,MAA-CCU,15-30,SpiceJet,52,4620.0,true,2
+Economy,MAA-CCU,15-30,IndiGo,516,5042.0,true,3
+Economy,MAA-CCU,15-30,Air India,331,5623.0,true,4
+Economy,MAA-CCU,15-30,Go First,75,6985.0,true,5
+Economy,MAA-CCU,15-30,Vistara,582,7344.0,true,6
+Economy,MAA-CCU,31-49,AirAsia,141,2361.0,true,1
+Economy,MAA-CCU,31-49,IndiGo,621,3407.0,true,2
+Economy,MAA-CCU,31-49,SpiceJet,47,4281.0,true,3
+Economy,MAA-CCU,31-49,Air India,427,4784.0,true,4
+Economy,MAA-CCU,31-49,Go First,70,6985.0,true,5
+Economy,MAA-CCU,31-49,Vistara,657,7081.0,true,6
+Economy,MAA-DEL,01-03,AirAsia,8,7353.0,false,
+Economy,MAA-DEL,01-03,SpiceJet,27,7457.0,false,
+Economy,MAA-DEL,01-03,IndiGo,52,12397.0,true,1
+Economy,MAA-DEL,01-03,Vistara,17,14283.0,false,
+Economy,MAA-DEL,01-03,Air India,38,15175.5,true,2
+Economy,MAA-DEL,04-14,Go First,58,7352.0,true,1
+Economy,MAA-DEL,04-14,SpiceJet,182,7352.0,true,1
+Economy,MAA-DEL,04-14,AirAsia,103,7353.0,true,3
+Economy,MAA-DEL,04-14,IndiGo,376,7877.0,true,4
+Economy,MAA-DEL,04-14,Air India,225,11448.0,true,5
+Economy,MAA-DEL,04-14,Vistara,490,11868.0,true,6
+Economy,MAA-DEL,15-30,AirAsia,266,2477.0,true,1
+Economy,MAA-DEL,15-30,SpiceJet,266,4048.0,true,2
+Economy,MAA-DEL,15-30,IndiGo,602,4071.0,true,3
+Economy,MAA-DEL,15-30,Air India,364,4494.0,true,4
+Economy,MAA-DEL,15-30,Go First,239,4827.0,true,5
+Economy,MAA-DEL,15-30,Vistara,741,5606.0,true,6
+Economy,MAA-DEL,31-49,AirAsia,330,2477.0,true,1
+Economy,MAA-DEL,31-49,IndiGo,717,3361.0,true,2
+Economy,MAA-DEL,31-49,Air India,497,3916.0,true,3
+Economy,MAA-DEL,31-49,SpiceJet,288,4827.0,true,4
+Economy,MAA-DEL,31-49,Go First,279,4827.0,true,4
+Economy,MAA-DEL,31-49,Vistara,895,5206.0,true,6
+Economy,MAA-HYD,01-03,SpiceJet,5,4307.0,false,
+Economy,MAA-HYD,01-03,AirAsia,2,8035.0,false,
+Economy,MAA-HYD,01-03,IndiGo,42,10504.5,true,1
+Economy,MAA-HYD,01-03,Air India,37,18063.0,true,2
+Economy,MAA-HYD,01-03,Vistara,35,18378.0,true,3
+Economy,MAA-HYD,04-14,AirAsia,21,4200.0,false,
+Economy,MAA-HYD,04-14,Go First,4,4201.0,false,
+Economy,MAA-HYD,04-14,SpiceJet,24,4202.0,false,
+Economy,MAA-HYD,04-14,IndiGo,312,4969.0,true,1
+Economy,MAA-HYD,04-14,Vistara,410,11247.0,true,2
+Economy,MAA-HYD,04-14,Air India,172,13338.0,true,3
+Economy,MAA-HYD,15-30,Go First,14,1105.0,false,
+Economy,MAA-HYD,15-30,AirAsia,44,1550.0,true,1
+Economy,MAA-HYD,15-30,SpiceJet,14,1996.0,false,
+Economy,MAA-HYD,15-30,IndiGo,455,3491.0,true,2
+Economy,MAA-HYD,15-30,Air India,264,4714.0,true,3
+Economy,MAA-HYD,15-30,Vistara,496,6015.0,true,4
+Economy,MAA-HYD,31-49,Go First,20,1105.0,false,
+Economy,MAA-HYD,31-49,SpiceJet,8,1106.0,false,
+Economy,MAA-HYD,31-49,AirAsia,59,1550.0,true,1
+Economy,MAA-HYD,31-49,IndiGo,595,1551.0,true,2
+Economy,MAA-HYD,31-49,Air India,314,3979.0,true,3
+Economy,MAA-HYD,31-49,Vistara,664,6015.0,true,4

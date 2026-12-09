@@ -1,0 +1,324 @@
+cabin_class,route,dep_bucket,bucket_label,bucket_order,n,median_fare,p25,p75,is_sufficient,rank,vs_best_pct
+Business,BLR-BOM,Late_Night,Late night (00:00-04:00),1,23,56058.0,56058.0,56058.0,false,,
+Business,BLR-BOM,Early_Morning,Early morning (04:01-08:00),2,1334,61404.0,54684.0,69244.0,true,3,12.3
+Business,BLR-BOM,Morning,Morning (08:01-12:00),3,1128,62524.0,54684.0,69244.0,true,5,14.3
+Business,BLR-BOM,Afternoon,Afternoon (12:01-16:00),4,271,54684.0,44863.0,54684.0,true,1,0.0
+Business,BLR-BOM,Evening,Evening (16:01-20:00),5,904,61404.0,54684.0,69244.0,true,3,12.3
+Business,BLR-BOM,Night,Night (20:01-23:59),6,536,54684.0,54684.0,68841.0,true,1,0.0
+Business,BLR-CCU,Late_Night,Late night (00:00-04:00),1,18,25000.0,25000.0,25000.0,false,,
+Business,BLR-CCU,Early_Morning,Early morning (04:01-08:00),2,652,60508.0,51817.0,60508.0,true,1,0.0
+Business,BLR-CCU,Morning,Morning (08:01-12:00),3,701,60508.0,51817.0,62188.0,true,1,0.0
+Business,BLR-CCU,Afternoon,Afternoon (12:01-16:00),4,145,60508.0,36763.0,60508.0,true,1,0.0
+Business,BLR-CCU,Evening,Evening (16:01-20:00),5,1159,60508.0,51817.0,62188.0,true,1,0.0
+Business,BLR-CCU,Night,Night (20:01-23:59),6,466,60508.0,51817.0,61404.0,true,1,0.0
+Business,BLR-DEL,Late_Night,Late night (00:00-04:00),1,61,52586.0,52586.0,52586.0,true,4,23.7
+Business,BLR-DEL,Early_Morning,Early morning (04:01-08:00),2,914,42521.0,35554.0,54841.0,true,1,0.0
+Business,BLR-DEL,Morning,Morning (08:01-12:00),3,960,54841.0,42521.0,57081.0,true,5,29.0
+Business,BLR-DEL,Afternoon,Afternoon (12:01-16:00),4,187,45435.0,37658.0,51350.0,true,3,6.9
+Business,BLR-DEL,Evening,Evening (16:01-20:00),5,1243,42521.0,42521.0,57081.0,true,1,0.0
+Business,BLR-DEL,Night,Night (20:01-23:59),6,432,54841.0,42521.0,57081.0,true,5,29.0
+Business,BLR-HYD,Late_Night,Late night (00:00-04:00),1,18,44432.0,44432.0,44432.0,false,,
+Business,BLR-HYD,Early_Morning,Early morning (04:01-08:00),2,673,56588.0,37985.0,56588.0,true,4,0.2
+Business,BLR-HYD,Morning,Morning (08:01-12:00),3,570,56476.0,37985.0,56588.0,true,1,0.0
+Business,BLR-HYD,Afternoon,Afternoon (12:01-16:00),4,124,56476.0,56476.0,56476.0,true,1,0.0
+Business,BLR-HYD,Evening,Evening (16:01-20:00),5,1166,56588.0,37985.0,56588.0,true,4,0.2
+Business,BLR-HYD,Night,Night (20:01-23:59),6,463,56476.0,37985.0,56588.0,true,1,0.0
+Business,BLR-MAA,Late_Night,Late night (00:00-04:00),1,18,44682.0,44682.0,44682.0,false,,
+Business,BLR-MAA,Early_Morning,Early morning (04:01-08:00),2,549,60396.0,44280.0,60396.0,true,3,36.4
+Business,BLR-MAA,Morning,Morning (08:01-12:00),3,574,60396.0,44280.0,60396.0,true,3,36.4
+Business,BLR-MAA,Afternoon,Afternoon (12:01-16:00),4,134,60396.0,59106.0,61236.0,true,3,36.4
+Business,BLR-MAA,Evening,Evening (16:01-20:00),5,698,44280.0,44280.0,60396.0,true,1,0.0
+Business,BLR-MAA,Night,Night (20:01-23:59),6,320,44280.0,44280.0,60396.0,true,1,0.0
+Business,BOM-BLR,Early_Morning,Early morning (04:01-08:00),2,1120,54608.0,54608.0,62448.0,true,1,0.0
+Business,BOM-BLR,Morning,Morning (08:01-12:00),3,968,66928.0,54608.0,69168.0,true,5,22.6
+Business,BOM-BLR,Afternoon,Afternoon (12:01-16:00),4,653,54608.0,54608.0,66928.0,true,1,0.0
+Business,BOM-BLR,Evening,Evening (16:01-20:00),5,942,54608.0,54608.0,69168.0,true,1,0.0
+Business,BOM-BLR,Night,Night (20:01-23:59),6,496,54608.0,54608.0,66928.0,true,1,0.0
+Business,BOM-CCU,Early_Morning,Early morning (04:01-08:00),2,884,49725.0,49725.0,57565.0,true,1,0.0
+Business,BOM-CCU,Morning,Morning (08:01-12:00),3,577,62045.0,49725.0,64285.0,true,5,24.8
+Business,BOM-CCU,Afternoon,Afternoon (12:01-16:00),4,725,57666.0,49725.0,62045.0,true,2,16.0
+Business,BOM-CCU,Evening,Evening (16:01-20:00),5,912,58562.0,49725.0,64285.0,true,3,17.8
+Business,BOM-CCU,Night,Night (20:01-23:59),6,730,61485.0,49725.0,62045.0,true,4,23.7
+Business,BOM-DEL,Early_Morning,Early morning (04:01-08:00),2,1368,45144.0,36565.0,53152.0,true,5,9.4
+Business,BOM-DEL,Morning,Morning (08:01-12:00),3,1421,44013.0,39610.0,53152.0,true,4,6.6
+Business,BOM-DEL,Afternoon,Afternoon (12:01-16:00),4,593,42445.0,34460.0,53152.0,true,3,2.8
+Business,BOM-DEL,Evening,Evening (16:01-20:00),5,933,41269.0,31450.0,51372.0,true,1,0.0
+Business,BOM-DEL,Night,Night (20:01-23:59),6,693,42412.0,41101.0,53152.0,true,2,2.8
+Business,BOM-HYD,Early_Morning,Early morning (04:01-08:00),2,830,45805.0,45693.0,53645.0,true,1,0.0
+Business,BOM-HYD,Morning,Morning (08:01-12:00),3,571,58125.0,45693.0,60365.0,true,4,26.9
+Business,BOM-HYD,Afternoon,Afternoon (12:01-16:00),4,475,45805.0,45693.0,58125.0,true,1,0.0
+Business,BOM-HYD,Evening,Evening (16:01-20:00),5,802,60365.0,45693.0,60365.0,true,5,31.8
+Business,BOM-HYD,Night,Night (20:01-23:59),6,802,53757.0,45805.0,58125.0,true,3,17.4
+Business,BOM-MAA,Early_Morning,Early morning (04:01-08:00),2,853,49613.0,49613.0,64173.0,true,1,0.0
+Business,BOM-MAA,Morning,Morning (08:01-12:00),3,651,61933.0,49613.0,64173.0,true,5,24.8
+Business,BOM-MAA,Afternoon,Afternoon (12:01-16:00),4,478,49613.0,49613.0,61933.0,true,1,0.0
+Business,BOM-MAA,Evening,Evening (16:01-20:00),5,739,57453.0,49613.0,64173.0,true,4,15.8
+Business,BOM-MAA,Night,Night (20:01-23:59),6,642,57003.0,49613.0,61933.0,true,3,14.9
+Business,CCU-BLR,Early_Morning,Early morning (04:01-08:00),2,397,60978.0,60978.0,60978.0,true,2,16.6
+Business,CCU-BLR,Morning,Morning (08:01-12:00),3,685,60978.0,52287.0,60978.0,true,2,16.6
+Business,CCU-BLR,Afternoon,Afternoon (12:01-16:00),4,368,60978.0,60978.0,61874.0,true,2,16.6
+Business,CCU-BLR,Evening,Evening (16:01-20:00),5,727,52287.0,52287.0,60978.0,true,1,0.0
+Business,CCU-BLR,Night,Night (20:01-23:59),6,753,60978.0,52287.0,60978.0,true,2,16.6
+Business,CCU-BOM,Early_Morning,Early morning (04:01-08:00),2,852,58111.0,50271.0,62591.0,true,4,15.6
+Business,CCU-BOM,Morning,Morning (08:01-12:00),3,874,59254.0,50271.0,70431.0,true,5,17.9
+Business,CCU-BOM,Afternoon,Afternoon (12:01-16:00),4,484,51167.0,50271.0,64831.0,true,2,1.8
+Business,CCU-BOM,Evening,Evening (16:01-20:00),5,486,56991.0,37526.0,64831.0,true,3,13.4
+Business,CCU-BOM,Night,Night (20:01-23:59),6,668,50271.0,50271.0,62591.0,true,1,0.0
+Business,CCU-DEL,Early_Morning,Early morning (04:01-08:00),2,103,28510.0,28510.0,28510.0,true,1,0.0
+Business,CCU-DEL,Morning,Morning (08:01-12:00),3,701,66063.0,49354.0,76255.0,true,5,131.7
+Business,CCU-DEL,Afternoon,Afternoon (12:01-16:00),4,338,41897.0,32062.0,53743.0,true,2,47.0
+Business,CCU-DEL,Evening,Evening (16:01-20:00),5,907,53743.0,43910.0,61583.0,true,3,88.5
+Business,CCU-DEL,Night,Night (20:01-23:59),6,641,61583.0,53743.0,66063.0,true,4,116.0
+Business,CCU-HYD,Early_Morning,Early morning (04:01-08:00),2,328,52175.0,52063.0,52175.0,true,3,0.2
+Business,CCU-HYD,Morning,Morning (08:01-12:00),3,710,52175.0,52063.0,67497.0,true,3,0.2
+Business,CCU-HYD,Afternoon,Afternoon (12:01-16:00),4,378,52063.0,52063.0,53071.0,true,1,0.0
+Business,CCU-HYD,Evening,Evening (16:01-20:00),5,441,52175.0,49207.0,52175.0,true,3,0.2
+Business,CCU-HYD,Night,Night (20:01-23:59),6,485,52063.0,52063.0,52175.0,true,1,0.0
+Business,CCU-MAA,Early_Morning,Early morning (04:01-08:00),2,298,55983.0,55983.0,55983.0,true,2,0.9
+Business,CCU-MAA,Morning,Morning (08:01-12:00),3,559,55983.0,55502.0,55983.0,true,2,0.9
+Business,CCU-MAA,Afternoon,Afternoon (12:01-16:00),4,343,55983.0,55983.0,56879.0,true,2,0.9
+Business,CCU-MAA,Evening,Evening (16:01-20:00),5,472,55502.0,55502.0,55983.0,true,1,0.0
+Business,CCU-MAA,Night,Night (20:01-23:59),6,475,55983.0,55502.0,55983.0,true,2,0.9
+Business,DEL-BLR,Early_Morning,Early morning (04:01-08:00),2,534,54777.0,42457.0,57017.0,true,5,29.0
+Business,DEL-BLR,Morning,Morning (08:01-12:00),3,1073,49177.0,42457.0,55458.0,true,3,15.8
+Business,DEL-BLR,Afternoon,Afternoon (12:01-16:00),4,633,52522.0,42457.0,54777.0,true,4,23.7
+Business,DEL-BLR,Evening,Evening (16:01-20:00),5,1199,45033.0,42457.0,57017.0,true,2,6.1
+Business,DEL-BLR,Night,Night (20:01-23:59),6,429,42457.0,35490.0,54777.0,true,1,0.0
+Business,DEL-BOM,Early_Morning,Early morning (04:01-08:00),2,927,50969.0,36712.0,59033.0,true,5,23.5
+Business,DEL-BOM,Morning,Morning (08:01-12:00),3,1124,44025.0,36712.0,53164.0,true,3,6.6
+Business,DEL-BOM,Afternoon,Afternoon (12:01-16:00),4,1123,41281.0,36577.0,53164.0,true,1,0.0
+Business,DEL-BOM,Evening,Evening (16:01-20:00),5,1484,41281.0,36577.0,53164.0,true,1,0.0
+Business,DEL-BOM,Night,Night (20:01-23:59),6,649,47217.0,41113.0,53164.0,true,4,14.4
+Business,DEL-CCU,Early_Morning,Early morning (04:01-08:00),2,617,57405.0,43376.0,67769.0,true,3,7.9
+Business,DEL-CCU,Morning,Morning (08:01-12:00),3,700,53883.5,43376.0,65529.0,true,2,1.3
+Business,DEL-CCU,Afternoon,Afternoon (12:01-16:00),4,415,57405.0,53209.0,65529.0,true,3,7.9
+Business,DEL-CCU,Evening,Evening (16:01-20:00),5,1044,61049.0,53209.0,69001.0,true,5,14.7
+Business,DEL-CCU,Night,Night (20:01-23:59),6,504,53209.0,43376.0,65529.0,true,1,0.0
+Business,DEL-HYD,Early_Morning,Early morning (04:01-08:00),2,449,47408.0,39321.0,53937.0,true,4,6.8
+Business,DEL-HYD,Morning,Morning (08:01-12:00),3,682,46097.0,39321.0,51697.0,true,2,3.8
+Business,DEL-HYD,Afternoon,Afternoon (12:01-16:00),4,474,47408.0,39377.0,51697.0,true,4,6.8
+Business,DEL-HYD,Evening,Evening (16:01-20:00),5,757,47217.0,39321.0,53937.0,true,3,6.3
+Business,DEL-HYD,Night,Night (20:01-23:59),6,385,44405.0,30630.0,51697.0,true,1,0.0
+Business,DEL-MAA,Early_Morning,Early morning (04:01-08:00),2,604,48634.0,45257.0,60232.0,true,2,2.1
+Business,DEL-MAA,Morning,Morning (08:01-12:00),3,588,52392.0,45257.0,57992.0,true,3,9.9
+Business,DEL-MAA,Afternoon,Afternoon (12:01-16:00),4,531,57992.0,45672.0,57992.0,true,5,21.7
+Business,DEL-MAA,Evening,Evening (16:01-20:00),5,997,53512.0,45257.0,60232.0,true,4,12.3
+Business,DEL-MAA,Night,Night (20:01-23:59),6,394,47657.0,45672.0,57992.0,true,1,0.0
+Business,HYD-BLR,Early_Morning,Early morning (04:01-08:00),2,421,56702.0,56590.0,56702.0,true,4,48.8
+Business,HYD-BLR,Morning,Morning (08:01-12:00),3,696,56590.0,38099.0,56702.0,true,2,48.5
+Business,HYD-BLR,Afternoon,Afternoon (12:01-16:00),4,491,38099.0,38099.0,56702.0,true,1,0.0
+Business,HYD-BLR,Evening,Evening (16:01-20:00),5,277,56702.0,56590.0,63277.0,true,4,48.8
+Business,HYD-BLR,Night,Night (20:01-23:59),6,805,56590.0,38099.0,56702.0,true,2,48.5
+Business,HYD-BOM,Early_Morning,Early morning (04:01-08:00),2,863,52715.0,45883.0,58315.0,true,3,14.6
+Business,HYD-BOM,Morning,Morning (08:01-12:00),3,675,45995.0,45883.0,60555.0,true,1,0.0
+Business,HYD-BOM,Afternoon,Afternoon (12:01-16:00),4,407,58315.0,45883.0,66155.0,true,5,26.8
+Business,HYD-BOM,Evening,Evening (16:01-20:00),5,323,52570.0,45883.0,64890.0,true,2,14.3
+Business,HYD-BOM,Night,Night (20:01-23:59),6,805,52715.0,45883.0,59290.0,true,3,14.6
+Business,HYD-CCU,Early_Morning,Early morning (04:01-08:00),2,423,51819.0,51707.0,51819.0,true,3,0.2
+Business,HYD-CCU,Morning,Morning (08:01-12:00),3,606,51707.0,48851.0,53499.0,true,1,0.0
+Business,HYD-CCU,Afternoon,Afternoon (12:01-16:00),4,421,51819.0,48851.0,60074.0,true,3,0.2
+Business,HYD-CCU,Evening,Evening (16:01-20:00),5,344,51819.0,51707.0,58394.0,true,3,0.2
+Business,HYD-CCU,Night,Night (20:01-23:59),6,583,51707.0,48851.0,52726.0,true,1,0.0
+Business,HYD-DEL,Early_Morning,Early morning (04:01-08:00),2,308,47586.0,24234.0,47586.0,true,4,96.4
+Business,HYD-DEL,Morning,Morning (08:01-12:00),3,707,47395.0,39499.0,51875.0,true,3,95.6
+Business,HYD-DEL,Afternoon,Afternoon (12:01-16:00),4,495,51875.0,44583.0,54115.0,true,5,114.1
+Business,HYD-DEL,Evening,Evening (16:01-20:00),5,94,24234.0,24122.0,30808.0,true,1,0.0
+Business,HYD-DEL,Night,Night (20:01-23:59),6,885,39555.0,39499.0,51875.0,true,2,63.2
+Business,HYD-MAA,Early_Morning,Early morning (04:01-08:00),2,328,51707.0,51595.0,51707.0,true,3,0.2
+Business,HYD-MAA,Morning,Morning (08:01-12:00),3,620,51595.0,41314.0,51707.0,true,1,0.0
+Business,HYD-MAA,Afternoon,Afternoon (12:01-16:00),4,442,51707.0,41314.0,58282.0,true,3,0.2
+Business,HYD-MAA,Evening,Evening (16:01-20:00),5,298,51707.0,51595.0,58282.0,true,3,0.2
+Business,HYD-MAA,Night,Night (20:01-23:59),6,553,51595.0,41314.0,51707.0,true,1,0.0
+Business,MAA-BLR,Early_Morning,Early morning (04:01-08:00),2,650,60260.0,44144.0,60260.0,true,3,36.5
+Business,MAA-BLR,Morning,Morning (08:01-12:00),3,675,60260.0,44144.0,60260.0,true,3,36.5
+Business,MAA-BLR,Afternoon,Afternoon (12:01-16:00),4,404,44144.0,44144.0,44144.0,true,1,0.0
+Business,MAA-BLR,Evening,Evening (16:01-20:00),5,267,60260.0,60260.0,60260.0,true,3,36.5
+Business,MAA-BLR,Night,Night (20:01-23:59),6,535,58970.0,44144.0,60260.0,true,2,33.6
+Business,MAA-BOM,Early_Morning,Early morning (04:01-08:00),2,857,51057.0,49553.0,61873.0,true,2,114.2
+Business,MAA-BOM,Morning,Morning (08:01-12:00),3,833,57393.0,49553.0,69713.0,true,4,140.8
+Business,MAA-BOM,Afternoon,Afternoon (12:01-16:00),4,125,23838.0,23424.0,31622.0,true,1,0.0
+Business,MAA-BOM,Evening,Evening (16:01-20:00),5,466,56273.0,49553.0,64113.0,true,3,136.1
+Business,MAA-BOM,Night,Night (20:01-23:59),6,770,57393.0,49553.0,64113.0,true,4,140.8
+Business,MAA-CCU,Early_Morning,Early morning (04:01-08:00),2,548,55377.0,54896.0,55377.0,true,2,0.9
+Business,MAA-CCU,Morning,Morning (08:01-12:00),3,521,55377.0,54896.0,55377.0,true,2,0.9
+Business,MAA-CCU,Afternoon,Afternoon (12:01-16:00),4,185,54896.0,54481.0,54896.0,true,1,0.0
+Business,MAA-CCU,Evening,Evening (16:01-20:00),5,360,55377.0,55377.0,67473.0,true,2,0.9
+Business,MAA-CCU,Night,Night (20:01-23:59),6,518,55377.0,55377.0,57057.0,true,2,0.9
+Business,MAA-DEL,Early_Morning,Early morning (04:01-08:00),2,905,57920.0,45185.0,60160.0,true,2,50.2
+Business,MAA-DEL,Morning,Morning (08:01-12:00),3,597,57920.0,45600.0,59409.0,true,2,50.2
+Business,MAA-DEL,Afternoon,Afternoon (12:01-16:00),4,508,57920.0,45185.0,60160.0,true,2,50.2
+Business,MAA-DEL,Evening,Evening (16:01-20:00),5,146,38554.0,27792.0,45185.0,true,1,0.0
+Business,MAA-DEL,Night,Night (20:01-23:59),6,567,57920.0,45600.0,60160.0,true,2,50.2
+Business,MAA-HYD,Early_Morning,Early morning (04:01-08:00),2,513,51345.0,41064.0,51457.0,true,2,25.0
+Business,MAA-HYD,Morning,Morning (08:01-12:00),3,578,51457.0,41064.0,51457.0,true,4,25.3
+Business,MAA-HYD,Afternoon,Afternoon (12:01-16:00),4,199,41064.0,41064.0,41064.0,true,1,0.0
+Business,MAA-HYD,Evening,Evening (16:01-20:00),5,308,51457.0,51345.0,63441.0,true,4,25.3
+Business,MAA-HYD,Night,Night (20:01-23:59),6,494,51345.0,41064.0,51457.0,true,2,25.0
+Economy,BLR-BOM,Late_Night,Late night (00:00-04:00),1,86,5174.0,2203.0,6721.0,true,1,0.0
+Economy,BLR-BOM,Early_Morning,Early morning (04:01-08:00),2,2717,6389.0,4792.0,7022.0,true,5,23.5
+Economy,BLR-BOM,Morning,Morning (08:01-12:00),3,1812,6568.0,5178.0,8342.75,true,6,26.9
+Economy,BLR-BOM,Afternoon,Afternoon (12:01-16:00),4,1076,6250.5,4190.0,7919.0,true,4,20.8
+Economy,BLR-BOM,Evening,Evening (16:01-20:00),5,2055,5178.0,3709.0,6578.0,true,2,0.1
+Economy,BLR-BOM,Night,Night (20:01-23:59),6,998,5179.0,2203.0,6578.0,true,3,0.1
+Economy,BLR-CCU,Late_Night,Late night (00:00-04:00),1,83,3393.0,3393.0,4891.5,true,1,0.0
+Economy,BLR-CCU,Early_Morning,Early morning (04:01-08:00),2,1714,6287.0,4477.0,8128.5,true,4,85.3
+Economy,BLR-CCU,Morning,Morning (08:01-12:00),3,1726,7475.0,5178.0,9670.25,true,6,120.3
+Economy,BLR-CCU,Afternoon,Afternoon (12:01-16:00),4,856,5176.5,3393.0,7030.25,true,2,52.6
+Economy,BLR-CCU,Evening,Evening (16:01-20:00),5,1615,6442.0,5177.0,8913.0,true,5,89.9
+Economy,BLR-CCU,Night,Night (20:01-23:59),6,894,6186.0,3943.0,8112.0,true,3,82.3
+Economy,BLR-DEL,Late_Night,Late night (00:00-04:00),1,114,5797.0,4498.0,7489.0,true,6,35.0
+Economy,BLR-DEL,Early_Morning,Early morning (04:01-08:00),2,2818,4500.0,4028.0,7488.0,true,3,4.8
+Economy,BLR-DEL,Morning,Morning (08:01-12:00),3,2287,4792.0,4111.0,7488.0,true,4,11.6
+Economy,BLR-DEL,Afternoon,Afternoon (12:01-16:00),4,1213,5654.0,3467.0,7682.0,true,5,31.7
+Economy,BLR-DEL,Evening,Evening (16:01-20:00),5,2551,4294.0,4028.0,7487.0,true,1,0.0
+Economy,BLR-DEL,Night,Night (20:01-23:59),6,976,4498.0,3826.0,4913.0,true,2,4.8
+Economy,BLR-HYD,Late_Night,Late night (00:00-04:00),1,18,4905.0,4905.0,12319.0,false,,
+Economy,BLR-HYD,Early_Morning,Early morning (04:01-08:00),2,1295,6075.0,4337.0,6927.5,true,3,24.9
+Economy,BLR-HYD,Morning,Morning (08:01-12:00),3,1416,6082.0,4338.0,7910.75,true,5,25.1
+Economy,BLR-HYD,Afternoon,Afternoon (12:01-16:00),4,886,4863.0,2767.0,8583.0,true,1,0.0
+Economy,BLR-HYD,Evening,Evening (16:01-20:00),5,1563,5780.0,4443.5,7813.0,true,2,18.9
+Economy,BLR-HYD,Night,Night (20:01-23:59),6,737,6075.0,4337.0,6577.0,true,3,24.9
+Economy,BLR-MAA,Late_Night,Late night (00:00-04:00),1,18,7325.0,5435.0,10744.0,false,,
+Economy,BLR-MAA,Early_Morning,Early morning (04:01-08:00),2,948,6412.0,4672.0,8094.0,true,4,22.8
+Economy,BLR-MAA,Morning,Morning (08:01-12:00),3,1149,6444.0,4672.0,9734.0,true,5,23.4
+Economy,BLR-MAA,Afternoon,Afternoon (12:01-16:00),4,291,5536.0,1924.0,8224.0,true,2,6.0
+Economy,BLR-MAA,Evening,Evening (16:01-20:00),5,1289,5221.0,4672.0,8661.0,true,1,0.0
+Economy,BLR-MAA,Night,Night (20:01-23:59),6,422,6161.0,4672.0,7228.5,true,3,18.0
+Economy,BOM-BLR,Late_Night,Late night (00:00-04:00),1,35,2124.0,2124.0,2124.0,true,1,0.0
+Economy,BOM-BLR,Early_Morning,Early morning (04:01-08:00),2,2230,6450.0,4658.0,7660.0,true,5,203.7
+Economy,BOM-BLR,Morning,Morning (08:01-12:00),3,1752,6450.0,5102.0,8836.0,true,5,203.7
+Economy,BOM-BLR,Afternoon,Afternoon (12:01-16:00),4,1640,6082.0,4097.0,6502.0,true,3,186.3
+Economy,BOM-BLR,Evening,Evening (16:01-20:00),5,1844,6082.0,4056.0,7918.5,true,3,186.3
+Economy,BOM-BLR,Night,Night (20:01-23:59),6,1205,5102.0,2124.0,6450.0,true,2,140.2
+Economy,BOM-CCU,Late_Night,Late night (00:00-04:00),1,80,4499.0,4499.0,5843.0,true,1,0.0
+Economy,BOM-CCU,Early_Morning,Early morning (04:01-08:00),2,2048,5946.0,4908.75,7413.0,true,2,32.2
+Economy,BOM-CCU,Morning,Morning (08:01-12:00),3,1347,6196.0,5818.0,9956.5,true,6,37.7
+Economy,BOM-CCU,Afternoon,Afternoon (12:01-16:00),4,1954,5949.0,4977.0,9506.0,true,3,32.2
+Economy,BOM-CCU,Evening,Evening (16:01-20:00),5,1925,6104.0,5289.0,9723.0,true,5,35.7
+Economy,BOM-CCU,Night,Night (20:01-23:59),6,1420,5949.0,4977.0,7411.0,true,3,32.2
+Economy,BOM-DEL,Late_Night,Late night (00:00-04:00),1,145,2738.0,2339.0,3528.0,true,1,0.0
+Economy,BOM-DEL,Early_Morning,Early morning (04:01-08:00),2,2272,5690.0,3324.0,7387.0,true,4,107.8
+Economy,BOM-DEL,Morning,Morning (08:01-12:00),3,2653,5912.0,3843.0,6879.0,true,6,115.9
+Economy,BOM-DEL,Afternoon,Afternoon (12:01-16:00),4,1412,5805.0,2339.0,6122.0,true,5,112.0
+Economy,BOM-DEL,Evening,Evening (16:01-20:00),5,1892,5232.0,3024.0,6122.0,true,3,91.1
+Economy,BOM-DEL,Night,Night (20:01-23:59),6,1427,3819.0,2339.0,5943.0,true,2,39.5
+Economy,BOM-HYD,Early_Morning,Early morning (04:01-08:00),2,1634,4474.0,4099.0,6388.5,true,4,9.1
+Economy,BOM-HYD,Morning,Morning (08:01-12:00),3,1265,5014.0,3994.0,7584.0,true,5,22.3
+Economy,BOM-HYD,Afternoon,Afternoon (12:01-16:00),4,1378,4263.0,3971.0,7584.0,true,2,4.0
+Economy,BOM-HYD,Evening,Evening (16:01-20:00),5,1548,4263.0,3644.0,7584.0,true,2,4.0
+Economy,BOM-HYD,Night,Night (20:01-23:59),6,1165,4099.0,3916.0,5424.0,true,1,0.0
+Economy,BOM-MAA,Late_Night,Late night (00:00-04:00),1,8,8043.0,6794.75,8043.0,false,,
+Economy,BOM-MAA,Early_Morning,Early morning (04:01-08:00),2,1716,5152.0,4069.0,8201.0,true,5,18.5
+Economy,BOM-MAA,Morning,Morning (08:01-12:00),3,1401,4985.0,4249.0,9201.0,true,4,14.7
+Economy,BOM-MAA,Afternoon,Afternoon (12:01-16:00),4,1178,4732.0,4249.0,8736.5,true,3,8.8
+Economy,BOM-MAA,Evening,Evening (16:01-20:00),5,1545,4691.0,3998.0,8043.0,true,2,7.9
+Economy,BOM-MAA,Night,Night (20:01-23:59),6,919,4348.0,3623.0,6153.0,true,1,0.0
+Economy,CCU-BLR,Early_Morning,Early morning (04:01-08:00),2,1494,6489.0,4387.0,8111.0,true,3,0.5
+Economy,CCU-BLR,Morning,Morning (08:01-12:00),3,1604,6819.0,6195.0,8668.0,true,5,5.6
+Economy,CCU-BLR,Afternoon,Afternoon (12:01-16:00),4,1162,6488.0,4246.5,8111.0,true,2,0.5
+Economy,CCU-BLR,Evening,Evening (16:01-20:00),5,1384,6458.0,4648.0,8111.0,true,1,0.0
+Economy,CCU-BLR,Night,Night (20:01-23:59),6,1250,6489.0,4784.0,8111.0,true,3,0.5
+Economy,CCU-BOM,Late_Night,Late night (00:00-04:00),1,29,4499.0,4499.0,4499.0,false,,
+Economy,CCU-BOM,Early_Morning,Early morning (04:01-08:00),2,1902,6067.0,5888.0,7959.0,true,1,0.0
+Economy,CCU-BOM,Morning,Morning (08:01-12:00),3,1921,6711.0,5507.0,10093.0,true,5,10.6
+Economy,CCU-BOM,Afternoon,Afternoon (12:01-16:00),4,1353,6067.0,5649.0,7958.0,true,1,0.0
+Economy,CCU-BOM,Evening,Evening (16:01-20:00),5,1402,6067.0,4914.0,7958.0,true,1,0.0
+Economy,CCU-BOM,Night,Night (20:01-23:59),6,1496,6067.0,5102.0,7958.0,true,1,0.0
+Economy,CCU-DEL,Late_Night,Late night (00:00-04:00),1,54,4439.0,4439.0,6489.0,true,1,0.0
+Economy,CCU-DEL,Early_Morning,Early morning (04:01-08:00),2,1002,6324.0,4389.0,6488.0,true,2,42.5
+Economy,CCU-DEL,Morning,Morning (08:01-12:00),3,2022,6488.0,5282.0,9353.0,true,5,46.2
+Economy,CCU-DEL,Afternoon,Afternoon (12:01-16:00),4,1657,6324.0,4631.0,6977.0,true,2,42.5
+Economy,CCU-DEL,Evening,Evening (16:01-20:00),5,1998,6354.0,4564.0,7685.0,true,4,43.1
+Economy,CCU-DEL,Night,Night (20:01-23:59),6,1083,6489.0,4389.0,9353.0,true,6,46.2
+Economy,CCU-HYD,Late_Night,Late night (00:00-04:00),1,31,6298.0,4367.0,6729.5,true,4,9.3
+Economy,CCU-HYD,Early_Morning,Early morning (04:01-08:00),2,1004,6075.0,5574.0,8822.75,true,2,5.5
+Economy,CCU-HYD,Morning,Morning (08:01-12:00),3,1688,7176.0,5632.0,10392.0,true,6,24.6
+Economy,CCU-HYD,Afternoon,Afternoon (12:01-16:00),4,1009,6090.0,5145.0,9113.0,true,3,5.7
+Economy,CCU-HYD,Evening,Evening (16:01-20:00),5,956,6463.0,5018.0,8564.0,true,5,12.2
+Economy,CCU-HYD,Night,Night (20:01-23:59),6,867,5760.0,4724.0,8614.0,true,1,0.0
+Economy,CCU-MAA,Early_Morning,Early morning (04:01-08:00),2,753,6009.0,5280.0,8589.0,true,1,0.0
+Economy,CCU-MAA,Morning,Morning (08:01-12:00),3,1301,7021.0,5390.0,13014.0,true,5,16.8
+Economy,CCU-MAA,Afternoon,Afternoon (12:01-16:00),4,771,6489.0,5179.0,9022.0,true,3,8.0
+Economy,CCU-MAA,Evening,Evening (16:01-20:00),5,821,6985.0,5660.0,10269.0,true,4,16.2
+Economy,CCU-MAA,Night,Night (20:01-23:59),6,860,6009.0,4969.0,7021.0,true,1,0.0
+Economy,DEL-BLR,Late_Night,Late night (00:00-04:00),1,108,4189.0,4020.0,4500.0,true,1,0.0
+Economy,DEL-BLR,Early_Morning,Early morning (04:01-08:00),2,1886,4501.0,4019.0,7423.0,true,4,7.4
+Economy,DEL-BLR,Morning,Morning (08:01-12:00),3,2561,4501.0,4230.0,8093.0,true,4,7.4
+Economy,DEL-BLR,Afternoon,Afternoon (12:01-16:00),4,2279,4496.0,4019.0,7425.0,true,2,7.3
+Economy,DEL-BLR,Evening,Evening (16:01-20:00),5,2353,4501.0,4205.0,7424.0,true,4,7.4
+Economy,DEL-BLR,Night,Night (20:01-23:59),6,957,4499.0,4030.0,6403.0,true,3,7.4
+Economy,DEL-BOM,Late_Night,Late night (00:00-04:00),1,93,2410.0,2410.0,2410.0,true,1,0.0
+Economy,DEL-BOM,Early_Morning,Early morning (04:01-08:00),2,2178,5703.0,3291.0,7575.0,true,5,136.6
+Economy,DEL-BOM,Morning,Morning (08:01-12:00),3,2011,5954.0,3100.0,7761.0,true,6,147.1
+Economy,DEL-BOM,Afternoon,Afternoon (12:01-16:00),4,1853,5451.0,3631.0,6756.0,true,4,126.2
+Economy,DEL-BOM,Evening,Evening (16:01-20:00),5,2719,5040.0,3102.0,6296.0,true,2,109.1
+Economy,DEL-BOM,Night,Night (20:01-23:59),6,1128,5227.0,3001.0,6296.0,true,3,116.9
+Economy,DEL-CCU,Late_Night,Late night (00:00-04:00),1,79,6395.0,4966.0,6395.0,true,5,7.4
+Economy,DEL-CCU,Early_Morning,Early morning (04:01-08:00),2,1990,5955.0,4000.0,7484.0,true,1,0.0
+Economy,DEL-CCU,Morning,Morning (08:01-12:00),3,1890,6129.0,4741.0,8534.0,true,4,2.9
+Economy,DEL-CCU,Afternoon,Afternoon (12:01-16:00),4,1345,6060.0,5027.0,7150.0,true,3,1.8
+Economy,DEL-CCU,Evening,Evening (16:01-20:00),5,2465,5955.0,4915.0,7484.0,true,1,0.0
+Economy,DEL-CCU,Night,Night (20:01-23:59),6,885,6395.0,4000.0,7366.0,true,5,7.4
+Economy,DEL-HYD,Early_Morning,Early morning (04:01-08:00),2,1441,5530.0,3457.0,6109.0,true,1,0.0
+Economy,DEL-HYD,Morning,Morning (08:01-12:00),3,1422,5772.0,4209.0,6334.5,true,3,4.4
+Economy,DEL-HYD,Afternoon,Afternoon (12:01-16:00),4,1184,5772.0,4209.0,8471.75,true,3,4.4
+Economy,DEL-HYD,Evening,Evening (16:01-20:00),5,1664,5772.0,4209.0,6172.0,true,3,4.4
+Economy,DEL-HYD,Night,Night (20:01-23:59),6,870,5549.0,3013.0,5955.0,true,2,0.3
+Economy,DEL-MAA,Late_Night,Late night (00:00-04:00),1,77,4316.0,3996.0,4896.0,true,1,0.0
+Economy,DEL-MAA,Early_Morning,Early morning (04:01-08:00),2,1622,4942.0,3684.0,7425.0,true,2,14.5
+Economy,DEL-MAA,Morning,Morning (08:01-12:00),3,1628,4979.0,3988.0,7950.0,true,5,15.4
+Economy,DEL-MAA,Afternoon,Afternoon (12:01-16:00),4,1397,4979.0,4508.0,7742.0,true,5,15.4
+Economy,DEL-MAA,Evening,Evening (16:01-20:00),5,2108,4942.0,3988.0,7425.0,true,2,14.5
+Economy,DEL-MAA,Night,Night (20:01-23:59),6,834,4945.0,3264.0,7425.0,true,4,14.6
+Economy,HYD-BLR,Early_Morning,Early morning (04:01-08:00),2,996,4836.0,2623.0,6734.0,true,2,8.6
+Economy,HYD-BLR,Morning,Morning (08:01-12:00),3,1316,6249.0,4453.0,7927.0,true,5,40.3
+Economy,HYD-BLR,Afternoon,Afternoon (12:01-16:00),4,963,5441.0,4892.0,6855.0,true,3,22.2
+Economy,HYD-BLR,Evening,Evening (16:01-20:00),5,757,4454.0,2353.0,6461.0,true,1,0.0
+Economy,HYD-BLR,Night,Night (20:01-23:59),6,1132,5894.0,4454.0,6776.0,true,4,32.3
+Economy,HYD-BOM,Early_Morning,Early morning (04:01-08:00),2,1990,4660.0,4165.0,6348.0,true,3,6.8
+Economy,HYD-BOM,Morning,Morning (08:01-12:00),3,1332,5060.0,4416.0,7774.0,true,5,16.0
+Economy,HYD-BOM,Afternoon,Afternoon (12:01-16:00),4,1020,4637.0,4165.0,6603.0,true,2,6.3
+Economy,HYD-BOM,Evening,Evening (16:01-20:00),5,1383,4668.0,3571.0,7774.0,true,4,7.0
+Economy,HYD-BOM,Night,Night (20:01-23:59),6,1266,4363.0,3844.0,5060.0,true,1,0.0
+Economy,HYD-CCU,Late_Night,Late night (00:00-04:00),1,38,3298.0,2815.0,4330.0,true,1,0.0
+Economy,HYD-CCU,Early_Morning,Early morning (04:01-08:00),2,1151,5960.0,4613.0,7809.5,true,3,80.7
+Economy,HYD-CCU,Morning,Morning (08:01-12:00),3,1376,6170.0,5292.0,9079.0,true,6,87.1
+Economy,HYD-CCU,Afternoon,Afternoon (12:01-16:00),4,1041,5960.0,5291.0,8009.0,true,3,80.7
+Economy,HYD-CCU,Evening,Evening (16:01-20:00),5,1073,5734.0,4788.0,7692.0,true,2,73.9
+Economy,HYD-CCU,Night,Night (20:01-23:59),6,931,5960.0,5029.0,8972.0,true,3,80.7
+Economy,HYD-DEL,Early_Morning,Early morning (04:01-08:00),2,1095,5823.0,4108.0,6133.0,true,2,3.0
+Economy,HYD-DEL,Morning,Morning (08:01-12:00),3,1604,5892.0,4506.0,6292.0,true,4,4.2
+Economy,HYD-DEL,Afternoon,Afternoon (12:01-16:00),4,1127,5656.0,3397.0,6317.5,true,1,0.0
+Economy,HYD-DEL,Evening,Evening (16:01-20:00),5,750,5823.0,2350.0,6138.0,true,2,3.0
+Economy,HYD-DEL,Night,Night (20:01-23:59),6,1442,5892.0,4387.0,6292.0,true,4,4.2
+Economy,HYD-MAA,Early_Morning,Early morning (04:01-08:00),2,949,4453.0,2874.0,5871.0,true,2,0.0
+Economy,HYD-MAA,Morning,Morning (08:01-12:00),3,991,5909.0,4229.0,7900.0,true,5,32.8
+Economy,HYD-MAA,Afternoon,Afternoon (12:01-16:00),4,814,5603.0,4359.0,7702.0,true,4,25.9
+Economy,HYD-MAA,Evening,Evening (16:01-20:00),5,692,4451.0,3194.0,6406.0,true,1,0.0
+Economy,HYD-MAA,Night,Night (20:01-23:59),6,708,4926.0,4229.0,8124.75,true,3,10.7
+Economy,MAA-BLR,Early_Morning,Early morning (04:01-08:00),2,995,6437.0,4755.0,9730.0,true,5,35.4
+Economy,MAA-BLR,Morning,Morning (08:01-12:00),3,1061,6432.0,4755.0,9296.0,true,4,35.3
+Economy,MAA-BLR,Afternoon,Afternoon (12:01-16:00),4,773,4755.0,4361.0,6302.0,true,1,0.0
+Economy,MAA-BLR,Evening,Evening (16:01-20:00),5,403,6161.0,2212.0,7095.5,true,3,29.6
+Economy,MAA-BLR,Night,Night (20:01-23:59),6,730,5888.0,4755.0,8414.0,true,2,23.8
+Economy,MAA-BOM,Early_Morning,Early morning (04:01-08:00),2,1460,5092.0,4413.0,8875.0,true,4,42.6
+Economy,MAA-BOM,Morning,Morning (08:01-12:00),3,1851,5740.0,4357.0,9141.0,true,5,60.7
+Economy,MAA-BOM,Afternoon,Afternoon (12:01-16:00),4,751,3572.0,2857.0,6670.5,true,1,0.0
+Economy,MAA-BOM,Evening,Evening (16:01-20:00),5,1017,4672.0,3572.0,7127.0,true,3,30.8
+Economy,MAA-BOM,Night,Night (20:01-23:59),6,1208,4637.0,4357.0,9141.0,true,2,29.8
+Economy,MAA-CCU,Late_Night,Late night (00:00-04:00),1,72,5095.0,4079.0,6869.0,true,2,1.1
+Economy,MAA-CCU,Early_Morning,Early morning (04:01-08:00),2,904,6151.5,5159.0,10544.0,true,5,22.0
+Economy,MAA-CCU,Morning,Morning (08:01-12:00),3,1370,6147.0,4784.0,9153.0,true,4,21.9
+Economy,MAA-CCU,Afternoon,Afternoon (12:01-16:00),4,712,6985.0,4629.0,9216.0,true,6,38.5
+Economy,MAA-CCU,Evening,Evening (16:01-20:00),5,863,5042.0,4087.0,6513.5,true,1,0.0
+Economy,MAA-CCU,Night,Night (20:01-23:59),6,930,5937.0,4617.0,11069.0,true,3,17.8
+Economy,MAA-DEL,Early_Morning,Early morning (04:01-08:00),2,1742,5206.0,4827.0,7476.0,true,4,54.9
+Economy,MAA-DEL,Morning,Morning (08:01-12:00),3,1793,5388.0,3654.0,7877.0,true,5,60.3
+Economy,MAA-DEL,Afternoon,Afternoon (12:01-16:00),4,1535,4971.0,4071.0,7877.0,true,2,47.9
+Economy,MAA-DEL,Evening,Evening (16:01-20:00),5,888,3361.0,2477.0,6111.0,true,1,0.0
+Economy,MAA-DEL,Night,Night (20:01-23:59),6,1102,5100.0,3093.0,7352.0,true,3,51.7
+Economy,MAA-HYD,Early_Morning,Early morning (04:01-08:00),2,745,6032.0,4086.0,8526.0,true,5,43.6
+Economy,MAA-HYD,Morning,Morning (08:01-12:00),3,1271,5239.0,4086.0,7697.0,true,4,24.7
+Economy,MAA-HYD,Afternoon,Afternoon (12:01-16:00),4,615,4202.0,2862.0,6032.0,true,1,0.0
+Economy,MAA-HYD,Evening,Evening (16:01-20:00),5,684,4202.0,1800.0,4969.0,true,1,0.0
+Economy,MAA-HYD,Night,Night (20:01-23:59),6,696,4399.0,3979.0,8526.0,true,3,4.7

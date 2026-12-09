@@ -1,0 +1,238 @@
+cabin_class,route,airline,n,median_fare,p25,p75,is_sufficient,rank,pct_above_cheapest,windows_ranked,windows_cheapest,tag
+Business,BLR-BOM,Air India,1467,54684.0,54684.0,54684.0,true,1,0.0,4,4,Usually cheapest
+Business,BLR-BOM,Vistara,2729,67004.0,54684.0,69244.0,true,2,22.5,4,0,
+Business,BLR-CCU,Air India,878,60508.0,53894.0,60508.0,true,1,0.0,4,4,Usually cheapest
+Business,BLR-CCU,Vistara,2263,60508.0,51817.0,62188.0,true,1,0.0,4,3,Usually cheapest
+Business,BLR-DEL,Air India,1083,42521.0,35554.0,42521.0,true,1,0.0,4,4,Usually cheapest
+Business,BLR-DEL,Vistara,2714,54841.0,42521.0,57081.0,true,2,29.0,4,0,
+Business,BLR-HYD,Air India,791,56476.0,44432.0,56476.0,true,1,0.0,4,4,Usually cheapest
+Business,BLR-HYD,Vistara,2223,56588.0,37985.0,56588.0,true,2,0.2,4,0,
+Business,BLR-MAA,Vistara,1672,44280.0,44280.0,60396.0,true,1,0.0,4,3,Usually cheapest
+Business,BLR-MAA,Air India,621,60396.0,52064.0,60396.0,true,2,36.4,4,1,
+Business,BOM-BLR,Air India,1458,54608.0,54608.0,54608.0,true,1,0.0,4,4,Usually cheapest
+Business,BOM-BLR,Vistara,2721,66928.0,54608.0,69168.0,true,2,22.6,4,0,
+Business,BOM-CCU,Air India,1419,49725.0,49725.0,49725.0,true,1,0.0,4,4,Usually cheapest
+Business,BOM-CCU,Vistara,2409,62045.0,58562.0,67645.0,true,2,24.8,4,0,
+Business,BOM-DEL,Air India,2116,41101.0,30080.0,50957.0,true,1,0.0,4,4,Usually cheapest
+Business,BOM-DEL,Vistara,2892,45550.0,36700.0,53152.0,true,2,10.8,4,0,
+Business,BOM-HYD,Air India,1159,45693.0,45693.0,45693.0,true,1,0.0,4,4,Usually cheapest
+Business,BOM-HYD,Vistara,2321,58125.0,53645.0,60365.0,true,2,27.2,4,0,
+Business,BOM-MAA,Air India,1185,49613.0,49613.0,49613.0,true,1,0.0,4,4,Usually cheapest
+Business,BOM-MAA,Vistara,2178,61933.0,57453.0,64173.0,true,2,24.8,4,0,
+Business,CCU-BLR,Air India,814,60978.0,52287.0,60978.0,true,1,0.0,4,4,Usually cheapest
+Business,CCU-BLR,Vistara,2116,60978.0,52287.0,60978.0,true,1,0.0,3,3,Usually cheapest
+Business,CCU-BOM,Air India,1279,50271.0,50271.0,50271.0,true,1,0.0,4,4,Usually cheapest
+Business,CCU-BOM,Vistara,2085,62591.0,58223.0,70431.0,true,2,24.5,3,0,
+Business,CCU-DEL,Air India,1227,48079.0,42746.0,53743.0,true,1,0.0,4,4,Usually cheapest
+Business,CCU-DEL,Vistara,1463,66063.0,53743.0,68303.0,true,2,37.4,4,0,
+Business,CCU-HYD,Air India,758,52063.0,52063.0,52063.0,true,1,0.0,4,4,Usually cheapest
+Business,CCU-HYD,Vistara,1584,52175.0,52175.0,57943.0,true,2,0.2,3,0,
+Business,CCU-MAA,Air India,912,55983.0,55983.0,55983.0,true,1,0.0,4,4,Usually cheapest
+Business,CCU-MAA,Vistara,1235,55983.0,55502.0,55983.0,true,1,0.0,3,3,Usually cheapest
+Business,DEL-BLR,Air India,1212,42457.0,35490.0,42457.0,true,1,0.0,4,4,Usually cheapest
+Business,DEL-BLR,Vistara,2656,54777.0,49177.0,57017.0,true,2,29.0,4,0,
+Business,DEL-BOM,Air India,2395,41113.0,32646.0,53164.0,true,1,0.0,4,4,Usually cheapest
+Business,DEL-BOM,Vistara,2912,44081.0,36712.0,53164.0,true,2,7.2,4,0,
+Business,DEL-CCU,Air India,1337,47545.0,42212.0,53209.0,true,1,0.0,4,4,Usually cheapest
+Business,DEL-CCU,Vistara,1943,65529.0,59929.0,72339.0,true,2,37.8,4,0,
+Business,DEL-HYD,Air India,1087,39321.0,39321.0,44405.0,true,1,0.0,4,4,Usually cheapest
+Business,DEL-HYD,Vistara,1660,51697.0,46097.0,53937.0,true,2,31.5,4,0,
+Business,DEL-MAA,Air India,1171,45257.0,45257.0,46457.0,true,1,0.0,4,4,Usually cheapest
+Business,DEL-MAA,Vistara,1943,57992.0,52392.0,64801.0,true,2,28.1,4,0,
+Business,HYD-BLR,Air India,718,56590.0,56590.0,56590.0,true,1,0.0,4,4,Usually cheapest
+Business,HYD-BLR,Vistara,1972,56702.0,38099.0,56702.0,true,2,0.2,4,0,
+Business,HYD-BOM,Air India,1086,45883.0,45883.0,45883.0,true,1,0.0,4,4,Usually cheapest
+Business,HYD-BOM,Vistara,1987,58315.0,52715.0,64890.0,true,2,27.1,4,0,
+Business,HYD-CCU,Air India,858,51707.0,51707.0,51707.0,true,1,0.0,4,4,Usually cheapest
+Business,HYD-CCU,Vistara,1519,51819.0,51819.0,60074.0,true,2,0.2,4,0,
+Business,HYD-DEL,Air India,957,39499.0,39499.0,44583.0,true,1,0.0,4,4,Usually cheapest
+Business,HYD-DEL,Vistara,1532,51875.0,39555.0,54115.0,true,2,31.3,3,0,
+Business,HYD-MAA,Air India,773,51595.0,51595.0,51595.0,true,1,0.0,3,3,Usually cheapest
+Business,HYD-MAA,Vistara,1468,51707.0,41314.0,51707.0,true,2,0.2,4,1,
+Business,MAA-BLR,Vistara,1815,44144.0,44144.0,60260.0,true,1,0.0,4,3,Usually cheapest
+Business,MAA-BLR,Air India,716,60260.0,51928.0,60260.0,true,2,36.5,4,1,
+Business,MAA-BOM,Air India,1209,49553.0,49553.0,49553.0,true,1,0.0,4,4,Usually cheapest
+Business,MAA-BOM,Vistara,1842,61873.0,56273.0,69713.0,true,2,24.9,4,0,
+Business,MAA-CCU,Air India,846,55377.0,55377.0,55377.0,true,1,0.0,4,4,Usually cheapest
+Business,MAA-CCU,Vistara,1286,55377.0,54896.0,57057.0,true,1,0.0,4,3,Usually cheapest
+Business,MAA-DEL,Air India,721,45185.0,38554.0,45185.0,true,1,0.0,4,4,Usually cheapest
+Business,MAA-DEL,Vistara,2002,57920.0,53440.0,60160.0,true,2,28.2,4,0,
+Business,MAA-HYD,Air India,645,51345.0,51345.0,51345.0,true,1,0.0,4,4,Usually cheapest
+Business,MAA-HYD,Vistara,1447,51457.0,41064.0,51457.0,true,2,0.2,4,0,
+Economy,BLR-BOM,AirAsia,628,2203.0,2203.0,5151.5,true,1,0.0,3,2,Usually cheapest
+Economy,BLR-BOM,SpiceJet,157,4403.0,3990.0,7750.0,true,2,99.9,3,0,
+Economy,BLR-BOM,IndiGo,1882,4435.0,3153.0,5331.0,true,3,101.3,4,0,Premium
+Economy,BLR-BOM,Go First,1338,5177.0,4807.0,6389.0,true,4,135.0,3,1,Premium
+Economy,BLR-BOM,Vistara,2651,6568.0,6568.0,8224.0,true,5,198.1,4,0,Premium
+Economy,BLR-BOM,Air India,2088,6578.0,6158.0,9277.0,true,6,198.6,4,1,Premium
+Economy,BLR-CCU,AirAsia,848,3393.0,3393.0,5176.0,true,1,0.0,4,4,Usually cheapest
+Economy,BLR-CCU,SpiceJet,274,4814.0,3916.0,5177.0,true,2,41.9,3,0,
+Economy,BLR-CCU,Go First,874,5177.0,5177.0,6186.0,true,3,52.6,3,0,
+Economy,BLR-CCU,IndiGo,1637,5178.0,3551.0,7278.0,true,4,52.6,4,0,
+Economy,BLR-CCU,Air India,1148,7004.0,6163.0,12228.0,true,5,106.4,4,0,Premium
+Economy,BLR-CCU,Vistara,2107,8112.0,7106.0,11383.0,true,6,139.1,4,0,Premium
+Economy,BLR-DEL,AirAsia,1558,3467.0,2723.0,7484.0,true,1,0.0,4,4,Usually cheapest
+Economy,BLR-DEL,Go First,1446,4028.0,4028.0,7474.0,true,2,16.2,3,0,
+Economy,BLR-DEL,IndiGo,1961,4500.0,4071.0,7488.0,true,3,29.8,4,0,
+Economy,BLR-DEL,Vistara,2709,4502.0,4111.0,9904.0,true,4,29.9,4,0,
+Economy,BLR-DEL,Air India,1550,5135.0,4294.0,9904.0,true,5,48.1,4,0,
+Economy,BLR-DEL,SpiceJet,735,6285.0,4500.0,7488.0,true,6,81.3,4,0,
+Economy,BLR-HYD,AirAsia,192,1714.0,1714.0,4339.0,true,1,0.0,3,2,Usually cheapest
+Economy,BLR-HYD,IndiGo,1318,2767.0,1714.0,4338.0,true,2,61.4,4,2,
+Economy,BLR-HYD,Go First,474,4337.0,4337.0,5603.0,true,3,153.0,3,1,Premium
+Economy,BLR-HYD,SpiceJet,31,4338.0,4338.0,4338.0,true,4,153.1,0,0,Premium
+Economy,BLR-HYD,Vistara,2463,6262.0,5322.0,9121.0,true,5,265.3,4,0,Premium
+Economy,BLR-HYD,Air India,1437,6620.0,5780.0,10090.0,true,6,286.2,4,0,Premium
+Economy,BLR-MAA,AirAsia,138,1715.0,1603.0,1822.0,true,1,0.0,2,2,Usually cheapest
+Economy,BLR-MAA,IndiGo,282,1924.0,1604.0,3498.0,true,2,12.2,3,1,
+Economy,BLR-MAA,SpiceJet,58,2132.0,2132.0,3497.0,true,3,24.3,0,0,
+Economy,BLR-MAA,Go First,369,4687.0,3336.0,4687.0,true,4,173.3,3,0,Premium
+Economy,BLR-MAA,Air India,989,6444.0,5704.0,10744.0,true,5,275.7,4,1,Premium
+Economy,BLR-MAA,Vistara,2281,6510.0,4672.0,9420.0,true,6,279.6,4,0,Premium
+Economy,BOM-BLR,AirAsia,530,2124.0,2074.0,5101.0,true,1,0.0,3,2,Usually cheapest
+Economy,BOM-BLR,IndiGo,1859,4056.0,2124.0,5103.0,true,2,91.0,4,0,
+Economy,BOM-BLR,SpiceJet,142,4097.0,3944.0,5988.0,true,3,92.9,3,0,
+Economy,BOM-BLR,Go First,1383,5102.0,5102.0,6319.0,true,4,140.2,4,2,Premium
+Economy,BOM-BLR,Vistara,2618,6450.0,6450.0,10789.0,true,5,203.7,4,0,Premium
+Economy,BOM-BLR,Air India,2174,6502.0,6082.0,9201.0,true,6,206.1,4,0,Premium
+Economy,BOM-CCU,AirAsia,463,2836.0,2836.0,3622.0,true,1,0.0,3,3,Usually cheapest
+Economy,BOM-CCU,Air India,2059,5685.0,4977.0,10720.5,true,2,100.5,4,0,Premium
+Economy,BOM-CCU,Go First,1150,5817.0,5310.0,7304.0,true,3,105.1,3,0,Premium
+Economy,BOM-CCU,SpiceJet,973,5915.0,5289.0,7412.0,true,4,108.6,4,1,Premium
+Economy,BOM-CCU,Vistara,2439,5949.0,5949.0,9879.0,true,5,109.8,4,0,Premium
+Economy,BOM-CCU,IndiGo,1690,6104.0,4499.0,9881.0,true,6,115.2,4,0,Premium
+Economy,BOM-DEL,AirAsia,745,2336.0,2336.0,4855.0,true,1,0.0,3,3,Usually cheapest
+Economy,BOM-DEL,IndiGo,1465,2738.0,2339.0,4578.0,true,2,17.2,4,1,
+Economy,BOM-DEL,SpiceJet,453,3512.0,2614.0,5943.0,true,3,50.3,3,0,
+Economy,BOM-DEL,Air India,2534,5798.0,4120.5,7535.75,true,4,148.2,4,0,Premium
+Economy,BOM-DEL,Go First,1684,5942.0,2748.0,6031.0,true,5,154.4,4,0,Premium
+Economy,BOM-DEL,Vistara,2920,6022.5,4909.0,8258.0,true,6,157.8,4,0,Premium
+Economy,BOM-HYD,AirAsia,216,2105.0,2105.0,4259.0,true,1,0.0,3,3,Usually cheapest
+Economy,BOM-HYD,Go First,1202,3916.0,3916.0,4262.0,true,2,86.0,3,0,
+Economy,BOM-HYD,IndiGo,705,4263.0,2901.0,6657.0,true,3,102.5,4,0,Premium
+Economy,BOM-HYD,Vistara,2601,4414.0,3971.0,8988.0,true,4,109.7,4,0,Premium
+Economy,BOM-HYD,Air India,2266,5303.0,4173.0,7584.0,true,5,151.9,4,1,Premium
+Economy,BOM-MAA,AirAsia,222,1890.0,1890.0,1890.0,true,1,0.0,2,2,Usually cheapest
+Economy,BOM-MAA,IndiGo,1787,3843.0,3000.0,8043.0,true,2,103.3,4,1,Premium
+Economy,BOM-MAA,SpiceJet,166,4098.0,3140.0,5942.0,true,3,116.8,3,1,Premium
+Economy,BOM-MAA,Go First,149,4601.0,3000.0,5942.0,true,4,143.4,2,0,Premium
+Economy,BOM-MAA,Vistara,2436,5033.0,4348.0,11129.0,true,5,166.3,4,0,Premium
+Economy,BOM-MAA,Air India,2007,5380.0,4417.0,9201.0,true,6,184.7,4,1,Premium
+Economy,CCU-BLR,AirAsia,898,3862.0,3862.0,4555.0,true,1,0.0,3,3,Usually cheapest
+Economy,CCU-BLR,IndiGo,1487,5166.0,3862.0,6489.0,true,2,33.8,4,2,
+Economy,CCU-BLR,SpiceJet,275,5330.0,4387.0,6488.0,true,3,38.0,3,0,
+Economy,CCU-BLR,Go First,801,6332.0,6109.0,6488.0,true,4,64.0,3,0,
+Economy,CCU-BLR,Air India,1145,7474.0,6633.0,12740.0,true,5,93.5,4,0,
+Economy,CCU-BLR,Vistara,2288,8111.0,6840.0,11139.0,true,6,110.0,4,0,Premium
+Economy,CCU-BOM,AirAsia,502,3379.0,3379.0,3987.0,true,1,0.0,3,3,Usually cheapest
+Economy,CCU-BOM,IndiGo,1105,5605.0,4499.0,7959.0,true,2,65.9,4,0,
+Economy,CCU-BOM,Go First,1146,5888.0,5675.0,7958.0,true,3,74.3,3,0,
+Economy,CCU-BOM,SpiceJet,907,6413.0,5548.0,7958.0,true,4,89.8,4,1,
+Economy,CCU-BOM,Vistara,2468,6711.0,6067.0,10425.0,true,5,98.6,4,0,
+Economy,CCU-BOM,Air India,1975,6786.0,5102.0,11323.0,true,6,100.8,4,0,Premium
+Economy,CCU-DEL,AirAsia,827,3014.0,3014.0,3999.0,true,1,0.0,3,3,Usually cheapest
+Economy,CCU-DEL,IndiGo,1865,5856.0,4439.0,6752.0,true,2,94.3,4,1,
+Economy,CCU-DEL,Go First,1154,6324.0,6324.0,6488.0,true,3,109.8,3,0,Premium
+Economy,CCU-DEL,Air India,1810,6339.0,5093.0,8526.25,true,4,110.3,4,0,Premium
+Economy,CCU-DEL,SpiceJet,441,6488.0,5120.0,8016.0,true,5,115.3,3,0,Premium
+Economy,CCU-DEL,Vistara,1719,7145.0,6461.0,13524.0,true,6,137.1,4,0,Premium
+Economy,CCU-HYD,AirAsia,298,4589.0,4589.0,4589.0,true,1,0.0,3,2,Usually cheapest
+Economy,CCU-HYD,Go First,366,5574.0,5018.0,6488.0,true,2,21.5,3,0,
+Economy,CCU-HYD,Air India,1296,6475.0,5145.0,11182.25,true,3,41.1,4,1,
+Economy,CCU-HYD,IndiGo,1684,6489.0,4367.0,9587.0,true,4,41.4,4,1,
+Economy,CCU-HYD,SpiceJet,149,6594.0,6488.0,9113.0,true,5,43.7,3,0,
+Economy,CCU-HYD,Vistara,1762,7572.0,5760.0,10381.0,true,6,65.0,4,0,
+Economy,CCU-MAA,AirAsia,304,3961.0,3961.0,5465.0,true,1,0.0,3,1,
+Economy,CCU-MAA,IndiGo,1155,5179.0,3269.0,6489.0,true,2,30.7,4,2,
+Economy,CCU-MAA,SpiceJet,175,5227.0,5152.0,6488.0,true,3,32.0,3,1,
+Economy,CCU-MAA,Air India,1184,6452.5,5235.0,13370.0,true,4,62.9,4,0,
+Economy,CCU-MAA,Go First,123,6985.0,6985.0,13386.0,true,5,76.3,2,0,
+Economy,CCU-MAA,Vistara,1565,7284.0,6009.0,13014.0,true,6,83.9,4,0,
+Economy,DEL-BLR,AirAsia,1549,4019.0,3090.0,7423.0,true,1,0.0,4,3,Usually cheapest
+Economy,DEL-BLR,Go First,1489,4205.0,4020.0,7409.0,true,2,4.6,4,1,
+Economy,DEL-BLR,IndiGo,1919,4500.0,4007.0,7425.0,true,3,12.0,4,0,
+Economy,DEL-BLR,Vistara,2723,4501.0,4496.0,7751.0,true,4,12.0,4,0,
+Economy,DEL-BLR,Air India,1848,5148.0,4230.0,9840.0,true,5,28.1,4,0,
+Economy,DEL-BLR,SpiceJet,616,5640.0,4500.0,7425.0,true,6,40.3,3,0,
+Economy,DEL-BOM,AirAsia,632,2410.0,2409.0,5230.0,true,1,0.0,3,2,Usually cheapest
+Economy,DEL-BOM,SpiceJet,504,3519.0,2621.0,5953.0,true,2,46.0,3,0,
+Economy,DEL-BOM,IndiGo,1656,3570.0,2410.0,5955.0,true,3,48.1,4,1,
+Economy,DEL-BOM,Air India,2612,5761.0,3855.0,8027.0,true,4,139.0,4,0,Premium
+Economy,DEL-BOM,Go First,1650,5806.0,2410.0,6146.0,true,5,140.9,4,1,Premium
+Economy,DEL-BOM,Vistara,2928,5955.0,5009.0,8121.0,true,6,147.1,4,0,Premium
+Economy,DEL-CCU,AirAsia,774,3999.0,2480.0,5275.0,true,1,0.0,3,3,Usually cheapest
+Economy,DEL-CCU,Air India,2200,5805.0,4765.0,10052.0,true,2,45.2,4,0,
+Economy,DEL-CCU,IndiGo,1877,5808.0,3999.0,6443.0,true,3,45.2,4,0,
+Economy,DEL-CCU,Go First,1279,5954.0,5954.0,6395.0,true,4,48.9,4,1,
+Economy,DEL-CCU,SpiceJet,494,5954.0,4417.0,8318.5,true,4,48.9,3,0,
+Economy,DEL-CCU,Vistara,2030,7221.0,6578.0,11389.0,true,6,80.6,4,0,
+Economy,DEL-HYD,AirAsia,728,2977.0,2050.0,5953.0,true,1,0.0,3,3,Usually cheapest
+Economy,DEL-HYD,IndiGo,1036,4141.0,2516.0,5955.0,true,2,39.1,4,1,
+Economy,DEL-HYD,Air India,1796,5530.0,4209.0,6995.75,true,3,85.8,4,0,
+Economy,DEL-HYD,Go First,497,5657.0,3989.0,6074.0,true,4,90.0,3,0,
+Economy,DEL-HYD,Vistara,2372,5772.0,5761.0,6550.0,true,5,93.9,4,0,
+Economy,DEL-HYD,SpiceJet,152,5955.0,3625.0,8100.0,true,6,100.0,3,0,Premium
+Economy,DEL-MAA,AirAsia,704,1998.0,1998.0,3918.0,true,1,0.0,3,2,Usually cheapest
+Economy,DEL-MAA,Air India,1405,4251.0,3988.0,7425.0,true,2,112.8,4,0,Premium
+Economy,DEL-MAA,IndiGo,1789,4316.0,3349.0,7425.0,true,3,116.0,4,0,Premium
+Economy,DEL-MAA,Go First,809,4896.0,4709.0,4896.0,true,4,145.0,3,0,Premium
+Economy,DEL-MAA,SpiceJet,758,5107.0,4149.0,7425.0,true,5,155.6,4,2,Premium
+Economy,DEL-MAA,Vistara,2201,6182.0,4979.0,9315.0,true,6,209.4,4,0,Premium
+Economy,HYD-BLR,IndiGo,1159,2737.0,1776.0,4453.0,true,1,0.0,3,1,
+Economy,HYD-BLR,AirAsia,322,2738.0,1776.0,3946.0,true,2,0.0,3,1,
+Economy,HYD-BLR,Go First,331,4452.0,4452.0,6256.0,true,3,62.7,3,1,
+Economy,HYD-BLR,Air India,952,6314.0,5126.0,8070.0,true,4,130.7,4,1,Premium
+Economy,HYD-BLR,Vistara,2400,6461.0,5441.0,7927.0,true,5,136.1,4,0,Premium
+Economy,HYD-BOM,AirAsia,381,2250.0,2250.0,3423.0,true,1,0.0,3,3,Usually cheapest
+Economy,HYD-BOM,Go First,1166,4165.0,4165.0,4452.0,true,2,85.1,3,0,
+Economy,HYD-BOM,IndiGo,833,4453.0,3096.0,7085.0,true,3,97.9,3,0,
+Economy,HYD-BOM,Vistara,2464,4975.0,4416.0,9178.0,true,4,121.1,4,0,Premium
+Economy,HYD-BOM,Air India,2147,5279.0,4363.0,7774.0,true,5,134.6,4,1,Premium
+Economy,HYD-CCU,AirAsia,397,2056.0,2056.0,4234.0,true,1,0.0,3,3,Usually cheapest
+Economy,HYD-CCU,Go First,320,5292.0,4613.0,5699.0,true,2,157.4,3,0,Premium
+Economy,HYD-CCU,IndiGo,1692,5293.0,4390.0,6207.0,true,3,157.4,4,1,Premium
+Economy,HYD-CCU,Air India,1275,5734.0,4789.0,9178.0,true,4,178.9,4,0,Premium
+Economy,HYD-CCU,SpiceJet,168,6595.0,5292.0,7672.75,true,5,220.8,3,0,Premium
+Economy,HYD-CCU,Vistara,1758,7767.0,5960.0,10341.75,true,6,277.8,4,0,Premium
+Economy,HYD-DEL,AirAsia,596,2228.0,2228.0,5409.0,true,1,0.0,3,3,Usually cheapest
+Economy,HYD-DEL,IndiGo,1095,4453.0,3243.0,6133.0,true,2,99.9,4,1,
+Economy,HYD-DEL,Air India,1428,5697.0,4387.0,6798.0,true,3,155.7,4,0,Premium
+Economy,HYD-DEL,Vistara,2100,5892.0,5823.0,8300.0,true,4,164.5,3,0,Premium
+Economy,HYD-DEL,Go First,650,6132.0,5365.0,6132.0,true,5,175.2,3,0,Premium
+Economy,HYD-DEL,SpiceJet,149,6133.0,3775.0,8394.0,true,6,175.3,3,0,Premium
+Economy,HYD-MAA,Go First,38,1543.0,1543.0,1543.0,true,1,0.0,0,0,Usually cheapest
+Economy,HYD-MAA,AirAsia,148,1776.0,1776.0,4451.0,true,2,15.1,3,3,
+Economy,HYD-MAA,IndiGo,1436,3864.0,1788.0,4836.0,true,3,150.4,4,1,Premium
+Economy,HYD-MAA,Air India,894,4964.0,4229.0,7644.5,true,4,221.7,4,0,Premium
+Economy,HYD-MAA,Vistara,1623,6287.0,4674.0,8936.0,true,5,307.5,4,0,Premium
+Economy,HYD-MAA,SpiceJet,15,2247.0,1906.5,4453.0,false,,45.6,0,0,
+Economy,MAA-BLR,AirAsia,138,1548.0,1443.0,1548.0,true,1,0.0,2,2,Usually cheapest
+Economy,MAA-BLR,IndiGo,348,1654.0,1443.0,4204.0,true,2,6.8,3,2,
+Economy,MAA-BLR,SpiceJet,55,1996.0,1720.0,3361.0,true,3,28.9,0,0,
+Economy,MAA-BLR,Go First,382,4612.0,4445.0,4612.0,true,4,197.9,3,0,Premium
+Economy,MAA-BLR,Air India,922,6308.0,5888.0,11328.25,true,5,307.5,4,0,Premium
+Economy,MAA-BLR,Vistara,2117,6437.0,4755.0,9105.0,true,6,315.8,4,1,Premium
+Economy,MAA-BOM,AirAsia,220,1830.0,1830.0,1830.0,true,1,0.0,3,3,Usually cheapest
+Economy,MAA-BOM,Go First,121,3000.0,3000.0,4554.0,true,2,63.9,2,0,
+Economy,MAA-BOM,IndiGo,1706,3689.0,2857.0,7142.0,true,3,101.6,4,1,Premium
+Economy,MAA-BOM,SpiceJet,205,4627.0,3150.0,5881.0,true,4,152.8,3,0,Premium
+Economy,MAA-BOM,Vistara,2116,5112.0,4637.0,11069.0,true,5,179.3,4,0,Premium
+Economy,MAA-BOM,Air India,1919,5571.0,4357.0,9141.0,true,6,204.4,4,0,Premium
+Economy,MAA-CCU,AirAsia,307,2361.0,2361.0,4656.0,true,1,0.0,3,2,Usually cheapest
+Economy,MAA-CCU,SpiceJet,145,4620.0,4485.0,5041.0,true,2,95.7,3,1,
+Economy,MAA-CCU,IndiGo,1541,5042.0,4079.0,6650.0,true,3,113.6,4,1,Premium
+Economy,MAA-CCU,Air India,1023,5623.0,4731.0,11502.0,true,4,138.2,4,0,Premium
+Economy,MAA-CCU,Go First,172,7148.5,6985.0,10053.0,true,5,202.8,2,0,Premium
+Economy,MAA-CCU,Vistara,1663,7764.0,5975.0,12408.0,true,6,228.8,4,0,Premium
+Economy,MAA-DEL,AirAsia,707,2477.0,2477.0,3654.0,true,1,0.0,3,2,Usually cheapest
+Economy,MAA-DEL,IndiGo,1747,4071.0,3361.0,7562.0,true,2,64.4,4,1,
+Economy,MAA-DEL,Air India,1124,4767.0,3916.0,7980.75,true,3,92.5,4,0,
+Economy,MAA-DEL,Go First,576,4827.0,4827.0,4827.0,true,4,94.9,3,1,
+Economy,MAA-DEL,SpiceJet,763,4827.0,4048.0,7352.0,true,4,94.9,3,1,
+Economy,MAA-DEL,Vistara,2143,5606.0,5206.0,9005.5,true,6,126.3,3,0,Premium
+Economy,MAA-HYD,Go First,38,1105.0,1105.0,1105.0,true,1,0.0,0,0,Usually cheapest
+Economy,MAA-HYD,AirAsia,126,1550.0,1216.25,1550.0,true,2,40.3,2,2,
+Economy,MAA-HYD,IndiGo,1404,3280.0,1551.0,4585.0,true,3,196.8,4,2,Premium
+Economy,MAA-HYD,SpiceJet,51,4202.0,1996.0,4202.0,true,4,280.3,0,0,Premium
+Economy,MAA-HYD,Air India,787,4714.0,3979.0,12296.0,true,5,326.6,4,0,Premium
+Economy,MAA-HYD,Vistara,1605,6032.0,5483.0,9953.0,true,6,445.9,4,0,Premium
