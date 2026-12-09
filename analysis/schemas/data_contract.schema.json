@@ -1,0 +1,529 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://when2fly.app/schemas/data_contract.schema.json",
+  "title": "When2Fly JSON data contract (SPEC section 10)",
+  "description": "Files in web/public/data/, written by analysis/src/export_json.py from analysis/sql/40_exports.sql. Validate a document with {\"$ref\": \"#/$defs/<routes|route|insights|model>\"}. Mirrored by the zod schemas in web/. Rule for every cell: sufficient = false means fewer than meta.min_sample (30) fares; the cell keeps n but its statistics are null.",
+  "$defs": {
+    "routes": {
+      "description": "routes.json: every directed route x class, available or not.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["meta", "cities", "routes"],
+      "properties": {
+        "meta": { "$ref": "#/$defs/meta" },
+        "cities": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["code", "name"],
+            "properties": {
+              "code": { "$ref": "#/$defs/city_code" },
+              "name": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "routes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["from", "to", "from_city", "to_city", "classes"],
+            "properties": {
+              "from": { "$ref": "#/$defs/city_code" },
+              "to": { "$ref": "#/$defs/city_code" },
+              "from_city": { "type": "string" },
+              "to_city": { "type": "string" },
+              "classes": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": { "$ref": "#/$defs/route_class" }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "route_class": {
+      "description": "One class on one route in routes.json. Available: links a route file and repeats its answer-card numbers (for the All routes table). Unavailable: says why.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cabin_class", "available", "sample_size", "file", "best_window",
+                   "savings_rupees", "savings_pct", "confidence", "reason"],
+      "properties": {
+        "cabin_class": { "$ref": "#/$defs/cabin_class" },
+        "available": { "type": "boolean" },
+        "sample_size": { "$ref": "#/$defs/count" },
+        "file": { "type": ["string", "null"], "pattern": "^route/[A-Z]{3}-[A-Z]{3}-(economy|business)\\.json$" },
+        "best_window": { "oneOf": [{ "$ref": "#/$defs/best_window" }, { "type": "null" }] },
+        "savings_rupees": { "type": ["integer", "null"] },
+        "savings_pct": { "type": ["number", "null"] },
+        "confidence": { "enum": ["high", "medium", "low", null] },
+        "reason": { "type": ["string", "null"] }
+      },
+      "if": { "properties": { "available": { "const": true } } },
+      "then": {
+        "properties": {
+          "file": { "type": "string" },
+          "best_window": { "$ref": "#/$defs/best_window" },
+          "savings_rupees": { "type": "integer" },
+          "savings_pct": { "type": "number" },
+          "confidence": { "enum": ["high", "medium", "low"] },
+          "reason": { "type": "null" }
+        }
+      },
+      "else": {
+        "properties": {
+          "file": { "type": "null" },
+          "best_window": { "type": "null" },
+          "savings_rupees": { "type": "null" },
+          "savings_pct": { "type": "null" },
+          "confidence": { "type": "null" },
+          "reason": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+
+    "route": {
+      "description": "route/{FROM}-{TO}-{class}.json: the Route advice screen.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["meta", "route", "summary", "curve", "airlines", "departure_times",
+                   "stops", "days_of_week", "caveats"],
+      "properties": {
+        "meta": { "$ref": "#/$defs/meta" },
+        "route": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["from", "to", "from_city", "to_city", "cabin_class"],
+          "properties": {
+            "from": { "$ref": "#/$defs/city_code" },
+            "to": { "$ref": "#/$defs/city_code" },
+            "from_city": { "type": "string" },
+            "to_city": { "type": "string" },
+            "cabin_class": { "$ref": "#/$defs/cabin_class" }
+          }
+        },
+        "summary": {
+          "description": "Answer card. Savings = median_fare_last_minute - median_fare_best (both rounded first), so it adds up; negative only when confidence is low.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["best_window", "median_fare_best", "median_fare_last_minute",
+                       "savings_rupees", "savings_pct", "confidence", "confidence_note",
+                       "sample_size", "n_best", "n_last_minute"],
+          "properties": {
+            "best_window": { "$ref": "#/$defs/best_window" },
+            "median_fare_best": { "$ref": "#/$defs/rupees" },
+            "median_fare_last_minute": { "$ref": "#/$defs/rupees" },
+            "savings_rupees": { "type": "integer" },
+            "savings_pct": { "type": "number" },
+            "confidence": { "enum": ["high", "medium", "low"] },
+            "confidence_note": { "type": "string", "minLength": 1 },
+            "sample_size": { "type": "integer", "minimum": 30 },
+            "n_best": { "type": "integer", "minimum": 30 },
+            "n_last_minute": { "type": "integer", "minimum": 30 }
+          }
+        },
+        "curve": {
+          "description": "Every booking day 1-49, in order; a day with no fares has n = 0.",
+          "type": "array",
+          "minItems": 49,
+          "maxItems": 49,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["days_left", "n", "sufficient", "median", "p25", "p75",
+                         "smoothed", "in_best_window"],
+            "properties": {
+              "days_left": { "type": "integer", "minimum": 1, "maximum": 49 },
+              "n": { "$ref": "#/$defs/count" },
+              "sufficient": { "type": "boolean" },
+              "median": { "$ref": "#/$defs/rupees_or_null" },
+              "p25": { "$ref": "#/$defs/rupees_or_null" },
+              "p75": { "$ref": "#/$defs/rupees_or_null" },
+              "smoothed": { "$ref": "#/$defs/rupees_or_null" },
+              "in_best_window": { "type": "boolean" }
+            },
+            "allOf": [{ "$ref": "#/$defs/fare_cell" }]
+          }
+        },
+        "airlines": {
+          "description": "Airlines selling this route + class: ranked cheapest first, then unranked (thin) ones.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["airline", "n", "sufficient", "median", "p25", "p75", "rank",
+                         "vs_cheapest_pct", "tag"],
+            "properties": {
+              "airline": { "type": "string", "minLength": 1 },
+              "n": { "$ref": "#/$defs/count" },
+              "sufficient": { "type": "boolean" },
+              "median": { "$ref": "#/$defs/rupees_or_null" },
+              "p25": { "$ref": "#/$defs/rupees_or_null" },
+              "p75": { "$ref": "#/$defs/rupees_or_null" },
+              "rank": { "$ref": "#/$defs/rank_or_null" },
+              "vs_cheapest_pct": { "type": ["number", "null"], "minimum": 0 },
+              "tag": { "enum": ["Usually cheapest", "Premium", null] }
+            },
+            "allOf": [
+              { "$ref": "#/$defs/fare_cell" },
+              { "$ref": "#/$defs/ranked_cell" },
+              {
+                "if": { "properties": { "sufficient": { "const": false } } },
+                "then": { "properties": { "vs_cheapest_pct": { "type": "null" }, "tag": { "type": "null" } } }
+              }
+            ]
+          }
+        },
+        "departure_times": {
+          "description": "All six departure slots in time order; a slot with no flights has n = 0.",
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["bucket", "label", "n", "sufficient", "median", "p25", "p75",
+                         "rank", "vs_best_pct"],
+            "properties": {
+              "bucket": { "enum": ["Late_Night", "Early_Morning", "Morning", "Afternoon", "Evening", "Night"] },
+              "label": { "type": "string", "minLength": 1 },
+              "n": { "$ref": "#/$defs/count" },
+              "sufficient": { "type": "boolean" },
+              "median": { "$ref": "#/$defs/rupees_or_null" },
+              "p25": { "$ref": "#/$defs/rupees_or_null" },
+              "p75": { "$ref": "#/$defs/rupees_or_null" },
+              "rank": { "$ref": "#/$defs/rank_or_null" },
+              "vs_best_pct": { "type": ["number", "null"], "minimum": 0 }
+            },
+            "allOf": [
+              { "$ref": "#/$defs/fare_cell" },
+              { "$ref": "#/$defs/ranked_cell" },
+              {
+                "if": { "properties": { "sufficient": { "const": true } } },
+                "then": { "properties": { "vs_best_pct": { "type": "number" } } },
+                "else": { "properties": { "vs_best_pct": { "type": "null" } } }
+              }
+            ]
+          }
+        },
+        "stops": {
+          "description": "Non-stop (0), 1 stop and 2+ stops (2). vs_nonstop_pct is null for non-stop itself and whenever either side is thin.",
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["stops", "label", "n", "sufficient", "median", "p25", "p75",
+                         "median_hours", "median_per_hour", "vs_nonstop_pct"],
+            "properties": {
+              "stops": { "enum": [0, 1, 2] },
+              "label": { "type": "string", "minLength": 1 },
+              "n": { "$ref": "#/$defs/count" },
+              "sufficient": { "type": "boolean" },
+              "median": { "$ref": "#/$defs/rupees_or_null" },
+              "p25": { "$ref": "#/$defs/rupees_or_null" },
+              "p75": { "$ref": "#/$defs/rupees_or_null" },
+              "median_hours": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+              "median_per_hour": { "$ref": "#/$defs/rupees_or_null" },
+              "vs_nonstop_pct": { "type": ["number", "null"] }
+            },
+            "allOf": [
+              { "$ref": "#/$defs/fare_cell" },
+              {
+                "if": { "properties": { "sufficient": { "const": true } } },
+                "then": { "properties": { "median_hours": { "type": "number" }, "median_per_hour": { "type": "integer" } } },
+                "else": { "properties": { "median_hours": { "type": "null" }, "median_per_hour": { "type": "null" }, "vs_nonstop_pct": { "type": "null" } } }
+              },
+              {
+                "if": { "properties": { "stops": { "const": 0 } } },
+                "then": { "properties": { "vs_nonstop_pct": { "type": "null" } } }
+              }
+            ]
+          }
+        },
+        "days_of_week": {
+          "description": "Travel weekdays Monday-Sunday. vs_week_avg_pct = % above (+) or below (-) a typical day in the same week (booking-curve trend removed). Sufficient = at least 4 travel dates, each with 30+ fares; n = fares behind the index.",
+          "type": "array",
+          "minItems": 7,
+          "maxItems": 7,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["day", "n", "n_dates", "sufficient", "vs_week_avg_pct", "rank"],
+            "properties": {
+              "day": { "enum": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"] },
+              "n": { "$ref": "#/$defs/count" },
+              "n_dates": { "$ref": "#/$defs/count" },
+              "sufficient": { "type": "boolean" },
+              "vs_week_avg_pct": { "type": ["number", "null"] },
+              "rank": { "type": ["integer", "null"], "minimum": 1, "maximum": 7 }
+            },
+            "if": { "properties": { "sufficient": { "const": true } } },
+            "then": {
+              "properties": {
+                "n_dates": { "minimum": 4 },
+                "vs_week_avg_pct": { "type": "number" },
+                "rank": { "type": "integer" }
+              }
+            },
+            "else": {
+              "properties": {
+                "n_dates": { "maximum": 3 },
+                "vs_week_avg_pct": { "type": "null" },
+                "rank": { "type": "null" }
+              }
+            }
+          }
+        },
+        "caveats": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+
+    "insights": {
+      "description": "insights.json: national headline findings for the home page (it shows the first 3).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["meta", "insights"],
+      "properties": {
+        "meta": { "$ref": "#/$defs/meta" },
+        "insights": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "headline", "detail", "stat", "cabin_class",
+                         "routes_with_finding", "routes_total", "sample_size", "source"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+              "headline": { "type": "string", "minLength": 1 },
+              "detail": { "type": "string", "pattern": "[0-9]" },
+              "stat": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["value", "unit", "label"],
+                "properties": {
+                  "value": { "type": "number" },
+                  "unit": { "enum": ["%", "₹", "days", "routes"] },
+                  "label": { "type": "string", "minLength": 1 }
+                }
+              },
+              "cabin_class": { "enum": ["economy", "business", "both"] },
+              "routes_with_finding": { "$ref": "#/$defs/count" },
+              "routes_total": { "type": "integer", "minimum": 1 },
+              "sample_size": { "type": "integer", "minimum": 30 },
+              "source": { "type": "string", "pattern": "^analysis/" }
+            }
+          }
+        }
+      }
+    },
+
+    "model": {
+      "description": "model.json: regression effects for the What drives fares screen.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["meta", "method", "models", "class_gap", "caveats"],
+      "properties": {
+        "meta": { "$ref": "#/$defs/meta" },
+        "method": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+        "models": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "cabin_class", "n", "r2", "holdout_r2", "median_abs_pct_error",
+                         "median_fare", "factors"],
+            "properties": {
+              "id": { "enum": ["economy", "business"] },
+              "cabin_class": { "$ref": "#/$defs/cabin_class" },
+              "n": { "type": "integer", "minimum": 30 },
+              "r2": { "type": "number", "minimum": 0, "maximum": 1 },
+              "holdout_r2": { "type": "number", "maximum": 1 },
+              "median_abs_pct_error": { "type": "number", "minimum": 0 },
+              "median_fare": { "$ref": "#/$defs/rupees" },
+              "factors": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["factor", "title", "baseline_label", "note", "effects"],
+                  "properties": {
+                    "factor": { "enum": ["days_left", "airline", "stops", "departure_time", "weekday", "route"] },
+                    "title": { "type": "string", "minLength": 1 },
+                    "baseline_label": { "type": "string", "minLength": 1 },
+                    "note": { "type": ["string", "null"] },
+                    "effects": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/effect" } }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "class_gap": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["label", "pct", "ci_low", "ci_high", "times", "times_low", "times_high",
+                       "rupees_at_economy_median", "economy_median_fare", "n", "note"],
+          "properties": {
+            "label": { "type": "string" },
+            "pct": { "type": "number" },
+            "ci_low": { "type": "number" },
+            "ci_high": { "type": "number" },
+            "times": { "type": "number", "exclusiveMinimum": 0 },
+            "times_low": { "type": "number", "exclusiveMinimum": 0 },
+            "times_high": { "type": "number", "exclusiveMinimum": 0 },
+            "rupees_at_economy_median": { "type": "integer" },
+            "economy_median_fare": { "$ref": "#/$defs/rupees" },
+            "n": { "type": "integer", "minimum": 30 },
+            "note": { "type": "string" }
+          }
+        },
+        "caveats": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } }
+      }
+    },
+
+    "effect": {
+      "description": "One level of a factor: % vs the baseline level, 95% CI, and ₹ at the class's median fare. Baseline: pct 0. Thin level: statistics null.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["level", "label", "is_baseline", "n", "sufficient", "pct", "ci_low",
+                   "ci_high", "rupees", "significant", "spec_range"],
+      "properties": {
+        "level": { "type": "string", "minLength": 1 },
+        "label": { "type": "string", "minLength": 1 },
+        "is_baseline": { "type": "boolean" },
+        "n": { "$ref": "#/$defs/count" },
+        "sufficient": { "type": "boolean" },
+        "pct": { "type": ["number", "null"], "exclusiveMinimum": -100 },
+        "ci_low": { "type": ["number", "null"], "exclusiveMinimum": -100 },
+        "ci_high": { "type": ["number", "null"] },
+        "rupees": { "type": ["integer", "null"] },
+        "significant": { "type": "boolean" },
+        "spec_range": {
+          "description": "Weekday only: min and max estimate across spline settings.",
+          "oneOf": [
+            { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
+            { "type": "null" }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "sufficient": { "const": true } } },
+          "then": {
+            "properties": {
+              "n": { "minimum": 30 },
+              "pct": { "type": "number" },
+              "ci_low": { "type": "number" },
+              "ci_high": { "type": "number" },
+              "rupees": { "type": "integer" }
+            }
+          },
+          "else": {
+            "properties": {
+              "n": { "maximum": 29 },
+              "pct": { "type": "null" },
+              "ci_low": { "type": "null" },
+              "ci_high": { "type": "null" },
+              "rupees": { "type": "null" },
+              "significant": { "const": false }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "is_baseline": { "const": true } } },
+          "then": {
+            "properties": {
+              "pct": { "const": 0 },
+              "rupees": { "const": 0 },
+              "significant": { "const": false }
+            }
+          }
+        }
+      ]
+    },
+
+    "fare_cell": {
+      "description": "Minimum-sample rule (SPEC 7): sufficient <=> n >= 30, and a thin cell has no fare statistics.",
+      "if": { "properties": { "sufficient": { "const": true } } },
+      "then": {
+        "properties": {
+          "n": { "minimum": 30 },
+          "median": { "type": "integer" },
+          "p25": { "type": "integer" },
+          "p75": { "type": "integer" }
+        }
+      },
+      "else": {
+        "properties": {
+          "n": { "maximum": 29 },
+          "median": { "type": "null" },
+          "p25": { "type": "null" },
+          "p75": { "type": "null" }
+        }
+      }
+    },
+
+    "ranked_cell": {
+      "description": "Only sufficient cells are ranked.",
+      "if": { "properties": { "sufficient": { "const": true } } },
+      "then": { "properties": { "rank": { "type": "integer" } } },
+      "else": { "properties": { "rank": { "type": "null" } } }
+    },
+
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "source", "scraped_on", "travel_dates", "min_sample"],
+      "properties": {
+        "schema_version": { "const": 1 },
+        "source": { "type": "string", "minLength": 1 },
+        "scraped_on": { "type": "string", "format": "date" },
+        "travel_dates": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["from", "to"],
+          "properties": {
+            "from": { "type": "string", "format": "date" },
+            "to": { "type": "string", "format": "date" }
+          }
+        },
+        "min_sample": { "const": 30 }
+      }
+    },
+
+    "best_window": {
+      "description": "Days-left range; never overlaps the last-minute baseline (days 1-3).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from_day", "to_day"],
+      "properties": {
+        "from_day": { "type": "integer", "minimum": 4, "maximum": 49 },
+        "to_day": { "type": "integer", "minimum": 4, "maximum": 49 }
+      }
+    },
+
+    "cabin_class": { "enum": ["economy", "business"] },
+    "city_code": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "count": { "type": "integer", "minimum": 0 },
+    "rupees": { "type": "integer", "minimum": 0 },
+    "rupees_or_null": { "type": ["integer", "null"], "minimum": 0 },
+    "rank_or_null": { "type": ["integer", "null"], "minimum": 1 }
+  }
+}

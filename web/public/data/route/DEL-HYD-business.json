@@ -1,0 +1,725 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "source": "EaseMyTrip one-way fares (Kaggle: Flight Price Prediction, Shubham Bathwal)",
+    "scraped_on": "2022-02-10",
+    "travel_dates": {
+      "from": "2022-02-11",
+      "to": "2022-03-31"
+    },
+    "min_sample": 30
+  },
+  "route": {
+    "from": "DEL",
+    "to": "HYD",
+    "from_city": "Delhi",
+    "to_city": "Hyderabad",
+    "cabin_class": "business"
+  },
+  "summary": {
+    "best_window": {
+      "from_day": 4,
+      "to_day": 49
+    },
+    "median_fare_best": 46097,
+    "median_fare_last_minute": 48914,
+    "savings_rupees": 2817,
+    "savings_pct": 5.8,
+    "confidence": "medium",
+    "confidence_note": "Medium: the typical fare is lower in the best window (2,635 fares) than in the last 3 days (112 fares), but the two price ranges overlap, so a saving is likely, not certain.",
+    "sample_size": 2747,
+    "n_best": 2635,
+    "n_last_minute": 112
+  },
+  "curve": [
+    {
+      "days_left": 1,
+      "n": 18,
+      "sufficient": false,
+      "median": null,
+      "p25": null,
+      "p75": null,
+      "smoothed": null,
+      "in_best_window": false
+    },
+    {
+      "days_left": 2,
+      "n": 45,
+      "sufficient": true,
+      "median": 48885,
+      "p25": 44462,
+      "p75": 59145,
+      "smoothed": 50202,
+      "in_best_window": false
+    },
+    {
+      "days_left": 3,
+      "n": 49,
+      "sufficient": true,
+      "median": 48528,
+      "p25": 42782,
+      "p75": 57521,
+      "smoothed": 49635,
+      "in_best_window": false
+    },
+    {
+      "days_left": 4,
+      "n": 47,
+      "sufficient": true,
+      "median": 51697,
+      "p25": 39321,
+      "p75": 59728,
+      "smoothed": 49264,
+      "in_best_window": true
+    },
+    {
+      "days_left": 5,
+      "n": 56,
+      "sufficient": true,
+      "median": 51697,
+      "p25": 39377,
+      "p75": 56177,
+      "smoothed": 48999,
+      "in_best_window": true
+    },
+    {
+      "days_left": 6,
+      "n": 58,
+      "sufficient": true,
+      "median": 47369,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 48601,
+      "in_best_window": true
+    },
+    {
+      "days_left": 7,
+      "n": 52,
+      "sufficient": true,
+      "median": 47408,
+      "p25": 39321,
+      "p75": 53937,
+      "smoothed": 48441,
+      "in_best_window": true
+    },
+    {
+      "days_left": 8,
+      "n": 55,
+      "sufficient": true,
+      "median": 47408,
+      "p25": 39321,
+      "p75": 53937,
+      "smoothed": 47721,
+      "in_best_window": true
+    },
+    {
+      "days_left": 9,
+      "n": 59,
+      "sufficient": true,
+      "median": 46097,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 47081,
+      "in_best_window": true
+    },
+    {
+      "days_left": 10,
+      "n": 58,
+      "sufficient": true,
+      "median": 47408,
+      "p25": 39321,
+      "p75": 54189,
+      "smoothed": 46899,
+      "in_best_window": true
+    },
+    {
+      "days_left": 11,
+      "n": 58,
+      "sufficient": true,
+      "median": 46657,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 46872,
+      "in_best_window": true
+    },
+    {
+      "days_left": 12,
+      "n": 51,
+      "sufficient": true,
+      "median": 47217,
+      "p25": 39321,
+      "p75": 53937,
+      "smoothed": 46684,
+      "in_best_window": true
+    },
+    {
+      "days_left": 13,
+      "n": 56,
+      "sufficient": true,
+      "median": 46097,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 46684,
+      "in_best_window": true
+    },
+    {
+      "days_left": 14,
+      "n": 51,
+      "sufficient": true,
+      "median": 47217,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 46577,
+      "in_best_window": true
+    },
+    {
+      "days_left": 15,
+      "n": 57,
+      "sufficient": true,
+      "median": 46097,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 46255,
+      "in_best_window": true
+    },
+    {
+      "days_left": 16,
+      "n": 58,
+      "sufficient": true,
+      "median": 46097,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 46255,
+      "in_best_window": true
+    },
+    {
+      "days_left": 17,
+      "n": 54,
+      "sufficient": true,
+      "median": 46657,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 46014,
+      "in_best_window": true
+    },
+    {
+      "days_left": 18,
+      "n": 64,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 46014,
+      "in_best_window": true
+    },
+    {
+      "days_left": 19,
+      "n": 51,
+      "sufficient": true,
+      "median": 47217,
+      "p25": 39321,
+      "p75": 53937,
+      "smoothed": 45772,
+      "in_best_window": true
+    },
+    {
+      "days_left": 20,
+      "n": 61,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45672,
+      "in_best_window": true
+    },
+    {
+      "days_left": 21,
+      "n": 51,
+      "sufficient": true,
+      "median": 47217,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45351,
+      "in_best_window": true
+    },
+    {
+      "days_left": 22,
+      "n": 63,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45351,
+      "in_best_window": true
+    },
+    {
+      "days_left": 23,
+      "n": 60,
+      "sufficient": true,
+      "median": 45401,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45351,
+      "in_best_window": true
+    },
+    {
+      "days_left": 24,
+      "n": 53,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45351,
+      "in_best_window": true
+    },
+    {
+      "days_left": 25,
+      "n": 64,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45351,
+      "in_best_window": true
+    },
+    {
+      "days_left": 26,
+      "n": 51,
+      "sufficient": true,
+      "median": 47217,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45351,
+      "in_best_window": true
+    },
+    {
+      "days_left": 27,
+      "n": 61,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45351,
+      "in_best_window": true
+    },
+    {
+      "days_left": 28,
+      "n": 51,
+      "sufficient": true,
+      "median": 47217,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45592,
+      "in_best_window": true
+    },
+    {
+      "days_left": 29,
+      "n": 63,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45592,
+      "in_best_window": true
+    },
+    {
+      "days_left": 30,
+      "n": 60,
+      "sufficient": true,
+      "median": 45401,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45592,
+      "in_best_window": true
+    },
+    {
+      "days_left": 31,
+      "n": 55,
+      "sufficient": true,
+      "median": 46097,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45592,
+      "in_best_window": true
+    },
+    {
+      "days_left": 32,
+      "n": 64,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45608,
+      "in_best_window": true
+    },
+    {
+      "days_left": 33,
+      "n": 51,
+      "sufficient": true,
+      "median": 47217,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45608,
+      "in_best_window": true
+    },
+    {
+      "days_left": 34,
+      "n": 61,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45608,
+      "in_best_window": true
+    },
+    {
+      "days_left": 35,
+      "n": 51,
+      "sufficient": true,
+      "median": 47329,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45608,
+      "in_best_window": true
+    },
+    {
+      "days_left": 36,
+      "n": 63,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45608,
+      "in_best_window": true
+    },
+    {
+      "days_left": 37,
+      "n": 60,
+      "sufficient": true,
+      "median": 45401,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45608,
+      "in_best_window": true
+    },
+    {
+      "days_left": 38,
+      "n": 55,
+      "sufficient": true,
+      "median": 46097,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45608,
+      "in_best_window": true
+    },
+    {
+      "days_left": 39,
+      "n": 64,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45592,
+      "in_best_window": true
+    },
+    {
+      "days_left": 40,
+      "n": 51,
+      "sufficient": true,
+      "median": 47217,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45834,
+      "in_best_window": true
+    },
+    {
+      "days_left": 41,
+      "n": 61,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45735,
+      "in_best_window": true
+    },
+    {
+      "days_left": 42,
+      "n": 51,
+      "sufficient": true,
+      "median": 47217,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45493,
+      "in_best_window": true
+    },
+    {
+      "days_left": 43,
+      "n": 57,
+      "sufficient": true,
+      "median": 46097,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45614,
+      "in_best_window": true
+    },
+    {
+      "days_left": 44,
+      "n": 67,
+      "sufficient": true,
+      "median": 44704,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45614,
+      "in_best_window": true
+    },
+    {
+      "days_left": 45,
+      "n": 61,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45614,
+      "in_best_window": true
+    },
+    {
+      "days_left": 46,
+      "n": 70,
+      "sufficient": true,
+      "median": 45251,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45454,
+      "in_best_window": true
+    },
+    {
+      "days_left": 47,
+      "n": 49,
+      "sufficient": true,
+      "median": 47217,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45347,
+      "in_best_window": true
+    },
+    {
+      "days_left": 48,
+      "n": 64,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45475,
+      "in_best_window": true
+    },
+    {
+      "days_left": 49,
+      "n": 57,
+      "sufficient": true,
+      "median": 46097,
+      "p25": 39321,
+      "p75": 51697,
+      "smoothed": 45743,
+      "in_best_window": true
+    }
+  ],
+  "airlines": [
+    {
+      "airline": "Air India",
+      "n": 1087,
+      "sufficient": true,
+      "median": 39321,
+      "p25": 39321,
+      "p75": 44405,
+      "rank": 1,
+      "vs_cheapest_pct": 0.0,
+      "tag": "Usually cheapest"
+    },
+    {
+      "airline": "Vistara",
+      "n": 1660,
+      "sufficient": true,
+      "median": 51697,
+      "p25": 46097,
+      "p75": 53937,
+      "rank": 2,
+      "vs_cheapest_pct": 31.5,
+      "tag": null
+    }
+  ],
+  "departure_times": [
+    {
+      "bucket": "Late_Night",
+      "label": "Late night (00:00-04:00)",
+      "n": 0,
+      "sufficient": false,
+      "median": null,
+      "p25": null,
+      "p75": null,
+      "rank": null,
+      "vs_best_pct": null
+    },
+    {
+      "bucket": "Early_Morning",
+      "label": "Early morning (04:01-08:00)",
+      "n": 449,
+      "sufficient": true,
+      "median": 47408,
+      "p25": 39321,
+      "p75": 53937,
+      "rank": 4,
+      "vs_best_pct": 6.8
+    },
+    {
+      "bucket": "Morning",
+      "label": "Morning (08:01-12:00)",
+      "n": 682,
+      "sufficient": true,
+      "median": 46097,
+      "p25": 39321,
+      "p75": 51697,
+      "rank": 2,
+      "vs_best_pct": 3.8
+    },
+    {
+      "bucket": "Afternoon",
+      "label": "Afternoon (12:01-16:00)",
+      "n": 474,
+      "sufficient": true,
+      "median": 47408,
+      "p25": 39377,
+      "p75": 51697,
+      "rank": 4,
+      "vs_best_pct": 6.8
+    },
+    {
+      "bucket": "Evening",
+      "label": "Evening (16:01-20:00)",
+      "n": 757,
+      "sufficient": true,
+      "median": 47217,
+      "p25": 39321,
+      "p75": 53937,
+      "rank": 3,
+      "vs_best_pct": 6.3
+    },
+    {
+      "bucket": "Night",
+      "label": "Night (20:01-23:59)",
+      "n": 385,
+      "sufficient": true,
+      "median": 44405,
+      "p25": 30630,
+      "p75": 51697,
+      "rank": 1,
+      "vs_best_pct": 0.0
+    }
+  ],
+  "stops": [
+    {
+      "stops": 0,
+      "label": "Non-stop",
+      "n": 436,
+      "sufficient": true,
+      "median": 24056,
+      "p25": 23944,
+      "p75": 24056,
+      "median_hours": 2.17,
+      "median_per_hour": 11051,
+      "vs_nonstop_pct": null
+    },
+    {
+      "stops": 1,
+      "label": "1 stop",
+      "n": 2297,
+      "sufficient": true,
+      "median": 47408,
+      "p25": 39377,
+      "p75": 53937,
+      "median_hours": 14.58,
+      "median_per_hour": 3165,
+      "vs_nonstop_pct": 97.1
+    },
+    {
+      "stops": 2,
+      "label": "2+ stops",
+      "n": 14,
+      "sufficient": false,
+      "median": null,
+      "p25": null,
+      "p75": null,
+      "median_hours": null,
+      "median_per_hour": null,
+      "vs_nonstop_pct": null
+    }
+  ],
+  "days_of_week": [
+    {
+      "day": "Monday",
+      "n": 384,
+      "n_dates": 6,
+      "sufficient": true,
+      "vs_week_avg_pct": -2.3,
+      "rank": 2
+    },
+    {
+      "day": "Tuesday",
+      "n": 311,
+      "n_dates": 6,
+      "sufficient": true,
+      "vs_week_avg_pct": 3.3,
+      "rank": 6
+    },
+    {
+      "day": "Wednesday",
+      "n": 358,
+      "n_dates": 6,
+      "sufficient": true,
+      "vs_week_avg_pct": -2.6,
+      "rank": 1
+    },
+    {
+      "day": "Thursday",
+      "n": 307,
+      "n_dates": 6,
+      "sufficient": true,
+      "vs_week_avg_pct": 3.7,
+      "rank": 7
+    },
+    {
+      "day": "Friday",
+      "n": 358,
+      "n_dates": 6,
+      "sufficient": true,
+      "vs_week_avg_pct": -1.4,
+      "rank": 3
+    },
+    {
+      "day": "Saturday",
+      "n": 364,
+      "n_dates": 6,
+      "sufficient": true,
+      "vs_week_avg_pct": -0.4,
+      "rank": 4
+    },
+    {
+      "day": "Sunday",
+      "n": 336,
+      "n_dates": 6,
+      "sufficient": true,
+      "vs_week_avg_pct": 1.1,
+      "rank": 5
+    }
+  ],
+  "caveats": [
+    "Based on 2,747 one-way fares from one booking site (EaseMyTrip), all seen on 10 Feb 2022 for travel between 11 Feb and 31 Mar 2022. Today's prices will differ.",
+    "Each 'days ahead' value is a different travel date seen on the same day, not one ticket tracked over time.",
+    "Best-window and last-minute fares overlap a lot on this route, so the saving is typical, not guaranteed.",
+    "The data stops at 49 days ahead, so the best window may extend further.",
+    "Day 1 before departure had fewer than 30 fares and is shown as not enough data.",
+    "Airline results are from 2022: Vistara merged into Air India in 2024.",
+    "Only Air India and Vistara sold business class on this route.",
+    "Departure time and stops compare all airlines together, so part of a gap can come from which airlines fly at that time or with a stop.",
+    "Day-of-week figures are % above or below a typical day in the same week, which removes the booking-window effect; they rest on 7 weeks of travel dates."
+  ]
+}

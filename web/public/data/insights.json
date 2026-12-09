@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "source": "EaseMyTrip one-way fares (Kaggle: Flight Price Prediction, Shubham Bathwal)",
+    "scraped_on": "2022-02-10",
+    "travel_dates": {
+      "from": "2022-02-11",
+      "to": "2022-03-31"
+    },
+    "min_sample": 30
+  },
+  "insights": [
+    {
+      "id": "book_ahead_economy",
+      "headline": "Book economy about 3 weeks ahead",
+      "detail": "On all 30 routes, economy fares in the best booking window were clearly lower than in the last 3 days, by a typical 64% (about ₹8,600 a ticket). The best window starts a median 22 days before departure.",
+      "stat": {
+        "value": 64,
+        "unit": "%",
+        "label": "typical saving vs the last 3 days"
+      },
+      "cabin_class": "economy",
+      "routes_with_finding": 30,
+      "routes_total": 30,
+      "sample_size": 206670,
+      "source": "analysis/sql/30_booking_curve.sql"
+    },
+    {
+      "id": "steepest_jump_economy",
+      "headline": "Economy fares jump about 2 weeks before departure",
+      "detail": "On 21 of 30 routes, the steepest weekly rise comes between about 17 and 10 days before departure (give or take a day). In the steepest week the typical fare rises 115%, about ₹5,700.",
+      "stat": {
+        "value": 115,
+        "unit": "%",
+        "label": "rise in the steepest week"
+      },
+      "cabin_class": "economy",
+      "routes_with_finding": 21,
+      "routes_total": 30,
+      "sample_size": 206670,
+      "source": "analysis/sql/30_booking_curve.sql"
+    },
+    {
+      "id": "nonstop_cheaper",
+      "headline": "Non-stop is usually cheaper than 1 stop",
+      "detail": "On 28 of 30 economy routes, the typical non-stop fare is lower than the 1-stop fare. 1-stop fares are a typical 72% higher, for a longer trip.",
+      "stat": {
+        "value": 72,
+        "unit": "%",
+        "label": "more for 1 stop than non-stop"
+      },
+      "cabin_class": "economy",
+      "routes_with_finding": 28,
+      "routes_total": 30,
+      "sample_size": 206670,
+      "source": "analysis/sql/33_stops.sql"
+    },
+    {
+      "id": "dearest_departure_time",
+      "headline": "Morning flights (08:01-12:00) cost the most in economy",
+      "detail": "Morning departures are never the cheapest slot on any of the 30 routes, and cost a typical 25% more than the cheapest time slot on the same route.",
+      "stat": {
+        "value": 25,
+        "unit": "%",
+        "label": "above the cheapest time slot"
+      },
+      "cabin_class": "economy",
+      "routes_with_finding": 30,
+      "routes_total": 30,
+      "sample_size": 206670,
+      "source": "analysis/sql/32_departure_time.sql"
+    },
+    {
+      "id": "business_timing",
+      "headline": "In business class, timing matters much less",
+      "detail": "Booking business early saves a typical 10% (about ₹5,600), against 64% in economy; the saving is smaller than economy's on all 30 routes. It is clear-cut on only 10, and on 3 the last 3 days were cheaper.",
+      "stat": {
+        "value": 10,
+        "unit": "%",
+        "label": "typical business saving from booking early"
+      },
+      "cabin_class": "business",
+      "routes_with_finding": 30,
+      "routes_total": 30,
+      "sample_size": 93487,
+      "source": "analysis/sql/30_booking_curve.sql"
+    }
+  ]
+}

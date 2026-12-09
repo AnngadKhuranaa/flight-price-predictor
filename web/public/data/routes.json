@@ -1,0 +1,1120 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "source": "EaseMyTrip one-way fares (Kaggle: Flight Price Prediction, Shubham Bathwal)",
+    "scraped_on": "2022-02-10",
+    "travel_dates": {
+      "from": "2022-02-11",
+      "to": "2022-03-31"
+    },
+    "min_sample": 30
+  },
+  "cities": [
+    {
+      "code": "BLR",
+      "name": "Bangalore"
+    },
+    {
+      "code": "MAA",
+      "name": "Chennai"
+    },
+    {
+      "code": "DEL",
+      "name": "Delhi"
+    },
+    {
+      "code": "HYD",
+      "name": "Hyderabad"
+    },
+    {
+      "code": "CCU",
+      "name": "Kolkata"
+    },
+    {
+      "code": "BOM",
+      "name": "Mumbai"
+    }
+  ],
+  "routes": [
+    {
+      "from": "BLR",
+      "to": "MAA",
+      "from_city": "Bangalore",
+      "to_city": "Chennai",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 4117,
+          "file": "route/BLR-MAA-economy.json",
+          "best_window": {
+            "from_day": 28,
+            "to_day": 49
+          },
+          "savings_rupees": 9732,
+          "savings_pct": 67.0,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2293,
+          "file": "route/BLR-MAA-business.json",
+          "best_window": {
+            "from_day": 6,
+            "to_day": 13
+          },
+          "savings_rupees": 21165,
+          "savings_pct": 32.3,
+          "confidence": "high",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "BLR",
+      "to": "DEL",
+      "from_city": "Bangalore",
+      "to_city": "Delhi",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 9959,
+          "file": "route/BLR-DEL-economy.json",
+          "best_window": {
+            "from_day": 19,
+            "to_day": 49
+          },
+          "savings_rupees": 8858,
+          "savings_pct": 68.3,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 3797,
+          "file": "route/BLR-DEL-business.json",
+          "best_window": {
+            "from_day": 6,
+            "to_day": 49
+          },
+          "savings_rupees": 9184,
+          "savings_pct": 15.4,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "BLR",
+      "to": "HYD",
+      "from_city": "Bangalore",
+      "to_city": "Hyderabad",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 5915,
+          "file": "route/BLR-HYD-economy.json",
+          "best_window": {
+            "from_day": 19,
+            "to_day": 49
+          },
+          "savings_rupees": 7732,
+          "savings_pct": 59.2,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 3014,
+          "file": "route/BLR-HYD-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 2777,
+          "savings_pct": 4.7,
+          "confidence": "high",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "BLR",
+      "to": "CCU",
+      "from_city": "Bangalore",
+      "to_city": "Kolkata",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 6888,
+          "file": "route/BLR-CCU-economy.json",
+          "best_window": {
+            "from_day": 19,
+            "to_day": 30
+          },
+          "savings_rupees": 9152,
+          "savings_pct": 63.9,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 3141,
+          "file": "route/BLR-CCU-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 2240,
+          "savings_pct": 3.6,
+          "confidence": "high",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "BLR",
+      "to": "BOM",
+      "from_city": "Bangalore",
+      "to_city": "Mumbai",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 8744,
+          "file": "route/BLR-BOM-economy.json",
+          "best_window": {
+            "from_day": 45,
+            "to_day": 49
+          },
+          "savings_rupees": 6753,
+          "savings_pct": 58.5,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 4196,
+          "file": "route/BLR-BOM-business.json",
+          "best_window": {
+            "from_day": 9,
+            "to_day": 49
+          },
+          "savings_rupees": 12432,
+          "savings_pct": 18.5,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "MAA",
+      "to": "BLR",
+      "from_city": "Chennai",
+      "to_city": "Bangalore",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 3962,
+          "file": "route/MAA-BLR-economy.json",
+          "best_window": {
+            "from_day": 21,
+            "to_day": 49
+          },
+          "savings_rupees": 14988,
+          "savings_pct": 75.9,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2531,
+          "file": "route/MAA-BLR-business.json",
+          "best_window": {
+            "from_day": 9,
+            "to_day": 49
+          },
+          "savings_rupees": 9231,
+          "savings_pct": 14.1,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "MAA",
+      "to": "DEL",
+      "from_city": "Chennai",
+      "to_city": "Delhi",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 7060,
+          "file": "route/MAA-DEL-economy.json",
+          "best_window": {
+            "from_day": 21,
+            "to_day": 31
+          },
+          "savings_rupees": 8245,
+          "savings_pct": 64.5,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2723,
+          "file": "route/MAA-DEL-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": -3615,
+          "savings_pct": -6.7,
+          "confidence": "low",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "MAA",
+      "to": "HYD",
+      "from_city": "Chennai",
+      "to_city": "Hyderabad",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 4011,
+          "file": "route/MAA-HYD-economy.json",
+          "best_window": {
+            "from_day": 28,
+            "to_day": 49
+          },
+          "savings_rupees": 10683,
+          "savings_pct": 72.3,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2092,
+          "file": "route/MAA-HYD-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 5586,
+          "savings_pct": 9.8,
+          "confidence": "high",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "MAA",
+      "to": "CCU",
+      "from_city": "Chennai",
+      "to_city": "Kolkata",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 4851,
+          "file": "route/MAA-CCU-economy.json",
+          "best_window": {
+            "from_day": 41,
+            "to_day": 49
+          },
+          "savings_rupees": 13278,
+          "savings_pct": 73.5,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2132,
+          "file": "route/MAA-CCU-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 5712,
+          "savings_pct": 9.4,
+          "confidence": "high",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "MAA",
+      "to": "BOM",
+      "from_city": "Chennai",
+      "to_city": "Mumbai",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 6287,
+          "file": "route/MAA-BOM-economy.json",
+          "best_window": {
+            "from_day": 23,
+            "to_day": 49
+          },
+          "savings_rupees": 12862,
+          "savings_pct": 74.7,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 3051,
+          "file": "route/MAA-BOM-business.json",
+          "best_window": {
+            "from_day": 16,
+            "to_day": 47
+          },
+          "savings_rupees": 10366,
+          "savings_pct": 16.9,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "DEL",
+      "to": "BLR",
+      "from_city": "Delhi",
+      "to_city": "Bangalore",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 10144,
+          "file": "route/DEL-BLR-economy.json",
+          "best_window": {
+            "from_day": 18,
+            "to_day": 49
+          },
+          "savings_rupees": 7986,
+          "savings_pct": 64.3,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 3868,
+          "file": "route/DEL-BLR-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 46
+          },
+          "savings_rupees": 1574,
+          "savings_pct": 3.1,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "DEL",
+      "to": "MAA",
+      "from_city": "Delhi",
+      "to_city": "Chennai",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 7666,
+          "file": "route/DEL-MAA-economy.json",
+          "best_window": {
+            "from_day": 43,
+            "to_day": 49
+          },
+          "savings_rupees": 7158,
+          "savings_pct": 60.5,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 3114,
+          "file": "route/DEL-MAA-business.json",
+          "best_window": {
+            "from_day": 9,
+            "to_day": 49
+          },
+          "savings_rupees": 3584,
+          "savings_pct": 6.4,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "DEL",
+      "to": "HYD",
+      "from_city": "Delhi",
+      "to_city": "Hyderabad",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 6581,
+          "file": "route/DEL-HYD-economy.json",
+          "best_window": {
+            "from_day": 29,
+            "to_day": 49
+          },
+          "savings_rupees": 5763,
+          "savings_pct": 52.4,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2747,
+          "file": "route/DEL-HYD-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 2817,
+          "savings_pct": 5.8,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "DEL",
+      "to": "CCU",
+      "from_city": "Delhi",
+      "to_city": "Kolkata",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 8654,
+          "file": "route/DEL-CCU-economy.json",
+          "best_window": {
+            "from_day": 40,
+            "to_day": 49
+          },
+          "savings_rupees": 8057,
+          "savings_pct": 62.0,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 3280,
+          "file": "route/DEL-CCU-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 385,
+          "savings_pct": 0.7,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "DEL",
+      "to": "BOM",
+      "from_city": "Delhi",
+      "to_city": "Mumbai",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 9982,
+          "file": "route/DEL-BOM-economy.json",
+          "best_window": {
+            "from_day": 24,
+            "to_day": 49
+          },
+          "savings_rupees": 8751,
+          "savings_pct": 67.8,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 5307,
+          "file": "route/DEL-BOM-business.json",
+          "best_window": {
+            "from_day": 7,
+            "to_day": 49
+          },
+          "savings_rupees": 13617,
+          "savings_pct": 24.8,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "HYD",
+      "to": "BLR",
+      "from_city": "Hyderabad",
+      "to_city": "Bangalore",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 5164,
+          "file": "route/HYD-BLR-economy.json",
+          "best_window": {
+            "from_day": 18,
+            "to_day": 49
+          },
+          "savings_rupees": 8823,
+          "savings_pct": 61.9,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2690,
+          "file": "route/HYD-BLR-business.json",
+          "best_window": {
+            "from_day": 6,
+            "to_day": 49
+          },
+          "savings_rupees": 7807,
+          "savings_pct": 12.1,
+          "confidence": "high",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "HYD",
+      "to": "MAA",
+      "from_city": "Hyderabad",
+      "to_city": "Chennai",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 4154,
+          "file": "route/HYD-MAA-economy.json",
+          "best_window": {
+            "from_day": 21,
+            "to_day": 49
+          },
+          "savings_rupees": 9884,
+          "savings_pct": 69.4,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2241,
+          "file": "route/HYD-MAA-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 10626,
+          "savings_pct": 17.1,
+          "confidence": "high",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "HYD",
+      "to": "DEL",
+      "from_city": "Hyderabad",
+      "to_city": "Delhi",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 6018,
+          "file": "route/HYD-DEL-economy.json",
+          "best_window": {
+            "from_day": 42,
+            "to_day": 49
+          },
+          "savings_rupees": 7683,
+          "savings_pct": 62.6,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2489,
+          "file": "route/HYD-DEL-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 548,
+          "savings_pct": 1.1,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "HYD",
+      "to": "CCU",
+      "from_city": "Hyderabad",
+      "to_city": "Kolkata",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 5610,
+          "file": "route/HYD-CCU-economy.json",
+          "best_window": {
+            "from_day": 39,
+            "to_day": 49
+          },
+          "savings_rupees": 8217,
+          "savings_pct": 61.8,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2377,
+          "file": "route/HYD-CCU-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 7817,
+          "savings_pct": 13.1,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "HYD",
+      "to": "BOM",
+      "from_city": "Hyderabad",
+      "to_city": "Mumbai",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 6991,
+          "file": "route/HYD-BOM-economy.json",
+          "best_window": {
+            "from_day": 19,
+            "to_day": 49
+          },
+          "savings_rupees": 11273,
+          "savings_pct": 72.1,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 3073,
+          "file": "route/HYD-BOM-business.json",
+          "best_window": {
+            "from_day": 8,
+            "to_day": 49
+          },
+          "savings_rupees": 10080,
+          "savings_pct": 16.1,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "CCU",
+      "to": "BLR",
+      "from_city": "Kolkata",
+      "to_city": "Bangalore",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 6894,
+          "file": "route/CCU-BLR-economy.json",
+          "best_window": {
+            "from_day": 19,
+            "to_day": 49
+          },
+          "savings_rupees": 9009,
+          "savings_pct": 59.3,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2930,
+          "file": "route/CCU-BLR-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 2240,
+          "savings_pct": 3.5,
+          "confidence": "high",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "CCU",
+      "to": "MAA",
+      "from_city": "Kolkata",
+      "to_city": "Chennai",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 4506,
+          "file": "route/CCU-MAA-economy.json",
+          "best_window": {
+            "from_day": 29,
+            "to_day": 45
+          },
+          "savings_rupees": 10638,
+          "savings_pct": 65.9,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2147,
+          "file": "route/CCU-MAA-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 5049,
+          "savings_pct": 8.3,
+          "confidence": "high",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "CCU",
+      "to": "DEL",
+      "from_city": "Kolkata",
+      "to_city": "Delhi",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 7816,
+          "file": "route/CCU-DEL-economy.json",
+          "best_window": {
+            "from_day": 39,
+            "to_day": 49
+          },
+          "savings_rupees": 9208,
+          "savings_pct": 64.4,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2690,
+          "file": "route/CCU-DEL-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 10916,
+          "savings_pct": 16.9,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "CCU",
+      "to": "HYD",
+      "from_city": "Kolkata",
+      "to_city": "Hyderabad",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 5555,
+          "file": "route/CCU-HYD-economy.json",
+          "best_window": {
+            "from_day": 28,
+            "to_day": 49
+          },
+          "savings_rupees": 9533,
+          "savings_pct": 62.9,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 2342,
+          "file": "route/CCU-HYD-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 2665,
+          "savings_pct": 4.9,
+          "confidence": "high",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "CCU",
+      "to": "BOM",
+      "from_city": "Kolkata",
+      "to_city": "Mumbai",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 8103,
+          "file": "route/CCU-BOM-economy.json",
+          "best_window": {
+            "from_day": 19,
+            "to_day": 49
+          },
+          "savings_rupees": 7800,
+          "savings_pct": 56.8,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 3364,
+          "file": "route/CCU-BOM-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": -3259,
+          "savings_pct": -5.9,
+          "confidence": "low",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "BOM",
+      "to": "BLR",
+      "from_city": "Mumbai",
+      "to_city": "Bangalore",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 8706,
+          "file": "route/BOM-BLR-economy.json",
+          "best_window": {
+            "from_day": 19,
+            "to_day": 29
+          },
+          "savings_rupees": 6741,
+          "savings_pct": 56.9,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 4179,
+          "file": "route/BOM-BLR-business.json",
+          "best_window": {
+            "from_day": 11,
+            "to_day": 49
+          },
+          "savings_rupees": 18144,
+          "savings_pct": 24.9,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "BOM",
+      "to": "MAA",
+      "from_city": "Mumbai",
+      "to_city": "Chennai",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 6767,
+          "file": "route/BOM-MAA-economy.json",
+          "best_window": {
+            "from_day": 20,
+            "to_day": 49
+          },
+          "savings_rupees": 8113,
+          "savings_pct": 65.1,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 3363,
+          "file": "route/BOM-MAA-business.json",
+          "best_window": {
+            "from_day": 14,
+            "to_day": 49
+          },
+          "savings_rupees": 10933,
+          "savings_pct": 16.0,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "BOM",
+      "to": "DEL",
+      "from_city": "Mumbai",
+      "to_city": "Delhi",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 9801,
+          "file": "route/BOM-DEL-economy.json",
+          "best_window": {
+            "from_day": 40,
+            "to_day": 49
+          },
+          "savings_rupees": 8400,
+          "savings_pct": 68.6,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 5008,
+          "file": "route/BOM-DEL-business.json",
+          "best_window": {
+            "from_day": 7,
+            "to_day": 49
+          },
+          "savings_rupees": 13680,
+          "savings_pct": 24.9,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "BOM",
+      "to": "HYD",
+      "from_city": "Mumbai",
+      "to_city": "Hyderabad",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 6990,
+          "file": "route/BOM-HYD-economy.json",
+          "best_window": {
+            "from_day": 19,
+            "to_day": 49
+          },
+          "savings_rupees": 7030,
+          "savings_pct": 63.2,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 3480,
+          "file": "route/BOM-HYD-business.json",
+          "best_window": {
+            "from_day": 4,
+            "to_day": 49
+          },
+          "savings_rupees": 3943,
+          "savings_pct": 6.8,
+          "confidence": "medium",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "from": "BOM",
+      "to": "CCU",
+      "from_city": "Mumbai",
+      "to_city": "Kolkata",
+      "classes": [
+        {
+          "cabin_class": "economy",
+          "available": true,
+          "sample_size": 8774,
+          "file": "route/BOM-CCU-economy.json",
+          "best_window": {
+            "from_day": 19,
+            "to_day": 49
+          },
+          "savings_rupees": 7146,
+          "savings_pct": 55.1,
+          "confidence": "high",
+          "reason": null
+        },
+        {
+          "cabin_class": "business",
+          "available": true,
+          "sample_size": 3828,
+          "file": "route/BOM-CCU-business.json",
+          "best_window": {
+            "from_day": 36,
+            "to_day": 49
+          },
+          "savings_rupees": -3259,
+          "savings_pct": -6.0,
+          "confidence": "low",
+          "reason": null
+        }
+      ]
+    }
+  ]
+}
