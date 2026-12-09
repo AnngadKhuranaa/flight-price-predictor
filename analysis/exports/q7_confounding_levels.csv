@@ -1,0 +1,5 @@
+level_order,level,n_early,median_early,n_night,median_night,diff_rupees,diff_pct,cells,cells_early_dearer,cells_early_cheaper,cells_tied
+1,Naive: all fares pooled,66793,7212.0,48016,7813.0,-601.0,-7.7,,,,
+2,Within class: Economy,46691,5777.0,30538,5525.0,252.0,4.6,,,,
+3,Within class: Business,20102,53645.0,17478,53209.0,436.0,0.8,,,,
+4,Within route + class,66793,,48016,,103.5,0.2,60,33,14,13

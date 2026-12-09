@@ -1,0 +1,13 @@
+airline,booking_window,stops_scope,routes,median_premium_x,p25_premium_x,p75_premium_x,median_premium_rupees,median_economy,median_business
+Air India,01-03,All itineraries,29,3.9,3.4,4.4,40686.0,14154.0,55092.0
+Air India,04-14,All itineraries,30,4.2,3.9,4.5,38237.0,12086.0,49998.0
+Air India,15-30,All itineraries,30,9.1,8.3,9.6,44342.0,5620.0,49998.0
+Air India,31-49,All itineraries,30,10.0,9.0,10.9,45196.0,4787.0,49998.0
+Air India,All,All itineraries,30,8.6,8.2,9.2,44137.0,5748.0,49998.0
+Air India,All,Same stops (1 stop),30,8.8,8.2,9.3,44228.0,5757.0,49998.0
+Vistara,01-03,All itineraries,24,4.3,3.8,5.1,51464.0,15851.0,68133.0
+Vistara,04-14,All itineraries,30,5.0,4.5,5.5,45383.0,11361.0,56645.0
+Vistara,15-30,All itineraries,30,9.0,7.8,10.4,50593.0,6100.0,56645.0
+Vistara,31-49,All itineraries,30,9.3,8.3,11.0,50593.0,5982.0,56645.0
+Vistara,All,All itineraries,30,9.0,7.5,10.4,50333.0,6275.0,56645.0
+Vistara,All,Same stops (1 stop),30,8.9,7.5,10.4,50528.0,6318.0,56645.0

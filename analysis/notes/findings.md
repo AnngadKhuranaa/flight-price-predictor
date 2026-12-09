@@ -35,3 +35,23 @@ All on 300,157 analysable fares, compared within route and class.
 - **A connection does not save money: non-stop is cheaper.** On 28 of 30 economy routes, non-stop is cheaper than 1 stop, and the median 1-stop fare is 72% higher. In business, non-stop is cheaper on all 25 routes with enough non-stop fares (1 stop +139%).
 - **This is not just airline mix.** Within the same airline and route, non-stop is cheaper in 113 of 132 economy comparisons and in 43 of 43 business ones. The exception is AirAsia, whose non-stop is cheaper in only 7 of 18 routes; its connections are priced about the same as its non-stops.
 - **Per hour, connections look cheap only because they are slow.** The median economy fare per hour of travel is ₹1,564 for non-stop and ₹517 for 1 stop, about 3× less. But a 1-stop trip takes a median 11.3 hours against 2.2, about 5× longer.
+
+## Q5 Day of week (`sql/34_day_of_week.sql`)
+
+**Method.** The raw files have a travel date, so this analysis runs. But all fares were scraped on one day, so each travel date is also exactly one days-left value. A plain weekday median mixes in the booking curve: Friday's dates include day 1, the dearest day, and Monday's dates start at day 4. Each date's median is therefore divided by its centred 7-day average (one of each weekday), which cancels the booking-curve trend. Only days 4–46 are used, because they have a full window.
+
+- **In economy, Tuesday and Monday are the cheapest days to fly, and Saturday the dearest.** Tuesday is a median 3.7% below that week's average and Monday 3.5% below. Tuesday is the cheapest weekday on 18 of 30 routes and Monday on 11. Saturday is +1.9% and the dearest day on 12 routes. The Monday/Tuesday vs Saturday gap is about 5–6%, roughly ₹300 on a ₹5,500 fare. That is real but small next to booking-window savings of about ₹8,500.
+- **The result holds on the flat part of the curve.** Using only days 15–46, where the curve barely moves, gives Monday −2.8%, Tuesday −2.2% and Saturday +1.4%. Only 7 weeks of dates are covered, and Holi (Fri 18 Mar) is one of them.
+- **Business fares do not depend on the weekday.** The median is within ±0.1% of the weekly average every day, and no weekday is cheapest on more than 16 of 30 routes. Business fares often stay at exactly the same price across dates.
+
+## Q6 Fair comparisons (`sql/35_fair_comparisons.sql`)
+
+- **Business costs about 9× economy on the same airline and route if you book a month ahead, but only about 4× in the last 3 days.** Air India: 10.0× at 31–49 days, 3.9× at 1–3 days. Vistara: 9.3×, falling to 4.3×. The multiple shrinks because economy fares triple near departure while business barely moves. In rupees the gap stays at about ₹38k–51k. Overall, Air India's premium is 8.6× and Vistara's 9.0×. Holding stops equal (1-stop vs 1-stop) gives 8.8× and 8.9×, so the premium is not a stops-mix effect. Business is at least 2.9× economy in every airline × route × window cell.
+- **Per hour in the air, Delhi trunk routes are the best value and Kolkata routes the worst.** On non-stop economy flights, DEL→MAA costs ₹968 per flight hour and CCU→MAA ₹2,261 (2.3×). All 6 best-value routes touch Delhi. 6 of the 10 worst-value routes touch Kolkata, along with BOM↔HYD (₹2,064–2,176/h).
+- **Per hour of flight, the "cheapest route" ranking reshuffles, and flight length barely explains it.** MAA→BLR has the lowest fare (#1) but is only #13 per hour. DEL→MAA is #13 by fare but #1 per hour. Across routes, flight hours and fare per hour are barely related (r = −0.14). Competition on the route seems to matter more than distance; this is an association, not a tested cause.
+
+## Q7 Confounding demo (`sql/36_confounding_demo.sql`)
+
+- **Naive: early-morning flights look 7.7% cheaper than night flights.** Pooled over all fares, the medians are ₹7,212 vs ₹7,813, a ₹601 gap.
+- **Fair: early morning is not cheaper; it is slightly dearer.** Within economy it is 4.6% dearer (₹5,777 vs ₹5,525), and within business 0.8% dearer (₹53,645 vs ₹53,209). Within route and class, early morning is dearer in 33 of 60 cells, cheaper in 14 and tied in 13 (median gap +0.2%).
+- **Why it flips: class mix.** 36.4% of night fares are business against 30.1% of early-morning fares, and a business fare is about 10× an economy fare. The pool with more business tickets gets a higher overall median whatever the departure time. Pooled means flip the same way (₹20,370 vs ₹23,062). This pair was chosen after screening all airline, stops and departure-slot pairs. Airline and stops comparisons kept their direction; this was the clearest reversal.

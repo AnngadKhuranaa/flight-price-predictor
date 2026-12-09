@@ -44,6 +44,14 @@ EXPORT_TABLES = [
     "q3_departure_time",
     "q4_stops",
     "q4_stops_within_airline",
+    "q5_day_of_week",
+    "q5_day_of_week_summary",
+    "q6_fare_per_hour",
+    "q6_class_premium",
+    "q6_class_premium_summary",
+    "q7_confounding_levels",
+    "q7_class_mix",
+    "q7_cells",
 ]
 
 

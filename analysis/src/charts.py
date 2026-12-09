@@ -1,6 +1,6 @@
-"""Finding-titled charts for analysis questions 1-4.
+"""Finding-titled charts for analysis questions 1-7.
 
-Every chart reads the q*_ tables built by sql/30-33, states its finding in the
+Every chart reads the q*_ tables built by sql/30-36, states its finding in the
 title (numbers computed from the data, never typed in), labels axes with units
 and carries a source note. PNGs are written to analysis/charts/.
 
@@ -78,7 +78,7 @@ def finish(fig: plt.Figure, title: str, subtitle: str, name: str) -> Path:
     collide with the plot, whatever the figure height.
     """
     width_in, height_in = fig.get_size_inches()
-    chars = int(width_in * 9.6)  # ~characters per line at 13pt bold
+    chars = int(width_in * 8.6)  # ~characters per line at 13pt bold (digits/₹ run wide)
     title = textwrap.fill(title, chars)
     subtitle = textwrap.fill(subtitle, int(chars * 1.25))
     title_lines, sub_lines = title.count("\n") + 1, subtitle.count("\n") + 1
@@ -425,6 +425,197 @@ def stops_per_hour(con: duckdb.DuckDBPyConnection) -> Path:
     return finish(fig, title, subtitle, "q4_stops_fare_per_hour")
 
 
+# --- Q5 ------------------------------------------------------------------------
+
+
+def day_of_week(con: duckdb.DuckDBPyConnection) -> Path:
+    df = con.execute(
+        "SELECT cabin_class, travel_weekday, day_order, routes_ranked, routes_cheapest, "
+        "median_vs_week_avg_pct AS pct, p25_vs_week_avg_pct AS p25, p75_vs_week_avg_pct AS p75 "
+        "FROM q5_day_of_week_summary ORDER BY day_order"
+    ).df()
+
+    fig, axes = plt.subplots(1, 2, figsize=(11, 5), sharey=True, sharex=True)
+    lo, hi = df.p25.min() - 1.5, df.p75.max() + 4.5
+    for ax, cls in zip(axes, ["Economy", "Business"]):
+        part = df[df.cabin_class == cls].reset_index(drop=True)
+        colours = [BLUE if v < 0 else ORANGE if v > 0 else GREY for v in part.pct]
+        ax.barh(part.index, part.pct, color=colours, height=0.6)
+        ax.hlines(part.index, part.p25, part.p75, color=TEXT_2, linewidth=1)
+        for y, row in part.iterrows():
+            pct_text = f"{row.pct:+.1f}%" if row.pct else "0.0%"
+            ax.text(max(row.p75, 0) + 0.3, y,
+                    f"{pct_text}  (cheapest on {row.routes_cheapest}/{row.routes_ranked})",
+                    va="center", fontsize=8.5, color=TEXT)
+        ax.axvline(0, color=TEXT_2, linewidth=0.8)
+        ax.set_yticks(part.index, part.travel_weekday)
+        ax.set_xlim(lo, hi)
+        ax.set_title(cls, loc="left", fontsize=11)
+        ax.xaxis.set_major_formatter(percent)
+        ax.set_xlabel("Fare vs that week's average on the same route\n(%, median across routes; line = middle 50% of routes)")
+        ax.grid(axis="y", visible=False)
+    axes[0].invert_yaxis()
+
+    eco = df[df.cabin_class == "Economy"].set_index("travel_weekday")
+    bus = df[df.cabin_class == "Business"]
+    cheap = eco.pct.nsmallest(2)
+    dear = eco.pct.idxmax()
+    title = (
+        f"Economy: {cheap.index[0]} and {cheap.index[1]} flights are about {abs(cheap.mean()):.1f}% below "
+        f"the weekly average; {dear} is the dearest day ({eco.pct.max():+.1f}%)"
+    )
+    subtitle = (
+        f"Business fares barely change by weekday (median within ±{bus.pct.abs().max():.1f}% every day). "
+        "Each date's median is divided by its centred 7-day average, so the booking-curve trend cancels out."
+    )
+    return finish(fig, title, subtitle, "q5_day_of_week")
+
+
+# --- Q6 ------------------------------------------------------------------------
+
+
+def fare_per_hour(con: duckdb.DuckDBPyConnection) -> Path:
+    df = con.execute(
+        "SELECT route, median_flight_hours, median_fare, median_fare_per_hour, rank_by_fare "
+        "FROM q6_fare_per_hour WHERE cabin_class = 'Economy' AND is_sufficient "
+        "ORDER BY median_fare_per_hour"
+    ).df()
+    r = df.median_flight_hours.corr(df.median_fare_per_hour)
+    top6_delhi = int(df.head(6).route.str.contains("DEL").sum())
+
+    fig, ax = plt.subplots(figsize=(10, 9))
+    ys = range(len(df))
+    ax.barh(list(ys), df.median_fare_per_hour, color=BLUE, height=0.65)
+    for y, row in zip(ys, df.itertuples()):
+        ax.text(row.median_fare_per_hour + 25, y,
+                f"{inr(row.median_fare_per_hour)}/h  ·  {inr(row.median_fare)} for {row.median_flight_hours:.1f} h"
+                f"  ·  #{row.rank_by_fare} by fare",
+                va="center", fontsize=7.5, color=TEXT)
+    ax.set_yticks(list(ys), [arrow(x) for x in df.route], fontsize=8)
+    ax.invert_yaxis()
+    ax.set_xlim(0, df.median_fare_per_hour.max() * 1.75)
+    ax.xaxis.set_major_formatter(rupees)
+    ax.set_xlabel("Median economy fare per hour of flight, non-stop only (₹/hour)")
+    ax.grid(axis="y", visible=False)
+
+    best, worst = df.iloc[0], df.iloc[-1]
+    title = (
+        f"Per hour in the air, {arrow(best.route)} is the best value ({inr(best.median_fare_per_hour)}/h) and "
+        f"{arrow(worst.route)} the worst ({inr(worst.median_fare_per_hour)}/h, "
+        f"{worst.median_fare_per_hour / best.median_fare_per_hour:.1f}×)"
+    )
+    subtitle = (
+        f"{'All 6' if top6_delhi == 6 else f'{top6_delhi} of the 6'} best-value routes touch Delhi. "
+        "Flight length barely explains it "
+        f"(correlation r = {r:.2f}); '#n by fare' shows how the plain-fare ranking differs."
+    )
+    return finish(fig, title, subtitle, "q6_fare_per_hour")
+
+
+def class_premium(con: duckdb.DuckDBPyConnection) -> Path:
+    df = con.execute(
+        "SELECT airline, booking_window, median_premium_x AS x, p25_premium_x AS p25, "
+        "p75_premium_x AS p75, median_premium_rupees AS rupees, routes "
+        "FROM q6_class_premium_summary "
+        "WHERE stops_scope = 'All itineraries' AND booking_window <> 'All'"
+    ).df()
+    windows = ["31-49", "15-30", "04-14", "01-03"]  # far out -> last minute
+    labels = ["31–49 days", "15–30 days", "4–14 days", "1–3 days"]
+
+    fig, ax = plt.subplots(figsize=(10, 5.4))
+    series = [("Air India", BLUE), ("Vistara", ORANGE)]
+    end_values = {a: df[(df.airline == a) & (df.booking_window == windows[-1])].x.iloc[0] for a, _ in series}
+    for i, (airline, colour) in enumerate(series):
+        part = df[df.airline == airline].set_index("booking_window").loc[windows]
+        xs = [x + (i - 0.5) * 0.12 for x in range(len(windows))]
+        ax.vlines(xs, part.p25, part.p75, color=colour, linewidth=1.5, alpha=0.6)
+        ax.plot(xs, part.x, color=colour, linewidth=2, marker="o", markersize=8,
+                markeredgecolor="white", markeredgewidth=1.5, label=airline)
+        # End labels: nudge the higher series up and the lower one down so they never touch.
+        nudge = 0.45 if part.x.iloc[-1] >= max(end_values.values()) else -0.45
+        ax.text(xs[-1] + 0.1, part.x.iloc[-1] + nudge, f"{airline} {part.x.iloc[-1]:.1f}×",
+                va="center", fontsize=9, color=TEXT)
+        ax.text(xs[0] - 0.12, part.x.iloc[0], f"{part.x.iloc[0]:.1f}×", ha="right",
+                va="center", fontsize=9, color=TEXT)
+    ax.set_xticks(range(len(windows)), labels)
+    ax.set_xlim(-0.5, len(windows) - 0.2)
+    ax.set_ylim(0, df.p75.max() * 1.1)
+    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.0f}×"))
+    ax.set_xlabel("Booking window (days before departure)")
+    ax.set_ylabel("Business median ÷ economy median\n(same airline and route; × economy fare)")
+    ax.grid(axis="x", visible=False)
+    ax.legend(loc="upper right")
+
+    early = df[df.booking_window == "31-49"].x
+    late = df[df.booking_window == "01-03"].x
+    title = (
+        f"Business costs {early.min():.0f}–{early.max():.0f}× economy when booked a month ahead, "
+        f"but only about {late.mean():.0f}× in the last 3 days"
+    )
+    subtitle = (
+        "Economy fares triple near departure while business barely moves; in rupees the gap stays "
+        f"about ₹{df.rupees.min() / 1000:.0f}k–{df.rupees.max() / 1000:.0f}k. Vertical line = middle 50% of routes."
+    )
+    return finish(fig, title, subtitle, "q6_business_premium")
+
+
+# --- Q7 ------------------------------------------------------------------------
+
+
+def confounding_demo(con: duckdb.DuckDBPyConnection) -> Path:
+    levels = con.execute("SELECT * FROM q7_confounding_levels ORDER BY level_order").df()
+    mix = con.execute("SELECT slot, business_share_pct FROM q7_class_mix").df()
+    within = levels[levels.level_order == 4].iloc[0]
+    pooled = levels[levels.level_order <= 3].reset_index(drop=True)
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11, 4.8), gridspec_kw={"width_ratios": [1.25, 1]})
+
+    # Left: % gap at each level of the comparison.
+    colours = [ORANGE if lvl == 1 else BLUE for lvl in pooled.level_order]
+    ax1.barh(pooled.index, pooled.diff_pct, color=colours, height=0.55)
+    for y, row in pooled.iterrows():
+        side = "right" if row.diff_pct < 0 else "left"
+        ax1.text(row.diff_pct + (-0.3 if row.diff_pct < 0 else 0.3), y,
+                 f"{row.diff_pct:+.1f}%\n{inr(row.median_early)} vs {inr(row.median_night)}",
+                 ha=side, va="center", fontsize=8.5, color=TEXT)
+    ax1.axvline(0, color=TEXT_2, linewidth=0.8)
+    ax1.set_yticks(pooled.index, ["Naive:\nall fares pooled", "Within class:\nEconomy", "Within class:\nBusiness"])
+    ax1.invert_yaxis()
+    ax1.set_xlim(pooled.diff_pct.min() * 1.9, pooled.diff_pct.max() * 2.2)
+    ax1.xaxis.set_major_formatter(percent)
+    ax1.set_xlabel("Early-morning median vs night median (%)\n← early morning cheaper    early morning dearer →")
+    ax1.grid(axis="y", visible=False)
+
+    # Right: outcome of the comparison in each route + class cell.
+    outcomes = [
+        ("Early morning dearer", int(within.cells_early_dearer), BLUE),
+        ("Tie", int(within.cells_tied), GREY),
+        ("Early morning cheaper", int(within.cells_early_cheaper), ORANGE),
+    ]
+    ax2.barh(range(3), [n for _, n, _ in outcomes], color=[c for *_, c in outcomes], height=0.55)
+    for y, (label, n, _) in enumerate(outcomes):
+        ax2.text(n + 0.6, y, str(n), va="center", fontsize=9, color=TEXT)
+    ax2.set_yticks(range(3), [label for label, *_ in outcomes])
+    ax2.invert_yaxis()
+    ax2.set_xlim(0, max(n for _, n, _ in outcomes) * 1.25)
+    ax2.set_xlabel(f"Route + class cells (of {int(within.cells)})")
+    ax2.set_title("Within route + class", loc="left", fontsize=11)
+    ax2.grid(axis="y", visible=False)
+
+    naive = pooled.iloc[0]
+    shares = dict(zip(mix.slot.str.split(" \\(").str[0], mix.business_share_pct))
+    title = (
+        f"Early-morning flights look {abs(naive.diff_pct):.0f}% cheaper than night flights overall, "
+        f"but within the same route and class they are dearer in {int(within.cells_early_dearer)} "
+        f"of {int(within.cells)} cases"
+    )
+    subtitle = (
+        f"Night has more business-class fares ({shares['Night']:.0f}% vs {shares['Early morning']:.0f}%), "
+        "which lifts its pooled median. Class mix, not time of day, made early morning look cheap."
+    )
+    return finish(fig, title, subtitle, "q7_confounding_demo")
+
+
 def make_all(con: duckdb.DuckDBPyConnection) -> list[Path]:
     CHART_DIR.mkdir(exist_ok=True)
     return [
@@ -435,4 +626,8 @@ def make_all(con: duckdb.DuckDBPyConnection) -> list[Path]:
         departure_time(con),
         stops_fare(con),
         stops_per_hour(con),
+        day_of_week(con),
+        fare_per_hour(con),
+        class_premium(con),
+        confounding_demo(con),
     ]

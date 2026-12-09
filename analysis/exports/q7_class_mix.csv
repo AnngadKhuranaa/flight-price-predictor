@@ -1,0 +1,3 @@
+slot,n,n_business,business_share_pct,mean_fare,median_fare
+Early morning (04:01-08:00),66793,20102,30.1,20370.0,7212.0
+Night (20:01-23:59),48016,17478,36.4,23062.0,7813.0

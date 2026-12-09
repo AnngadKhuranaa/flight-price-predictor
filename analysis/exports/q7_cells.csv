@@ -1,0 +1,61 @@
+cabin_class,route,n_early,median_early,n_night,median_night,is_sufficient,diff_rupees,diff_pct,outcome
+Business,BLR-BOM,1334,61404.0,536,54684.0,true,6720.0,12.3,Early morning dearer
+Business,BLR-CCU,652,60508.0,466,60508.0,true,0.0,0.0,Tie
+Business,BLR-DEL,914,42521.0,432,54841.0,true,-12320.0,-22.5,Early morning cheaper
+Business,BLR-HYD,673,56588.0,463,56476.0,true,112.0,0.2,Early morning dearer
+Business,BLR-MAA,549,60396.0,320,44280.0,true,16116.0,36.4,Early morning dearer
+Business,BOM-BLR,1120,54608.0,496,54608.0,true,0.0,0.0,Tie
+Business,BOM-CCU,884,49725.0,730,61485.0,true,-11760.0,-19.1,Early morning cheaper
+Business,BOM-DEL,1368,45144.0,693,42412.0,true,2732.0,6.4,Early morning dearer
+Business,BOM-HYD,830,45805.0,802,53757.0,true,-7952.0,-14.8,Early morning cheaper
+Business,BOM-MAA,853,49613.0,642,57003.0,true,-7390.0,-13.0,Early morning cheaper
+Business,CCU-BLR,397,60978.0,753,60978.0,true,0.0,0.0,Tie
+Business,CCU-BOM,852,58111.0,668,50271.0,true,7840.0,15.6,Early morning dearer
+Business,CCU-DEL,103,28510.0,641,61583.0,true,-33073.0,-53.7,Early morning cheaper
+Business,CCU-HYD,328,52175.0,485,52063.0,true,112.0,0.2,Early morning dearer
+Business,CCU-MAA,298,55983.0,475,55983.0,true,0.0,0.0,Tie
+Business,DEL-BLR,534,54777.0,429,42457.0,true,12320.0,29.0,Early morning dearer
+Business,DEL-BOM,927,50969.0,649,47217.0,true,3752.0,7.9,Early morning dearer
+Business,DEL-CCU,617,57405.0,504,53209.0,true,4196.0,7.9,Early morning dearer
+Business,DEL-HYD,449,47408.0,385,44405.0,true,3003.0,6.8,Early morning dearer
+Business,DEL-MAA,604,48634.0,394,47657.0,true,977.0,2.1,Early morning dearer
+Business,HYD-BLR,421,56702.0,805,56590.0,true,112.0,0.2,Early morning dearer
+Business,HYD-BOM,863,52715.0,805,52715.0,true,0.0,0.0,Tie
+Business,HYD-CCU,423,51819.0,583,51707.0,true,112.0,0.2,Early morning dearer
+Business,HYD-DEL,308,47586.0,885,39555.0,true,8031.0,20.3,Early morning dearer
+Business,HYD-MAA,328,51707.0,553,51595.0,true,112.0,0.2,Early morning dearer
+Business,MAA-BLR,650,60260.0,535,58970.0,true,1290.0,2.2,Early morning dearer
+Business,MAA-BOM,857,51057.0,770,57393.0,true,-6336.0,-11.0,Early morning cheaper
+Business,MAA-CCU,548,55377.0,518,55377.0,true,0.0,0.0,Tie
+Business,MAA-DEL,905,57920.0,567,57920.0,true,0.0,0.0,Tie
+Business,MAA-HYD,513,51345.0,494,51345.0,true,0.0,0.0,Tie
+Economy,BLR-BOM,2717,6389.0,998,5179.0,true,1210.0,23.4,Early morning dearer
+Economy,BLR-CCU,1714,6287.0,894,6186.0,true,101.0,1.6,Early morning dearer
+Economy,BLR-DEL,2818,4500.0,976,4498.0,true,2.0,0.0,Early morning dearer
+Economy,BLR-HYD,1295,6075.0,737,6075.0,true,0.0,0.0,Tie
+Economy,BLR-MAA,948,6412.0,422,6161.0,true,251.0,4.1,Early morning dearer
+Economy,BOM-BLR,2230,6450.0,1205,5102.0,true,1348.0,26.4,Early morning dearer
+Economy,BOM-CCU,2048,5946.0,1420,5949.0,true,-3.0,-0.1,Early morning cheaper
+Economy,BOM-DEL,2272,5690.0,1427,3819.0,true,1871.0,49.0,Early morning dearer
+Economy,BOM-HYD,1634,4474.0,1165,4099.0,true,375.0,9.1,Early morning dearer
+Economy,BOM-MAA,1716,5152.0,919,4348.0,true,804.0,18.5,Early morning dearer
+Economy,CCU-BLR,1494,6489.0,1250,6489.0,true,0.0,0.0,Tie
+Economy,CCU-BOM,1902,6067.0,1496,6067.0,true,0.0,0.0,Tie
+Economy,CCU-DEL,1002,6324.0,1083,6489.0,true,-165.0,-2.5,Early morning cheaper
+Economy,CCU-HYD,1004,6075.0,867,5760.0,true,315.0,5.5,Early morning dearer
+Economy,CCU-MAA,753,6009.0,860,6009.0,true,0.0,0.0,Tie
+Economy,DEL-BLR,1886,4501.0,957,4499.0,true,2.0,0.0,Early morning dearer
+Economy,DEL-BOM,2178,5703.0,1128,5227.0,true,476.0,9.1,Early morning dearer
+Economy,DEL-CCU,1990,5955.0,885,6395.0,true,-440.0,-6.9,Early morning cheaper
+Economy,DEL-HYD,1441,5530.0,870,5549.0,true,-19.0,-0.3,Early morning cheaper
+Economy,DEL-MAA,1622,4942.0,834,4945.0,true,-3.0,-0.1,Early morning cheaper
+Economy,HYD-BLR,996,4836.0,1132,5894.0,true,-1058.0,-18.0,Early morning cheaper
+Economy,HYD-BOM,1990,4660.0,1266,4363.0,true,297.0,6.8,Early morning dearer
+Economy,HYD-CCU,1151,5960.0,931,5960.0,true,0.0,0.0,Tie
+Economy,HYD-DEL,1095,5823.0,1442,5892.0,true,-69.0,-1.2,Early morning cheaper
+Economy,HYD-MAA,949,4453.0,708,4926.0,true,-473.0,-9.6,Early morning cheaper
+Economy,MAA-BLR,995,6437.0,730,5888.0,true,549.0,9.3,Early morning dearer
+Economy,MAA-BOM,1460,5092.0,1208,4637.0,true,455.0,9.8,Early morning dearer
+Economy,MAA-CCU,904,6151.5,930,5937.0,true,214.5,3.6,Early morning dearer
+Economy,MAA-DEL,1742,5206.0,1102,5100.0,true,106.0,2.1,Early morning dearer
+Economy,MAA-HYD,745,6032.0,696,4399.0,true,1633.0,37.1,Early morning dearer

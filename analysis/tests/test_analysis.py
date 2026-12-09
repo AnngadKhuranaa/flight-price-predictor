@@ -1,7 +1,8 @@
-"""Invariants of the Q1-Q4 analysis tables built by `make analysis`.
+"""Invariants of the Q1-Q7 analysis tables built by `make analysis`.
 
 These check the rules stated in the SQL header comments (SPEC section 7):
-minimum cell size, the best-window definition and the savings arithmetic.
+minimum cell size, the best-window definition, the savings arithmetic, the
+weekday detrending window, and the documented confounding reversal.
 """
 
 import pytest
@@ -100,4 +101,67 @@ def test_stops_comparison_only_on_sufficient_cells(scalar):
     ) == 0
     assert scalar(
         f"SELECT count(*) FROM q4_stops_within_airline WHERE n_nonstop < {MIN_N} OR n_one_stop < {MIN_N}"
+    ) == 0
+
+
+# --- Q5 Day of week ---------------------------------------------------------------
+
+
+def test_weekday_index_uses_only_full_detrending_windows(scalar):
+    # Each date needs a full centred 7-day window (days 4-46), so the
+    # booking-curve trend cancels; no last-minute day may leak in.
+    assert scalar("SELECT count(*) FROM q5_day_of_week WHERE first_day < 4 OR last_day > 46") == 0
+
+
+def test_weekday_ranked_only_with_enough_dates(scalar):
+    assert scalar(
+        "SELECT count(*) FROM q5_day_of_week "
+        "WHERE (rank IS NOT NULL) <> (n_dates >= 4) OR (rank IS NOT NULL) <> is_sufficient"
+    ) == 0
+    # Every route + class has all 7 weekdays.
+    assert scalar("SELECT count(*) FROM q5_day_of_week") == ROUTE_CLASSES * 7
+
+
+# --- Q6 Fair comparisons ----------------------------------------------------------
+
+
+def test_fare_per_hour_ranks_only_sufficient_routes(scalar):
+    assert scalar(
+        f"SELECT count(*) FROM q6_fare_per_hour "
+        f"WHERE (rank_by_fare_per_hour IS NOT NULL) <> (n >= {MIN_N})"
+    ) == 0
+
+
+def test_fare_per_hour_is_non_stop_flight_time(scalar):
+    # Non-stop flight hours must stay under the 5 h cap used in 20_clean.
+    assert scalar("SELECT max(median_flight_hours) FROM q6_fare_per_hour") <= 5
+
+
+def test_class_premium_needs_both_cabins(scalar):
+    assert scalar(
+        f"SELECT count(*) FROM q6_class_premium WHERE premium_x IS NOT NULL "
+        f"AND (n_economy < {MIN_N} OR n_business < {MIN_N})"
+    ) == 0
+    # Sanity: on the same airline and route, business always costs more.
+    assert scalar("SELECT min(premium_x) FROM q6_class_premium") > 1
+
+
+# --- Q7 Confounding demo ----------------------------------------------------------
+
+
+def test_confounding_demo_reverses(scalar):
+    # The documented finding: pooled says early morning is cheaper (negative),
+    # each class on its own says it is dearer (positive).
+    naive = scalar("SELECT diff_pct FROM q7_confounding_levels WHERE level_order = 1")
+    within_min = scalar("SELECT min(diff_pct) FROM q7_confounding_levels WHERE level_order IN (2, 3)")
+    assert naive < 0 < within_min
+
+
+def test_confounding_cells_add_up(scalar):
+    assert scalar(
+        "SELECT count(*) FROM q7_confounding_levels WHERE level_order = 4 "
+        "AND cells <> cells_early_dearer + cells_early_cheaper + cells_tied"
+    ) == 0
+    assert scalar(
+        f"SELECT count(*) FROM q7_cells WHERE is_sufficient AND (n_early < {MIN_N} OR n_night < {MIN_N})"
     ) == 0
